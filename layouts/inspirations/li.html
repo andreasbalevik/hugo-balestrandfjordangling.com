@@ -2,12 +2,12 @@
     <a href="{{ .RelPermalink }}" class="flex flex-col h-full focus-visible:outline-none">
         <div>
             {{ range first 1 .Params.images }}
-                {{ partial "components/images/image.html" (dict "src" .src "alt" .alt "preset" "card") }}
+                {{ partial "components/images/image.html" (dict "src" .src "alt" "" "preset" "card") }}
             {{ end }}
         </div>
 
         <div class="flex flex-col flex-1 p-5 md:p-6">
-            <h2 class="mt-0 mb-4 text-xl md:text-2xl font-medium text-balance text-gray-900 group-hover:text-primary-dark transition-colors duration-200">
+            <h2 class="mt-0 mb-4 text-xl md:text-2xl font-medium text-balance break-words text-gray-900 group-hover:text-primary-dark transition-colors duration-200">
                 {{ .Title }}
             </h2>
 

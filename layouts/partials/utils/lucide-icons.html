@@ -22,7 +22,11 @@
       const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
       const classes = el.getAttribute("class");
       if (classes) svg.setAttribute("class", classes);
-      if (el.getAttribute("aria-hidden")) svg.setAttribute("aria-hidden", el.getAttribute("aria-hidden"));
+      if (el.getAttribute("aria-hidden")) {
+        svg.setAttribute("aria-hidden", el.getAttribute("aria-hidden"));
+      } else if (el.getAttribute("role") !== "img") {
+        svg.setAttribute("aria-hidden", "true");
+      }
       if (el.getAttribute("role")) svg.setAttribute("role", el.getAttribute("role"));
 
       svg.setAttribute("viewBox", "0 0 24 24");

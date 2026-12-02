@@ -28,7 +28,7 @@
         <div class="h-[70px] container py-0! flex items-center justify-between">
 
 
-            <a href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}" class="flex items-center gap-3 min-h-11 min-w-0 shrink">
+            <a href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}" class="flex items-center gap-3 min-h-11 min-w-11 shrink">
                 {{ if site.Params.logo }}
                     {{- $logo := resources.Get site.Params.logo -}}
                     {{- if $logo -}}
@@ -37,6 +37,8 @@
                     <img src="{{ $logo1x.RelPermalink }}"
                          srcset="{{ $logo1x.RelPermalink }} 1x, {{ $logo2x.RelPermalink }} 2x"
                          alt=""
+                         width="{{ $logo1x.Width }}"
+                         height="{{ $logo1x.Height }}"
                          class="w-auto h-9 md:h-10 shrink-0 object-contain">
                     {{- end }}
                     {{ if site.Params.logo_title }}

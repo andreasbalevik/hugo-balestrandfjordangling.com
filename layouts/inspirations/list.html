@@ -34,18 +34,21 @@
         {{ $story := . }}
         <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-10 lg:gap-14 items-center">
             <a href="{{ .RelPermalink }}"
+               aria-label="{{ .Title }}"
                class="block lg:col-span-7 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                 {{ range first 1 .Params.images }}
                     {{ partial "components/images/image.html" (dict
                         "src" .src
-                        "alt" (.alt | default $story.Title)
+                        "alt" ""
                         "preset" "card"
                         "imgClass" "w-full h-full aspect-[4/3] md:aspect-[16/10] object-cover"
+                        "loading" "eager"
+                        "fetchpriority" "high"
                     ) }}
                 {{ end }}
             </a>
             <div class="lg:col-span-5">
-                <h2 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl font-medium leading-[1.2] tracking-tight text-balance text-fjord">
+                <h2 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl font-medium leading-[1.2] tracking-tight text-balance break-words text-fjord">
                     {{ .Title }}
                 </h2>
 
@@ -88,7 +91,7 @@
                         {{ range first 1 $story.Params.images }}
                             {{ partial "components/images/image.html" (dict
                                 "src" .src
-                                "alt" (.alt | default $story.Title)
+                                "alt" ""
                                 "preset" "card"
                                 "imgClass" "w-full aspect-[16/10] object-cover"
                             ) }}
@@ -96,7 +99,7 @@
                     </div>
 
                     <div class="flex flex-1 flex-col p-5 md:p-6">
-                        <h3 class="mt-0 mb-3 text-xl md:text-2xl font-medium leading-snug tracking-tight text-balance text-fjord group-hover:text-primary-dark transition-colors duration-300">
+                        <h3 class="mt-0 mb-3 text-xl md:text-2xl font-medium leading-snug tracking-tight text-balance break-words text-fjord group-hover:text-primary-dark transition-colors duration-300">
                             {{ $story.Title }}
                         </h3>
                         {{ with $story.Params.description }}
@@ -143,7 +146,7 @@
                         {{ range first 1 $story.Params.images }}
                             {{ partial "components/images/image.html" (dict
                                 "src" .src
-                                "alt" (.alt | default $story.Title)
+                                "alt" ""
                                 "preset" "card"
                                 "imgClass" "w-full aspect-[3/2] object-cover"
                             ) }}
@@ -151,7 +154,7 @@
                     </div>
 
                     <div class="flex flex-1 flex-col p-5 md:p-6">
-                        <h3 class="mt-0 mb-5 text-xl md:text-2xl font-medium leading-snug tracking-tight text-balance text-fjord group-hover:text-primary-dark transition-colors duration-300">
+                        <h3 class="mt-0 mb-5 text-xl md:text-2xl font-medium leading-snug tracking-tight text-balance break-words text-fjord group-hover:text-primary-dark transition-colors duration-300">
                             {{ $story.Title }}
                         </h3>
                         <span class="self-end mt-auto inline-flex items-center gap-1 font-semibold text-gray-700 group-hover:text-primary-dark transition-colors duration-300">

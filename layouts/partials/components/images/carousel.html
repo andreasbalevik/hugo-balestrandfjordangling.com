@@ -64,7 +64,7 @@ Parameters:
                 {{ else }}
                     <div class="w-full h-full flex items-center justify-center">
                         <div class="absolute inset-0 flex items-center justify-center">
-                            <i data-lucide="loader-2" class="w-12 h-12 text-gray-700 animate-spin"></i>
+                            <i data-lucide="loader-2" class="w-12 h-12 text-gray-700 animate-spin" aria-hidden="true"></i>
                         </div>
                         {{ $img := resources.GetMatch $image.src }}
                         {{ if $img }}
@@ -86,9 +86,9 @@ Parameters:
         <!-- Fullscreen Button -->
         <button type="button"
             data-open-modal="{{ $modalId }}"
-            class="absolute top-4 right-4 z-40 inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/80 hover:bg-white shadow-lg transition-all duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline"
+            class="absolute top-4 right-4 z-40 inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/90 hover:bg-white transition-colors duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline"
             aria-label="View fullscreen">
-            <i data-lucide="maximize" class="w-5 h-5 text-gray-800"></i>
+            <i data-lucide="maximize" class="w-5 h-5 text-gray-800" aria-hidden="true"></i>
         </button>
     </div>
 
@@ -103,9 +103,9 @@ Parameters:
 
     <button type="button"
         data-close-modal="{{ $modalId }}"
-        class="absolute top-4 right-4 z-[9999] inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 transition-colors duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline"
+        class="absolute top-4 right-4 z-[9999] inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 transition-colors duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white focus-visible:outline"
         aria-label="Close fullscreen">
-        <i data-lucide="x" class="w-6 h-6 text-white"></i>
+        <i data-lucide="x" class="w-6 h-6 text-white" aria-hidden="true"></i>
     </button>
 
     <div class="w-full h-full flex items-center justify-center p-4 md:p-8" onclick="event.stopPropagation()">
@@ -115,7 +115,7 @@ Parameters:
                     <div class="hidden duration-700 ease-in-out w-full h-full absolute inset-0" data-carousel-item>
                         <div class="w-full h-full flex items-center justify-center">
                             <div class="absolute inset-0 flex items-center justify-center">
-                                <i data-lucide="loader-2" class="w-16 h-16 text-white/50 animate-spin"></i>
+                                <i data-lucide="loader-2" class="w-16 h-16 text-white/50 animate-spin" aria-hidden="true"></i>
                             </div>
                             {{ $img := resources.GetMatch $image.src }}
                             {{ if $img }}
@@ -134,15 +134,15 @@ Parameters:
                 {{ end }}
             </div>
 
-            <button type="button" class="absolute top-1/2 -translate-y-1/2 start-4 z-30 flex items-center justify-center h-12 w-12 cursor-pointer group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline" data-carousel-prev onclick="event.stopPropagation()">
+            <button type="button" class="absolute top-1/2 -translate-y-1/2 start-4 z-30 flex items-center justify-center h-12 w-12 cursor-pointer group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white focus-visible:outline" data-carousel-prev onclick="event.stopPropagation()">
                 <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white/30 group-hover:bg-white/50 transition-colors duration-300">
-                    <i data-lucide="chevron-left" class="w-6 h-6 text-white rtl:rotate-180"></i>
+                    <i data-lucide="chevron-left" class="w-6 h-6 text-white rtl:rotate-180" aria-hidden="true"></i>
                     <span class="sr-only">Previous</span>
                 </span>
             </button>
-            <button type="button" class="absolute top-1/2 -translate-y-1/2 end-4 z-30 flex items-center justify-center h-12 w-12 cursor-pointer group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline" data-carousel-next onclick="event.stopPropagation()">
+            <button type="button" class="absolute top-1/2 -translate-y-1/2 end-4 z-30 flex items-center justify-center h-12 w-12 cursor-pointer group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white focus-visible:outline" data-carousel-next onclick="event.stopPropagation()">
                 <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white/30 group-hover:bg-white/50 transition-colors duration-300">
-                    <i data-lucide="chevron-right" class="w-6 h-6 text-white rtl:rotate-180"></i>
+                    <i data-lucide="chevron-right" class="w-6 h-6 text-white rtl:rotate-180" aria-hidden="true"></i>
                     <span class="sr-only">Next</span>
                 </span>
             </button>

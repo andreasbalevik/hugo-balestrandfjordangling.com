@@ -2,6 +2,8 @@ function setupMobileMenu() {
   const button = document.querySelector('[data-collapse-toggle="navbar-sticky"]');
   const menu = document.getElementById("navbar-sticky");
   if (!button || !menu) return;
+  const headerNav = button.closest("nav");
+  if (!headerNav) return;
 
   const focusableSelector =
     'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
@@ -10,13 +12,27 @@ function setupMobileMenu() {
 
   function setMenu(open) {
     if (open) {
+      previousOverflow = document.body.style.overflow;
+      document.body.style.overflow = "hidden";
       menu.classList.remove("hidden");
+      headerNav.setAttribute("role", "dialog");
+      headerNav.setAttribute("aria-modal", "true");
+      headerNav.setAttribute("aria-label", "Navigation menu");
+      menu.setAttribute("role", "navigation");
+      menu.setAttribute("aria-label", "Main navigation");
       button.setAttribute("aria-expanded", "true");
       button.setAttribute("aria-label", "Close navigation menu");
       button.querySelector(".closed-icon")?.classList.add("hidden");
       button.querySelector(".open-icon")?.classList.remove("hidden");
     } else {
       menu.classList.add("hidden");
+      headerNav.removeAttribute("role");
+      headerNav.removeAttribute("aria-modal");
+      headerNav.removeAttribute("aria-label");
+      menu.removeAttribute("role");
+      menu.removeAttribute("aria-label");
+      document.body.style.overflow = previousOverflow || "";
+      previousOverflow = "";
       button.setAttribute("aria-expanded", "false");
       button.setAttribute("aria-label", "Open navigation menu");
       button.querySelector(".closed-icon")?.classList.remove("hidden");
@@ -25,6 +41,7 @@ function setupMobileMenu() {
   }
 
   let locked = false;
+  let previousOverflow = "";
 
   button.addEventListener("click", function () {
     if (locked) return;
@@ -57,9 +74,7 @@ function setupMobileMenu() {
     // The toggle sits before the menu in the DOM, so forward Tab from it
     // enters the menu first. While the overlay is open, keep focus cycling
     // through the toggle and the menu instead of reaching the page behind it.
-    const focusables = [button].concat(
-      Array.from(menu.querySelectorAll(focusableSelector))
-    );
+    const focusables = Array.from(headerNav.querySelectorAll(focusableSelector));
     const first = focusables[0];
     const last = focusables[focusables.length - 1];
     const active = document.activeElement;

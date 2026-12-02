@@ -8,12 +8,12 @@
   {{ end }}
 {{ end }}
 
-<article class="w-full h-full bg-white border border-fjord-pale rounded-lg overflow-hidden shadow group focus-within:ring-2 focus-within:ring-primary">
+<article class="w-full h-full bg-white border border-fjord-pale rounded-lg overflow-hidden group focus-within:ring-2 focus-within:ring-primary">
   <a href="{{ .RelPermalink }}" class="flex flex-col h-full focus-visible:outline-none">
 
     <div class="relative">
       {{ range first 1 .Params.images }}
-        {{ partial "components/images/image.html" (dict "src" .src "alt" .alt "preset" "thumbnail") }}
+        {{ partial "components/images/image.html" (dict "src" .src "alt" "" "preset" "thumbnail") }}
       {{ end }}
     </div>
 
@@ -23,7 +23,7 @@
       </div>
 
       <div class="flex-1">
-        <h2 class="text-xl md:text-2xl font-medium text-balance text-gray-900 group-hover:text-primary-dark transition-colors duration-200">
+        <h2 class="text-xl md:text-2xl font-medium text-balance break-words text-gray-900 group-hover:text-primary-dark transition-colors duration-200">
           {{ .Title }}
         </h2>
 
@@ -34,7 +34,7 @@
         {{ end }}
       </div>
 
-      <div class="mt-4 flex items-end justify-between gap-x-4 border-t border-fjord-pale pt-4 text-sm">
+      <div class="mt-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-3 border-t border-fjord-pale pt-4 text-sm">
         {{ with $minPrice }}
         <span class="flex flex-col">
           <span class="text-xs font-medium text-gray-700">From</span>
