@@ -354,7 +354,6 @@ collections:
                 fields:
                   - { label: 'Title', name: 'title', widget: 'string' }
                   - { label: 'Description', name: 'description', widget: 'text' }
-                  - { label: 'Icon (SVG path d)', name: 'icon', widget: 'hidden', hint: 'Paste the SVG path d attribute here' }
 
           - label: "Brand statement"
             name: "statement"

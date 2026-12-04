@@ -6,8 +6,7 @@ description: Go local with Captain Tor. Private Excursions. See Glaciers,
 action_button: Start your adventure
 images:
   - src: images/frihet-følelser-og-sognefjorden-med-kaptein-tor.jpg
-    alt: Captain Tor in Sognefjord - freedom and feelings while fishing in the
-      Norwegian fjords
+    alt: A person in a green jacket raises their arms aboard a boat on the Sognefjord
 categories:
   title: Choose Your Experience
 recommended:
@@ -22,16 +21,12 @@ usp:
     - title: 4th Generation Local
       description: Born and bred by the Sognefjord. I share the secrets, history, and
         stories of my heritage. It's a love letter to the Fjords
-      icon: M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z
     - title: The Human Edge
       description: No middlemen, no scripts. A genuine connection with your Captain's
         established fjord programs. Private Tours, B2C & Card payment only.
-      icon: M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z
     - title: Simplicity Creates Emotions
       description: We focus on the raw luxury of nature. Exploring, storytelling,
         fishing, and the magic of the moments.
-      icon: M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0
-        00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z
 statement:
   quote: Simplicity creates emotions. No middlemen, no scripts — just the raw
     luxury of the Sognefjord, shared by the local captain who lives it.

@@ -57,9 +57,11 @@ function registerDialogs() {
       restoreDialogState(dialog);
     });
 
-    // Backdrop click: target is the dialog itself, outside any content.
+    // Backdrop click: the native dialog itself or the booking backdrop wrapper.
     dialog.addEventListener("click", function (e) {
-      if (e.target === dialog) closeDialog(dialog);
+      if (e.target === dialog || e.target.classList?.contains("booking-backdrop")) {
+        closeDialog(dialog);
+      }
     });
   });
 }
@@ -165,6 +167,17 @@ class CarouselComponent {
 
 document.addEventListener("DOMContentLoaded", function () {
   setupModals();
+
+  const dateInput = document.getElementById("date");
+  if (dateInput) {
+    const today = new Date();
+    const localToday = [
+      today.getFullYear(),
+      String(today.getMonth() + 1).padStart(2, "0"),
+      String(today.getDate()).padStart(2, "0"),
+    ].join("-");
+    dateInput.min = localToday;
+  }
 
   const carousels = new Map();
   document.querySelectorAll("[data-carousel]").forEach(function (el) {
