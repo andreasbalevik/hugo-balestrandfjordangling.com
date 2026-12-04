@@ -1,17 +1,17 @@
 ---
-title: Booking Confirmation
+title: Booking request received
+description: "Your booking request has arrived. Captain Tor replies by email within 24 hours with confirmation and payment details."
 robots: noindex, nofollow
 sitemap:
   disable: true
 ---
-Check your email within 24 hours — I'll send you all the details and payment information.
+## What happens next
 
- **I check for request 08:00am and 09:00pm -** **Lost the email? Check your spam folder!** 
+I'll email you within 24 hours with confirmation, the details and payment information. I check booking requests at 08:00 and 21:00.
 
-## The Essentials
+If you cannot find my email, check your spam folder. If you have not received confirmation within 48 hours, email us or send an SMS using the contact details below.
 
-* **Email confirmation** arrives within 24 hours.
-* **Contact us if you have not received confirmation within 48 hours, mail or SMS!**
+## Payment and cancellations
 * **Payment** is due when you arrive (card payment only)
 * **Cancellations** by email up to 2 working days before
 

@@ -1,3 +1,6 @@
+{{ $prices := .Params.product_info.prices | default (slice) }}
+{{ $validPrices := where $prices "person_number" "gt" 0 }}
+
 {{/*
   Activity Booking Modal Form — renders a native <dialog> for booking requests
 
@@ -16,7 +19,7 @@
     - Draft price script at the bottom of this partial
 */}}
 <!-- Booking Button -->
-{{ partial "components/buttons/booking" (dict "text" "Make a request") }}
+{{ partial "components/buttons/booking" (dict "text" "Request a booking" "title" .Title) }}
 
 <!-- Booking Modal -->
 <dialog id="crud-modal"
@@ -28,8 +31,8 @@
         <article class="relative bg-white rounded-lg shadow border border-fjord-pale">
             <!-- Modal Header -->
             <header class="flex items-center justify-between p-4 md:p-6 border-b border-fjord-pale">
-                <h3 id="modal-title" tabindex="-1" class="mt-0 mb-0 text-xl md:text-2xl lg:text-3xl font-medium text-balance text-gray-900">
-                    Make a request
+                <h3 id="modal-title" tabindex="-1" class="mt-0 mb-0 text-xl md:text-2xl font-medium text-balance text-gray-900">
+                    Request a booking
                 </h3>
                 <button type="button"
                     class="inline-flex justify-center items-center transition-colors duration-300 w-11 h-11 rounded-lg hover:bg-gray-200 hover:text-gray-900 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline"
@@ -42,7 +45,7 @@
             <!-- Booking Form -->
             <form class="p-6 md:p-8" name="booking" method="POST" data-netlify="true" action="/request_confirmation">
                 <p id="modal-intro" class="mb-6 p-4 border border-primary/20 rounded-lg bg-fjord-light text-sm text-gray-700 leading-relaxed">
-                    You book directly with us — no agency, no booking fees.
+                    Request your preferred date and time directly with us — no agency, no booking fees. Captain Tor will reply by email within 24 hours.
                 </p>
 
                 <div class="grid gap-6 mb-6 grid-cols-2">
@@ -55,12 +58,12 @@
                     <div class="col-span-2 p-4 md:p-4 bg-fjord-light rounded-lg border border-fjord-pale">
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                             {{ with index .Params.images 0 }}
-                            <div class="md:col-span-1">
+                            <div class="hidden md:block md:col-span-1">
                                     {{ partial "components/images/image.html" (dict "src" .src "alt" .alt "preset" "thumbnail") }}
                             </div>
                             {{ end }}
                             <div class="md:col-span-2 flex flex-col justify-center">
-                                <h4 class="mt-0 mb-6 text-lg md:text-xl lg:text-2xl font-medium text-balance text-gray-900">{{ .Title }}</h4>
+                                <h4 class="mt-0 mb-4 md:mb-6 text-lg md:text-xl font-medium text-balance text-gray-900">{{ .Title }}</h4>
                                 <div class="space-y-2">
                                     {{ with .Params.product_info.duration }}
                                     <div class="flex items-center text-base">
@@ -73,40 +76,42 @@
                         </div>
                     </div>
 
+                    <p class="col-span-2 text-sm leading-relaxed text-gray-700">Fields marked * are required.</p>
+
                     <!-- Full Name -->
                     <div class="col-span-2 sm:col-span-1">
-                        <label for="name" class="block mb-4 text-base font-semibold text-gray-900">Full Name *</label>
+                        <label for="name" class="block mb-4 text-base font-semibold text-gray-900">Full name *</label>
                         <input type="text" name="name" id="name" autocomplete="name"
-                            class="bg-gray-50 border border-gray-300 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300"
+                            class="bg-gray-50 border border-gray-500 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300"
                             placeholder="Enter full name" autocomplete="name" required>
                     </div>
 
                     <!-- Email -->
                     <div class="col-span-2 sm:col-span-1">
-                        <label for="email" class="block mb-4 text-base font-semibold text-gray-900">Your email *</label>
+                        <label for="email" class="block mb-4 text-base font-semibold text-gray-900">Email *</label>
                         <input type="email" id="email" name="email" autocomplete="email" spellcheck="false"
-                            class="bg-gray-50 border border-gray-300 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300"
+                            class="bg-gray-50 border border-gray-500 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300"
                             placeholder="name@example.com" autocomplete="email" spellcheck="false" required>
                     </div>
 
                     <!-- Date -->
                     <div class="col-span-2 sm:col-span-1">
-                        <label for="date" class="block mb-4 text-base font-semibold text-gray-900">Date *</label>
+                        <label for="date" class="block mb-4 text-base font-semibold text-gray-900">Preferred date *</label>
                         <div class="relative">
                             <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
                                 <i data-lucide="calendar" class="w-4 h-4 text-gray-700" aria-hidden="true"></i>
                             </div>
                             <input id="date" name="date" type="date" autocomplete="off"
-                                class="bg-gray-50 border border-gray-300 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full ps-10 p-4 transition-colors duration-300"
+                                class="bg-gray-50 border border-gray-500 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full ps-10 p-4 transition-colors duration-300"
                                 autocomplete="off" required>
                         </div>
                     </div>
 
                     <!-- Time -->
                     <div class="col-span-2 sm:col-span-1">
-                        <label for="time" class="block mb-4 text-base font-semibold text-gray-900">Time *</label>
+                        <label for="time" class="block mb-4 text-base font-semibold text-gray-900">Preferred time *</label>
                         <select id="time" name="time"
-                            class="bg-gray-50 border border-gray-300 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300 cursor-pointer">
+                            class="bg-gray-50 border border-gray-500 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300 cursor-pointer">
                             <option value="09:00">09:00</option>
                             <option value="12:00">12:00</option>
                             <option value="15:00">15:00</option>
@@ -116,35 +121,36 @@
 
                     <!-- Total Guests -->
                     <div class="col-span-2 sm:col-span-1">
-                        <label for="people" class="block mb-4 text-base font-semibold text-gray-900">Total Guests *</label>
-                        <select id="people" name="people"
-                            class="bg-gray-50 border border-gray-300 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300 cursor-pointer">
-                            {{ range .Params.product_info.prices }}
+                        <label for="people" class="block mb-4 text-base font-semibold text-gray-900">Number of guests *</label>
+                        <select id="people" name="people" required
+                            class="bg-gray-50 border border-gray-500 text-gray-900 text-base rounded-lg focus:ring-primary focus:border-primary block w-full p-4 transition-colors duration-300 cursor-pointer">
+                            {{ range $validPrices }}
                             <option value="{{ .person_number }}" data-price="{{ .price }}">{{ .person_number }}</option>
                             {{ end }}
                         </select>
-                        {{ with .Params.product_info.prices }}
-                        <p class="mt-1 text-sm text-gray-700">
-                            Maximum capacity: {{ range last 1 . }}{{ .person_number }}{{ end }} people
-                        </p>
+                        {{ with $validPrices }}
+                        {{ $maxGuests := (index . 0).person_number }}
+                        {{ range . }}{{ if gt .person_number $maxGuests }}{{ $maxGuests = .person_number }}{{ end }}{{ end }}
+                        <p class="mt-1 text-sm text-gray-700">Maximum capacity: {{ $maxGuests }} people</p>
                         {{ end }}
                     </div>
 
                     <!-- Total Price -->
                     <div class="col-span-2 sm:col-span-1">
-                        <label for="price-visible" class="block mb-4 text-base font-semibold text-gray-900">Total Price</label>
+                        <label for="price-visible" class="block mb-4 text-base font-semibold text-gray-900">Total price</label>
                         <input type="text" id="price-visible" name="total_price"
-                            class="bg-gray-100 border border-gray-300 text-gray-900 text-base rounded-lg block w-full p-4"
-                            value="{{ range first 1 .Params.product_info.prices }}{{ partial "components/format/price" .price }}{{ end }},- NOK" readonly>
+                            class="bg-gray-100 border border-gray-500 text-gray-900 text-base rounded-lg block w-full p-4"
+                            value="{{ range first 1 $validPrices }}{{ partial "components/format/price" .price }}{{ end }},- NOK" readonly>
                         <p id="price-status" role="status" aria-live="polite" aria-atomic="true" class="sr-only"></p>
                     </div>
 
                     <!-- Message -->
                     <div class="col-span-2">
                         <label for="message" class="block mb-4 text-base font-semibold text-gray-900">Message *</label>
-                        <textarea id="message" name="message" rows="4"
-                            class="block p-4 w-full text-base text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-primary focus:border-primary transition-colors duration-300"
-                            placeholder="Tell us about yourself…" required></textarea>
+                        <p id="message-help" class="mb-4 text-sm leading-relaxed text-gray-700">Tell us about your group and any questions or special requests.</p>
+                        <textarea id="message" name="message" rows="4" aria-describedby="message-help"
+                            class="block p-4 w-full text-base text-gray-900 bg-gray-50 rounded-lg border border-gray-500 focus:ring-primary focus:border-primary transition-colors duration-300"
+                            required></textarea>
                     </div>
 
                 </div>
@@ -152,7 +158,7 @@
                 <!-- Important Notice -->
                 <div class="p-4 mb-6 border border-fjord-pale rounded-lg bg-white">
                     <p class="text-sm leading-relaxed m-0">
-                        <strong class="text-gray-900">Important:</strong> Your request is confirmed only after you receive a confirmation email. Payment is due on the day of the tour. Cancellations by email up to 2 working days before.
+                        <strong class="text-gray-900">Important:</strong> Your booking is confirmed only after you receive a confirmation email. Payment is due on the day of the tour (card payment only). Cancellations by email up to 2 working days before.
                     </p>
                 </div>
 
@@ -163,7 +169,7 @@
 
                 <!-- Submit Button -->
                 <div class="flex justify-center">
-                    {{ partial "components/buttons/button" (dict "text" "Submit Request" "variant" "submit") }}
+                    {{ partial "components/buttons/button" (dict "text" "Send booking request" "variant" "submit") }}
                 </div>
 
             </form>
@@ -174,7 +180,14 @@
 <script>
     document.addEventListener("DOMContentLoaded", function () {
         const peopleSelect = document.querySelector('select[name="people"]');
+        const dateInput = document.querySelector('#date');
         const priceVisible = document.querySelector('#price-visible');
+
+        if (dateInput) {
+            const today = new Date();
+            today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+            dateInput.min = today.toISOString().slice(0, 10);
+        }
         const priceStatus = document.querySelector('#price-status');
 
         if (peopleSelect && priceVisible) {

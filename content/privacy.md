@@ -31,12 +31,11 @@ We use these details only to handle your request and the trip it concerns. We do
 
 ## Hosting and technical delivery
 
-This site is hosted by Netlify, which processes the technical data required to serve pages and to forward form submissions. As with any web server, this includes your IP address and the details of your request. The site's typeface is delivered by altinncdn.no, a font service operated by the Norwegian Digitalisation Agency (Digdir), which receives your IP address to send the font files and sets no cookies.
+This site is hosted by Netlify, which processes the technical data required to serve pages and to forward form submissions. As with any web server, this includes your IP address and the details of your request. The site's typeface, Inter, is served from this site itself, so your browser contacts no font service.
 
 ## Third-party services
 
 - **Netlify** — hosting and form handling for the booking request. https://www.netlify.com/privacy/
-- **altinncdn.no** (Norwegian Digitalisation Agency) — the Inter web font. https://www.digdir.no/
 
 Our social media and external links are ordinary links. Following one takes you to another service that handles your data under its own policy; we do not load content from those services into this site, and the Search Console verification meta tag is a static file detail, not tracking.
 

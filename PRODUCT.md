@@ -36,7 +36,7 @@ Exclusive private tours with a 4th-generation local captain, not mass tourism or
 
 ## Evidence on Hand
 
-- Press: TV series "People of the North", a KAYAK guide mention, social profiles, a Captain Tor quote. No testimonials, ratings or review scores exist on the site; never fabricate proof.
+- Press: TV series "People of the North", a KAYAK guide mention, social profiles, a Captain Tor quote. Ratings and reviews may be shown; every claim must be real and attributable, never fabricated.
 
 ## Product Principles
 

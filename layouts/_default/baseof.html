@@ -8,11 +8,15 @@
      the body.
   2. The skip link text is English ("Skip to main content") to match the site's
      lang="en"; the theme shipped a Norwegian label.
-  3. Header, footer and the single main#main-content are unchanged. No extra
+  3. The theme turns on smooth anchor scrolling; motion-reduce:scroll-auto
+     switches it off for visitors who ask for reduced motion.
+  4. wrap-anywhere on the body: a long word breaks instead of pushing the page
+     wider when text is enlarged (WCAG 1.4.4, 1.4.10).
+  5. Header, footer and the single main#main-content are unchanged. No extra
      skip link is added.
 */}}
 <!DOCTYPE html>
-<html lang="{{ .Lang }}">
+<html lang="{{ .Lang }}" class="motion-reduce:scroll-auto">
 
 <head>
   {{ partial "seo/meta.html" . }}
@@ -24,7 +28,7 @@
   {{ partial "custom-script-head.html" . }}
 </head>
 
-<body>
+<body class="wrap-anywhere">
 
   <a href="#main-content"
      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-1/2 focus:-translate-x-1/2 focus:z-[120] focus:inline-flex focus:items-center focus:min-h-11 focus:px-4 focus:py-2 focus:bg-white focus:text-gray-900 focus:rounded-lg focus:shadow focus:outline-2 focus:outline-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline focus-visible:outline-solid">
@@ -43,6 +47,9 @@
 
   {{ partial "custom-script.html" . }}
 
+  {{ if hugo.IsDevelopment }}
+  <!-- impeccable-live-anchor -->
+  {{ end }}
 </body>
 
 </html>

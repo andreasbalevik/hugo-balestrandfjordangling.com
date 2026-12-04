@@ -9,7 +9,8 @@
      is why it is easy to miss when auditing the header and footer.
 
   Everything else (markup, aria-label, visibility after 100px of scroll,
-  smooth scroll to top) is unchanged.
+  scroll to top) is unchanged, except that the scroll is instant when the
+  visitor prefers reduced motion.
 */}}
 <button onclick="scrollToTop()" id="scroll-to-top" data-backstop-hide="scroll-to-top"
         aria-label="{{ i18n "scrollToTop" | default "Gå til toppen" }}"
@@ -39,7 +40,7 @@
     function scrollToTop() {
         window.scrollTo({
             top: 0,
-            behavior: 'smooth'
+            behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
         });
     }
 </script>

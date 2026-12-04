@@ -1,11 +1,12 @@
 {{/*
   Section heading — keeps section titles and optional descriptions consistent.
 
-  The component intentionally avoids decorative labels and divider bars. The site
-  should read like a small family business, not a marketing template.
+  The component renders the section title, the optional eyebrow and the optional
+  divider bar. The heading is left-aligned by default so it sits on the same left
+  edge as the content it introduces; pass `alignment "center"` for a centered block.
 */}}
 
-{{ $alignment := .alignment | default "center" }}
+{{ $alignment := .alignment | default "left" }}
 {{ $isCentered := eq $alignment "center" }}
 {{ $headerClass := .class | default "" }}
 {{ $headerAlignmentClass := .headerAlignmentClass | default (cond $isCentered "text-center" "text-left") }}

@@ -8,10 +8,10 @@
 {{ if or .Params.quality .Params.information.options.varde_experience_quality }}
 <div class="flex items-center justify-between mb-3">
     {{ with .Params.quality }}
-    <span class="text-sm font-semibold text-primary-dark uppercase tracking-widest">{{ . }}</span>
+    <span class="text-sm font-semibold text-primary-dark">{{ . }}</span>
     {{ end }}
     {{ with .Params.information.options.varde_experience_quality }}
-    <img class="w-20 h-auto" width="503" height="149" loading="lazy" alt="Varde Experience Quality" src="/images/varde-experience-quality.png" />
+    <img class="w-20 h-auto" width="240" height="71" loading="lazy" alt="Varde Experience Quality" src="/images/varde-experience-quality-240.png" />
     {{ end }}
 </div>
 {{ end }}

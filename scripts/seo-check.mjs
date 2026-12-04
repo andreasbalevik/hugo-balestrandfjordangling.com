@@ -473,10 +473,10 @@ function checkReachability(root, pages) {
 // Filer for AI-agenter: llms.txt, index.json og index.txt
 // ---------------------------------------------------------------------------
 
-// llms.txt skal beskrive de faktiske sidene. Den genereres fra innholdet, men
-// en fri tekst kan fortsatt navngi produkter som ikke finnes, og en mal-endring
-// kan gjøre listen ufullstendig. Kontroller at hver innholdsside i sitemap er
-// nevnt med sin URL, og at ingen lenke peker på en side som ikke finnes.
+// llms.txt beskriver de overordnede sidene og bookingflyten, mens /index.txt
+// lister hver side som Markdown. Til sammen skal de to filene dekke alle
+// innholdssider i sitemap: enten omtaler llms.txt siden, eller index.txt lister
+// den som Markdown. En mal-endring i én av dem kan gjøre dekningen ufullstendig.
 function llmsLinkPaths(text) {
   const paths = new Set()
   for (const match of text.matchAll(/\]\((\S+?)\)/g)) {
@@ -489,7 +489,25 @@ function llmsLinkPaths(text) {
   return paths
 }
 
+// Markdown-listen i index.txt har formen "<url>/index.md<TAB><tittel>" per linje.
+function markdownListPaths(text) {
+  const paths = new Set()
+  for (const line of text.split("\n")) {
+    const url = line.split("\t")[0]
+    if (!url.startsWith("http")) continue
+    try {
+      paths.add(normalizeUrlPath(new URL(url).pathname))
+    } catch {
+      // ignorer linjer som ikke er URL-er
+    }
+  }
+  return paths
+}
+
 function checkAgentFiles(root, pages, sitemapLocs) {
+  const txtPath = join(root, "index.txt")
+  const txtText = existsSync(txtPath) ? readFileSync(txtPath, "utf8") : null
+
   const llmsPath = join(root, "llms.txt")
   if (!existsSync(llmsPath)) {
     error("llms.txt mangler i output")
@@ -500,8 +518,9 @@ function checkAgentFiles(root, pages, sitemapLocs) {
     }
     const linked = llmsLinkPaths(text)
 
-    // Hver side i sitemap skal være omtalt, ellers får agenten et ufullstendig
-    // bilde av nettstedet.
+    // Hver side i sitemap skal være dekket av llms.txt eller av Markdown-listen
+    // i index.txt, ellers får agenten et ufullstendig bilde av nettstedet.
+    const markdown = txtText ? markdownListPaths(txtText) : new Set()
     const missing = []
     for (const loc of sitemapLocs) {
       let pathname
@@ -511,7 +530,8 @@ function checkAgentFiles(root, pages, sitemapLocs) {
         continue
       }
       if (pathname === "/" || pathname.endsWith(".xml") || pathname.endsWith(".txt")) continue
-      if (!linked.has(pathname)) missing.push(pathname)
+      if (linked.has(pathname) || markdown.has(posix.join(pathname, "index.md"))) continue
+      missing.push(pathname)
     }
     if (missing.length > 0) {
       error(`llms.txt mangler ${missing.length} side(r) fra sitemap: ${missing.slice(0, 5).join(", ")}${missing.length > 5 ? ", …" : ""}`)
@@ -543,12 +563,23 @@ function checkAgentFiles(root, pages, sitemapLocs) {
     }
   }
 
-  const txtPath = join(root, "index.txt")
-  if (existsSync(txtPath)) {
-    const text = readFileSync(txtPath, "utf8")
-    const match = text.match(/^Pages:\s*(\d+)\s*$/m)
+  if (txtText !== null) {
+    const match = txtText.match(/^Pages:\s*(\d+)\s*$/m)
     if (match && sitemapLocs.length > 0 && Number(match[1]) !== sitemapLocs.length) {
       error(`index.txt: Pages er ${match[1]}, men sitemap har ${sitemapLocs.length} oppføringer`)
+    }
+
+    // Hver Markdown-lenke skal peke på en fil som finnes i output, og antallet
+    // skal stemme med hvor mange som faktisk ble bygget.
+    const markdown = markdownListPaths(txtText)
+    const declared = txtText.match(/^Markdown:\s*(\d+)\s*$/m)
+    if (declared && Number(declared[1]) !== markdown.size) {
+      error(`index.txt: Markdown er ${declared[1]}, men listen har ${markdown.size} oppføringer`)
+    }
+    for (const pathname of markdown) {
+      if (!resolveInternalRef(root, pathname)) {
+        error(`index.txt lenker til en Markdown-fil som ikke finnes i output (${pathname})`)
+      }
     }
   }
 }

@@ -1,4 +1,3 @@
-local_backend: false
 editor:
   preview: false
 site_url: https://balestrandfjordangling.com
@@ -6,7 +5,16 @@ display_url: https://balestrandfjordangling.com
 backend:
   name: git-gateway
   branch: master
+  commit_messages:
+    create: 'CMS: opprett {{collection}} “{{slug}}”'
+    update: 'CMS: oppdater {{collection}} “{{slug}}”'
+    delete: 'CMS: slett {{collection}} “{{slug}}”'
+    uploadMedia: 'CMS: last opp “{{path}}”'
+    deleteMedia: 'CMS: slett bilde “{{path}}”'
 media_folder: /assets/images
+media_processing:
+  enabled: true
+  strip_metadata: true
 public_folder: 'images'
 collections:
   - name: 'activities'
@@ -157,11 +165,13 @@ collections:
                 name: "person_number"
                 widget: "number"
                 value_type: "int"
+                min: 1
                 hint: "Keep the rows in ascending order by person number. This row number decides which total applies to a booking of that group size."
               - label: "Total price (NOK)"
                 name: "price"
                 widget: "number"
                 value_type: "int"
+                min: 0
                 hint: "Total price for this group size in NOK, not a per-person rate."
 
       - { label: 'Body', name: 'body', widget: 'markdown' }
@@ -238,6 +248,51 @@ collections:
           - { label: 'Question', name: 'question', widget: 'string' }
           - { label: 'Answer', name: 'answer', widget: 'markdown' }
       - { label: "Keywords (optional)", name: "keywords", widget: "list", required: false, hint: "Optional metadata only. Search engines ignore the meta keywords tag, so this does not affect search ranking." }
+      - { label: 'Cms', name: 'cms', widget: 'hidden', default: true }
+
+  - name: 'logbook'
+    label: 'Logbook'
+    label_singular: 'Logbook story'
+    description: 'Personal stories and local perspectives from Captain Tor.'
+    media_folder: /assets/images
+    public_folder: 'images'
+    folder: 'content/logbook'
+    path: "{{slug}}/index"
+    preview_path: "logbook/{{dirname}}"
+    summary: "{{title}}"
+    sortable_fields: ['date', 'title']
+    create: true
+    slug: '{{slug}}-{{minute}}{{second}}'
+    filter:
+      field: cms
+      value: true
+    fields:
+      - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Short description', name: 'description', widget: 'text', pattern: ['^.{0,160}$', 'Max 160 characters'] }
+      - { label: 'Publication date', name: 'date', widget: 'datetime', default: '{{now}}', hint: 'Set automatically when the story is created; leave unchanged after publication.' }
+      - label: 'Images'
+        name: 'images'
+        widget: 'list'
+        collapsed: true
+        min: 1
+        max: 10
+        media_folder: /assets/images
+        public_folder: 'images'
+        summary: '{{fields.src}}'
+        fields:
+          - { label: 'Image Source', name: 'src', widget: 'image', required: true }
+          - { label: 'Image Alt', name: 'alt', widget: 'string', required: true, hint: 'Describe what is in the image.' }
+      - { label: 'Body', name: 'body', widget: 'markdown' }
+      - label: "Related activities (optional)"
+        name: "related_activities"
+        widget: "list"
+        required: false
+        min: 1
+        max: 2
+        summary: '{{fields.title}}'
+        hint: 'Shown as a compact list below the story.'
+        field: {label: Activity, name: related_activity, widget: relation, collection: activities, search_fields: ["title"], value_field: '{{slug}}', display_fields: ["quality", "title"]}
+      - { label: 'Article schema', name: 'article', widget: 'hidden', default: true }
       - { label: 'Cms', name: 'cms', widget: 'hidden', default: true }
 
   - name: 'pages'
@@ -470,6 +525,25 @@ collections:
           - { label: 'Body', name: 'body', widget: 'markdown', hint: 'Short description text that appears above the inspirations grid' }
           - { label: "Keywords (optional)", name: "keywords", widget: "list", required: false, hint: "Optional metadata only. Search engines ignore the meta keywords tag, so this does not affect search ranking." }
           
+      - file: "content/logbook/_index.md"
+        label: "Logbook"
+        name: "logbook"
+        delete: false
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: 'Short description', name: 'description', widget: 'text', pattern: ['^.{0,160}$', 'Max 160 characters'], hint: 'Shown in search results and social previews.' }
+          - { label: 'Intro', name: 'body', widget: 'markdown' }
+          - { label: 'Empty logbook note', name: 'empty_note', widget: 'text', hint: 'Shown at the bottom of the logbook until its first story is published.' }
+          - label: 'Captain Tor note'
+            name: 'author_note'
+            widget: 'object'
+            collapsed: true
+            hint: 'Shown below every published logbook story.'
+            fields:
+              - { label: 'Title', name: 'title', widget: 'string' }
+              - { label: 'Text', name: 'text', widget: 'text' }
+              - { label: 'Link label', name: 'link_label', widget: 'string', hint: 'Text for the link to Captain Tor’s profile.' }
+
       - file: "content/request_confirmation/_index.md"
         label: "Request Confirmation" 
         name: "Request"

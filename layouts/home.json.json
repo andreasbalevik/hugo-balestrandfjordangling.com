@@ -8,6 +8,8 @@
   kontrollerer at sitemapPageCount fortsatt stemmer med sitemap.
 */}}
 {{- $sections := len site.Sections -}}
+{{- $logbookLive := partial "logbook-live.html" . -}}
+{{- if not $logbookLive -}}{{- $sections = sub $sections 1 -}}{{- end -}}
 {{- $tags := len (site.GetPage "tags").Pages -}}
 {{- $contentPages := len site.RegularPages -}}
 {{- $data := dict

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-02T06:54:01.204Z",
+  "generatedAt": "2026-12-03T21:06:34.000Z",
   "title": "Design System: Balestrand Fjord Angling",
   "extensions": {
     "colorMeta": {
@@ -34,19 +34,49 @@
           "#dce6e9"
         ]
       },
+      "primary-darker": {
+        "role": "primary",
+        "displayName": "Deep Teal (hover)",
+        "canonical": "#0f4250",
+        "tonalRamp": [
+          "#182e35",
+          "#1d505e",
+          "#207289",
+          "#2294b4",
+          "#3ab7d9",
+          "#7acae0",
+          "#bbdee8",
+          "#ebf2f4"
+        ]
+      },
       "success": {
         "role": "semantic",
         "displayName": "Confirmation Green",
-        "canonical": "#0f7f20",
+        "canonical": "#0b6519",
         "tonalRamp": [
           "#06330d",
           "#094c13",
           "#0c661a",
-          "#0f7f20",
+          "#0b6519",
           "#4b9f58",
           "#87bf90",
           "#b7d9bc",
           "#dbecde"
+        ]
+      },
+      "success-darker": {
+        "role": "semantic",
+        "displayName": "Deep Green (hover)",
+        "canonical": "#07460f",
+        "tonalRamp": [
+          "#15381a",
+          "#166420",
+          "#159426",
+          "#13c32b",
+          "#2aea43",
+          "#70eb80",
+          "#b6ecbd",
+          "#eaf5ec"
         ]
       },
       "warning": {
@@ -138,6 +168,10 @@
         "displayName": "Title",
         "purpose": "Card titles; turns teal on group hover."
       },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "The h4 step: short sub-headings inside prose and small card headings."
+      },
       "body": {
         "displayName": "Body",
         "purpose": "Relaxed prose, comfortable line length."
@@ -149,9 +183,19 @@
     },
     "shadows": [
       {
-        "name": "card-rest",
+        "name": "overlay-rest",
         "value": "0 1px 3px rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
-        "purpose": "The only shadow in the system; static under cards, never grows on hover."
+        "purpose": "Static lift for what floats above the page or sits on a photo: the booking dialog, the tag dropdown, the carousel controls and dots, the to-top button. Never a hover response."
+      },
+      {
+        "name": "photo-rest",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Keeps the carousel image and the text laid over a hero photo readable against the photo."
+      },
+      {
+        "name": "tag-button-rest",
+        "value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        "purpose": "The one sanctioned shadow on an interactive element, on the tag page category buttons."
       }
     ],
     "motion": [
@@ -188,7 +232,7 @@
       "refersTo": "button-primary",
       "description": "Default CTA for links to pages; fjord teal with the established right arrow.",
       "html": "<a class=\"ds-btn-primary\" href=\"#\"><span>View activity</span><svg class=\"ds-arrow\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 12H5m14 0-4 4m4-4-4-4\"/></svg></a>",
-      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#1e6b80;color:#fff;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;text-decoration:none;transition:background-color 200ms}.ds-btn-primary:hover{background:rgb(30 107 128 / 0.9)}.ds-btn-primary:focus-visible{outline:2px solid #1e6b80;outline-offset:2px}.ds-btn-primary .ds-arrow{transition:transform 300ms}.ds-btn-primary:hover .ds-arrow{transform:translateX(4px)}"
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#175a6c;color:#fff;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;text-decoration:none;transition:background-color 200ms}.ds-btn-primary:hover{background:#0f4250}.ds-btn-primary:focus-visible{outline:2px solid #1e6b80;outline-offset:2px}.ds-btn-primary .ds-arrow{transition:transform 300ms}.ds-btn-primary:hover .ds-arrow{transform:translateX(4px)}"
     },
     {
       "name": "Secondary Button",
@@ -204,15 +248,15 @@
       "refersTo": "button-submit",
       "description": "Confirmation green, reserved for form submission in the booking flow.",
       "html": "<button class=\"ds-btn-submit\" type=\"submit\"><span>Send request</span></button>",
-      "css": ".ds-btn-submit{display:inline-flex;align-items:center;background:#0f7f20;color:#fff;border:none;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;cursor:pointer;transition:background-color 200ms}.ds-btn-submit:hover{background:rgb(15 127 32 / 0.9)}.ds-btn-submit:focus-visible{outline:2px solid #1e6b80;outline-offset:2px}"
+      "css": ".ds-btn-submit{display:inline-flex;align-items:center;background:#0b6519;color:#fff;border:none;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;cursor:pointer;transition:background-color 200ms}.ds-btn-submit:hover{background:#07460f}.ds-btn-submit:focus-visible{outline:2px solid #1e6b80;outline-offset:2px}"
     },
     {
       "name": "Story Card",
       "kind": "card",
       "refersTo": "card",
-      "description": "Nature photo, title, necessary info; soft static shadow, teal title on hover, arrow link pinned to the bottom.",
-      "html": "<article class=\"ds-card\"><a class=\"ds-card-link\" href=\"#\" aria-label=\"Read story\"><div class=\"ds-card-img\"></div><div class=\"ds-card-body\"><h3 class=\"ds-card-title\">A morning on the Sognefjord</h3><p class=\"ds-card-text\">What the trip is like, who it suits, and what to bring.</p><span class=\"ds-card-cta\">Read story<svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 12H5m14 0-4 4m4-4-4-4\"/></svg></span></div></a></article>",
-      "css": ".ds-card{width:340px;overflow:hidden;border-radius:8px;border:1px solid #deeef7;background:#fff;box-shadow:0 1px 3px rgb(0 0 0 / 0.1),0 1px 2px -1px rgb(0 0 0 / 0.1)}.ds-card-link{display:flex;flex-direction:column;height:100%;text-decoration:none}.ds-card-link:focus-visible{outline:2px solid #1e6b80;outline-offset:2px}.ds-card-img{aspect-ratio:3/2;background:linear-gradient(160deg,#769ba4,#1d3640)}.ds-card-body{display:flex;flex:1;flex-direction:column;padding:20px}.ds-card-title{margin:0 0 12px;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:20px;line-height:1.375;letter-spacing:-0.01em;color:#1d3640;transition:color 300ms}.ds-card-link:hover .ds-card-title{color:#1e6b80}.ds-card-text{margin:0;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.625;color:#374151}.ds-card-cta{align-self:flex-end;margin-top:auto;padding-top:20px;display:inline-flex;align-items:center;gap:4px;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:15px;color:#374151;transition:color 300ms}.ds-card-link:hover .ds-card-cta{color:#1e6b80}.ds-card-cta .ds-arrow{transition:transform 300ms}.ds-card-link:hover .ds-card-cta .ds-arrow{transform:translateX(2px)}"
+      "description": "Nature photo, title, necessary information and the from-price; bordered and flat, teal title and CTA on hover, no lift.",
+      "html": "<article class=\"ds-card\"><a class=\"ds-card-link\" href=\"#\"><div class=\"ds-card-img\"></div><div class=\"ds-card-body\"><div class=\"ds-card-main\"><h3 class=\"ds-card-title\">A morning on the Sognefjord</h3><p class=\"ds-card-text\">What the trip is like, who it suits, and what to bring.</p></div><div class=\"ds-card-meta\"><span class=\"ds-card-ask\"><span class=\"ds-card-label\">From</span><span class=\"ds-card-price\">1 900,- NOK</span></span><span class=\"ds-card-cta\">View experience<svg class=\"ds-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 12H5m14 0-4 4m4-4-4-4\"/></svg></span></div></div></a></article>",
+      "css": ".ds-card{width:340px;overflow:hidden;border-radius:8px;border:1px solid #deeef7;background:#fff}.ds-card:focus-within{outline:2px solid #1e6b80;outline-offset:2px}.ds-card-link{display:flex;flex-direction:column;height:100%;text-decoration:none}.ds-card-img{aspect-ratio:3/2;background:linear-gradient(160deg,#769ba4,#1d3640)}.ds-card-body{display:flex;flex:1;flex-direction:column;padding:24px}.ds-card-main{flex:1;margin-bottom:16px}.ds-card-title{margin:0;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:20px;line-height:1.375;letter-spacing:-0.01em;color:#1d3640;transition:color 300ms}.ds-card-link:hover .ds-card-title{color:#175a6c}.ds-card-text{margin:12px 0 0;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.625;color:#374151}.ds-card-meta{margin-top:24px;padding-top:20px;border-top:1px solid #deeef7;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;font-size:16px;line-height:1.625}.ds-card-ask{display:flex;flex-direction:column}.ds-card-label{font-weight:500;color:#374151}.ds-card-price{font-weight:600;color:#111827}.ds-card-cta{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:16px;color:#374151;transition:color 200ms}.ds-card-link:hover .ds-card-cta{color:#175a6c}.ds-card-cta .ds-arrow{transition:transform 300ms}.ds-card-link:hover .ds-card-cta .ds-arrow{transform:translateX(2px)}"
     },
     {
       "name": "Activity Meta Badges",
@@ -220,7 +264,7 @@
       "refersTo": "card",
       "description": "Duration and group size with teal icons; used only where the shape informs faster than words.",
       "html": "<div class=\"ds-meta\"><span class=\"ds-badge\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10S2 17.523 2 12Zm11-4a1 1 0 1 0-2 0v4a1 1 0 0 0 .293.707l3 3a1 1 0 0 0 1.414-1.414L13 11.586V8Z\" clip-rule=\"evenodd\"/></svg><span class=\"ds-badge-text\">Duration 3h 30m</span></span><span class=\"ds-badge\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M12 6a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm-1.5 8a4 4 0 0 0-4 4 2 2 0 0 0 2 2h7a2 2 0 0 0 2-2 4 4 0 0 0-4-4h-3Z\" clip-rule=\"evenodd\"/></svg><span class=\"ds-badge-text\">Your group · up to 7</span></span></div>",
-      "css": ".ds-meta{display:flex;align-items:center;gap:20px;font-family:Inter,system-ui,sans-serif;font-size:14px;color:#111827}.ds-badge{display:inline-flex;align-items:center;gap:6px;color:#1e6b80}.ds-badge-text{font-weight:500;color:#111827}"
+      "css": ".ds-meta{display:flex;align-items:center;gap:20px;font-family:Inter,system-ui,sans-serif;font-size:16px;color:#111827}.ds-badge{display:inline-flex;align-items:center;gap:6px;color:#175a6c}.ds-badge-text{font-weight:500;color:#111827}"
     },
     {
       "name": "Section Heading",
@@ -228,15 +272,15 @@
       "refersTo": "card",
       "description": "Title, optional short description, optional small teal divider; no eyebrow by default.",
       "html": "<header class=\"ds-heading\"><h2 class=\"ds-heading-title\">Inspiration from the fjord</h2><div class=\"ds-heading-divider\"></div><p class=\"ds-heading-desc\">Stories and practical tips from our life on the Sognefjord.</p></header>",
-      "css": ".ds-heading{text-align:left;font-family:Inter,system-ui,sans-serif}.ds-heading-title{margin:0 0 20px;font-weight:500;font-size:30px;letter-spacing:-0.025em;color:#111827}.ds-heading-divider{width:48px;height:4px;background:#1e6b80;border-radius:9999px}.ds-heading-desc{margin:16px 0 0;max-width:42rem;font-size:18px;line-height:1.625;color:rgb(17 24 39 / 0.8)}"
+      "css": ".ds-heading{text-align:left;font-family:Inter,system-ui,sans-serif}.ds-heading-title{margin:0 0 20px;font-weight:500;font-size:36px;letter-spacing:-0.025em;color:#111827}.ds-heading-divider{width:48px;height:4px;background:#1e6b80;border-radius:9999px}.ds-heading-desc{margin:16px 0 0;max-width:42rem;font-size:20px;line-height:1.625;color:#1f2937}"
     },
     {
       "name": "Quote Band",
       "kind": "custom",
       "refersTo": "card",
-      "description": "The one large dark surface besides the footer: a personal Captain Tor quote between content sections.",
-      "html": "<section class=\"ds-quote\"><blockquote class=\"ds-quote-text\">Simplicity creates emotions. No middlemen, no scripts, just the raw nature, the good stories, and time by the fjord.</blockquote><cite class=\"ds-quote-cite\">Captain Tor</cite></section>",
-      "css": ".ds-quote{background:#1d3640;padding:48px 32px;text-align:center;border-radius:8px}.ds-quote-text{margin:0 auto;max-width:44rem;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:22px;line-height:1.5;color:#fff}.ds-quote-cite{display:block;margin-top:16px;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#deeef7;font-style:normal}"
+      "description": "The one large dark surface besides the footer: a personal Captain Tor quote between content sections, with a decorative quote glyph in the top-left corner.",
+      "html": "<section class=\"ds-quote\"><div class=\"ds-quote-inner\"><div class=\"ds-quote-mark\" aria-hidden=\"true\">&quot;</div><blockquote class=\"ds-quote-text\">Simplicity creates emotions. No middlemen, no scripts, just the raw nature, the good stories, and time by the fjord.</blockquote><cite class=\"ds-quote-cite\">— Captain Tor</cite></div></section>",
+      "css": ".ds-quote{background:#1d3640;padding:64px 32px}.ds-quote-inner{position:relative;max-width:48rem;margin:0 auto}.ds-quote-mark{position:absolute;top:-24px;left:-16px;font-size:128px;line-height:1;color:rgb(30 107 128 / 0.2);user-select:none}.ds-quote-text{margin:0;position:relative;font-family:Inter,system-ui,sans-serif;font-weight:300;font-style:italic;font-size:24px;line-height:1.625;color:rgb(255 255 255 / 0.9)}.ds-quote-cite{display:block;margin-top:32px;font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#fff;font-style:normal}"
     }
   ],
   "narrative": {

@@ -43,12 +43,16 @@
     {{- end -}}
   {{- end -}}
 {{- end -}}
+{{- if eq .Kind "404" -}}
+  {{- $description = "This page could not be found. Return to the homepage for our private fjord tours and contact details." -}}
+{{- end -}}
 {{- $author := site.Params.author | default site.Title -}}
 {{- $publisher := site.Title -}}
 {{- $robots := .Params.robots | default "index, follow" -}}
 {{- $ctx := os.Getenv "CONTEXT" -}}
 {{- $nonProduction := and (ne $ctx "") (ne $ctx "production") -}}
-{{- if or (eq .Kind "404") $nonProduction -}}
+{{- $emptyLogbook := and (eq .Section "logbook") (not (partial "logbook-live.html" .)) -}}
+{{- if or (eq .Kind "404") $emptyLogbook $nonProduction -}}
   {{- $robots = "noindex, nofollow" -}}
 {{- else if not (in $robots "noindex") -}}
   {{- if not (in $robots "max-image-preview") -}}
@@ -98,6 +102,7 @@
 {{- with .Page.Params.images -}}
   {{- range first 1 . -}}
     {{- $img := resources.GetMatch .src -}}
+    {{- with $.Resources.GetMatch .src -}}{{- $img = . -}}{{- end -}}
     {{- if $img -}}
       {{- $resized := $img.Fill "1200x630 q85 webp" -}}
       {{- $socialImage = $resized.Permalink -}}
@@ -153,6 +158,9 @@
 <meta http-equiv="content-language" content="{{ $languageCode }}">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ "sitemap.xml" | absURL }}">
 <link rel="alternate" type="text/plain" title="llms.txt" href="{{ "llms.txt" | absURL }}">
+{{- with .OutputFormats.Get "MARKDOWN" }}
+<link rel="alternate" type="text/markdown" href="{{ .Permalink }}">
+{{- end }}
 
 <!-- SEO METADATA -->
 <meta name="description" content="{{ $description }}">

@@ -9,11 +9,11 @@
 {{ if .Content }}
 <section class="overflow-hidden" style="background-color: {{ .Params.color }};">
     <div class="container">
-        <h1 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-tight text-balance text-fjord max-w-3xl">
+        <h1 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-tight text-balance text-fjord">
             {{ .Title }}
         </h1>
         <div class="w-12 h-1 bg-primary rounded-full mb-5 md:mb-6"></div>
-        <div class="prose md:prose-lg lg:prose-xl max-w-3xl prose-p:leading-relaxed">
+        <div class="prose prose-lg md:prose-xl max-w-2xl prose-p:leading-relaxed">
             {{ .Content }}
         </div>
     </div>
@@ -27,7 +27,7 @@
         {{ partial "components/section-heading" (dict
             "title" "Highlighted inspiration"
             "alignment" "left"
-            "class" "mb-10 md:mb-12"
+            "class" "mb-12 md:mb-16"
             "showDivider" true
         ) }}
         {{ range . }}
@@ -45,7 +45,7 @@
                 {{ end }}
             </a>
             <div class="lg:col-span-5">
-                <h2 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl font-medium leading-[1.2] tracking-tight text-balance text-fjord">
+                <h2 class="mt-0 mb-5 md:mb-6 text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight text-balance text-fjord">
                     {{ .Title }}
                 </h2>
 
@@ -75,11 +75,11 @@
         {{ partial "components/section-heading" (dict
             "title" "Inspiration from the fjord"
             "alignment" "left"
-            "class" "mb-10 md:mb-12"
+            "class" "mb-12 md:mb-16"
             "showDivider" true
         ) }}
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
             {{ range $story := . }}
             <article class="h-full overflow-hidden rounded-lg border border-fjord-pale bg-white">
                 <a href="{{ $story.RelPermalink }}"
@@ -95,12 +95,12 @@
                         {{ end }}
                     </div>
 
-                    <div class="flex flex-1 flex-col p-5 md:p-6">
+                    <div class="flex flex-1 flex-col p-6 md:p-8">
                         <h3 class="mt-0 mb-3 text-xl md:text-2xl font-medium leading-snug tracking-tight text-balance text-fjord group-hover:text-primary-dark transition-colors duration-300">
                             {{ $story.Title }}
                         </h3>
                         {{ with $story.Params.description }}
-                        <p class="mt-0 line-clamp-3 text-sm md:text-base leading-relaxed text-gray-700">
+                        <p class="mt-0 line-clamp-3 text-base leading-relaxed text-gray-700 text-pretty">
                             {{ . }}
                         </p>
                         {{ end }}
@@ -130,11 +130,11 @@
         {{ partial "components/section-heading" (dict
             "title" "More to discover"
             "alignment" "left"
-            "class" "mb-10 md:mb-12"
+            "class" "mb-12 md:mb-16"
             "showDivider" true
         ) }}
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
             {{ range $story := . }}
             <article class="h-full overflow-hidden rounded-lg border border-fjord-pale bg-white">
                 <a href="{{ $story.RelPermalink }}"
@@ -150,7 +150,7 @@
                         {{ end }}
                     </div>
 
-                    <div class="flex flex-1 flex-col p-5 md:p-6">
+                    <div class="flex flex-1 flex-col p-6 md:p-8">
                         <h3 class="mt-0 mb-5 text-xl md:text-2xl font-medium leading-snug tracking-tight text-balance text-fjord group-hover:text-primary-dark transition-colors duration-300">
                             {{ $story.Title }}
                         </h3>

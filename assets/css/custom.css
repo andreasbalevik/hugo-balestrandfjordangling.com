@@ -20,6 +20,27 @@
   --color-fjord-pale:   #deeef7;
 }
 
+/* ─── Inter, self-hosted ──────────────────────────────────────────────────── */
+/* Two variable files (weights 100-900, Latin plus Latin-1 and Latin Extended-A,  */
+/* subset from Inter 4.1, SIL OFL: static/fonts/inter/LICENSE.txt), so the site   */
+/* contacts no font host. The theme asks for "Inter"; the italic file loads only  */
+/* on pages that use italic. To add a script, re-subset from the full font.       */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter/InterVariable-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter/InterVariable-Italic-latin.woff2") format("woff2");
+}
+
 /* ─── Prose links ─────────────────────────────────────────────────────────── */
 /* The theme's .prose block removes the underline and adds it on hover, and     */
 /* points links at --color-primary (6.05:1 on white). Link colour is           */
@@ -76,4 +97,32 @@ header a[aria-current="page"] {
 .bg-category {
   background-size: auto;
   background-position: center;
+}
+
+/* ─── Content card shell ─────────────────────────────────────────────────── */
+/* Shared by activity, inspiration, logbook and related-activity cards. */
+@utility content-card {
+  @apply w-full h-full bg-white border border-fjord-pale rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-primary;
+}
+
+/* ─── Airy rhythm ─────────────────────────────────────────────────────────── */
+/* Wider side gutters and taller section padding than the theme default, so
+   content breathes on every page. The theme's .container utility is merged, so
+   its max-width and centering stay. */
+@utility container {
+  padding-block: 4rem;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 768px) {
+    padding-inline: 2rem;
+  }
+
+  @media (min-width: 1024px) {
+    padding-block: 6rem;
+  }
+
+  @media (min-width: 1536px) {
+    padding-block: 7rem;
+    padding-inline: 0;
+  }
 }

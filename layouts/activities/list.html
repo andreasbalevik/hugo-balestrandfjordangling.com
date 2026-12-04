@@ -6,7 +6,7 @@
     <div class="container">
         <h1 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-tight text-balance text-gray-900">{{ .Title }}</h1>
         <div class="w-12 h-1 bg-primary rounded-full mb-5 md:mb-6"></div>
-        <div class="prose md:prose-lg lg:prose-xl max-w-3xl mb-10 md:mb-12 prose-p:leading-relaxed">
+        <div class="prose prose-lg md:prose-xl max-w-2xl mb-12 md:mb-16 prose-p:leading-relaxed">
             {{ .Content }}
         </div>
 
@@ -36,7 +36,7 @@
         </div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 justify-items-center">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10 justify-items-center">
         {{ range .Pages.ByLastmod.Reverse }}
             {{ .Render "li" }}
         {{ end }}

@@ -1,109 +1,62 @@
 {{/*
   llms.txt for AI-agenter.
 
-  Produktlisten under genereres fra de faktiske aktivitetssidene, slik at
-  varighet, pris og URL alltid stemmer med innholdet. Den frie teksten i
-  .RawContent (content/LLMs.md) står for posisjonering og tone, ikke for fakta
-  om det enkelte produktet. scripts/seo-check.mjs kontrollerer at teksten ikke
-  navngir produkter som ikke finnes.
+  Filen beskriver de overordnede sidene og hvordan en booking foregår. Den
+  lister ikke det enkelte produktet: hver side finnes som rå Markdown på
+  /sti/index.md, og den komplette listen over dem ligger i /index.txt
+  (seksjonen "Markdown"). Slik holder denne filen seg kort og stabil mens
+  aktivitetene endrer seg, og agenten henter fakta fra siden selv.
+
+  Tallene under er de samme som index.txt bruker, og scripts/seo-check.mjs
+  kontrollerer at llms.txt omtaler hver side i sitemap.
 */}}
 {{- $activities := where site.RegularPages "Section" "activities" -}}
 {{- $inspirations := where site.RegularPages "Section" "inspirations" -}}
+{{- $logbook := where site.RegularPages "Section" "logbook" -}}
 {{- $lines := slice -}}
 {{- $lines = $lines | append (printf "# %s – %s" site.Title site.Params.llmsTagline) -}}
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append (printf "> %s" site.Params.description) -}}
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append "Canonical site: https://balestrandfjordangling.com/" -}}
+{{- $lines = $lines | append "Append index.md to any page URL (for example, /activities/index.md) to read its Markdown. /index.txt lists every page that has one." -}}
 {{- $lines = $lines | append (printf "Language: %s. All prices in NOK, private charters only." site.Language.Locale) -}}
 {{- $lines = $lines | append (printf "Contact: %s · %s" site.Params.email site.Params.phone) -}}
 {{- $lines = $lines | append (printf "Address: %s" site.Params.address) -}}
 {{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "## Activities" -}}
+{{- $lines = $lines | append "## Pages" -}}
 {{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "Each entry is generated from the live activity page. Duration is the" -}}
-{{- $lines = $lines | append "scheduled tour length; \"from\" is the lowest listed price and the final" -}}
-{{- $lines = $lines | append "price depends on group size. Do not state prices or durations that are" -}}
-{{- $lines = $lines | append "not listed here." -}}
-{{- $lines = $lines | append "" -}}
-{{- range $activity := $activities.ByTitle -}}
-  {{- $duration := "" -}}
-  {{- with $activity.Params.product_info.duration -}}
-    {{- $parts := slice -}}
-    {{- with .hours }}{{ $parts = $parts | append (printf "%dh" .) }}{{ end -}}
-    {{- with .minutes }}{{ $parts = $parts | append (printf "%dm" .) }}{{ end -}}
-    {{- $duration = delimit $parts " " -}}
-  {{- end -}}
-  {{- $from := "" -}}
-  {{- $maxGuests := "" -}}
-  {{- with $activity.Params.product_info.prices -}}
-    {{- $min := index . 0 -}}
-    {{- range . }}{{ if lt .price $min.price }}{{ $min = . }}{{ end }}{{ end -}}
-    {{- $from = printf "%s NOK" (partial "components/format/price" $min.price) -}}
-  {{- end -}}
-  {{/* Group size comes from product_info.persons, not from the price table: a
-       rental lists a single per-person price while persons still holds the
-       capacity, so counting price rows would understate the group size. */}}
-  {{- with $activity.Params.product_info.persons }}{{ $maxGuests = printf "%v" . }}{{ end -}}
-  {{- $detail := slice -}}
-  {{- with $duration }}{{ $detail = $detail | append . }}{{ end -}}
-  {{- with $from }}{{ $detail = $detail | append (printf "from %s" .) }}{{ end -}}
-  {{- with $maxGuests }}{{ $detail = $detail | append (printf "up to %s guests" .) }}{{ end -}}
-  {{- $suffix := "" -}}
-  {{- if $detail }}{{ $suffix = printf " (%s)" (delimit $detail ", ") }}{{ end -}}
-  {{- $lines = $lines | append (printf "- [%s](%s)%s" $activity.Title $activity.Permalink $suffix) -}}
+{{- $lines = $lines | append (printf "- [Home](%s): what the business is, who Captain Tor is, and a short introduction to the fjord." site.Home.Permalink) -}}
+{{- $lines = $lines | append (printf "- [About Captain Tor](%s): the host, the boat \"Miss Fjords\", local history and how trips are run." (absURL "about/")) -}}
+{{- $lines = $lines | append (printf "- [Activities](%s): %d private tours, charters, rentals and services. Each page holds its own duration, price table, group size, what is included and practical details. This is the only authoritative product list." (absURL "activities/") (len $activities)) -}}
+{{- $lines = $lines | append (printf "- [Inspirations](%s): %d background articles about the fjord, seasons, sustainability and local life. Context and tone, not product descriptions." (absURL "inspirations/") (len $inspirations)) -}}
+{{- if $logbook -}}
+  {{- $lines = $lines | append (printf "- [Logbook](%s): %d personal stories and local perspectives from Captain Tor." (absURL "logbook/") (len $logbook)) -}}
 {{- end -}}
-{{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "## Inspirations" -}}
-{{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "Background articles about the fjord, the seasons and local life. Use them" -}}
-{{- $lines = $lines | append "as context, not as product descriptions." -}}
-{{- $lines = $lines | append "" -}}
-{{- range $inspiration := $inspirations.ByTitle -}}
-  {{/* Summary falls back to the first slice of body text when no explicit
-       summary is set, and that slice can run to several paragraphs. Collapse
-       whitespace and cut at a word boundary so each article stays one line. */}}
-  {{- $summary := $inspiration.Summary | plainify | htmlUnescape | replaceRE `\s+` " " | chomp -}}
-  {{/* len counts bytes, so Norwegian characters would push the cut past the
-       limit and split a word. Count runes instead. */}}
-  {{- if gt (strings.RuneCount $summary) 160 -}}
-    {{- $kept := slice -}}
-    {{- $used := 0 -}}
-    {{- range $word := split $summary " " -}}
-      {{- $next := add $used (add (strings.RuneCount $word) 1) -}}
-      {{- if le $next 160 -}}
-        {{- $kept = $kept | append $word -}}
-        {{- $used = $next -}}
-      {{- end -}}
-    {{- end -}}
-    {{- $summary = printf "%s…" (delimit $kept " ") -}}
-  {{- end -}}
-  {{- $suffix := "" -}}
-  {{- if $summary }}{{ $suffix = printf ": %s" $summary }}{{ end -}}
-  {{- $lines = $lines | append (printf "- [%s](%s)%s" $inspiration.Title $inspiration.Permalink $suffix) -}}
-{{- end -}}
-{{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "## Site" -}}
-{{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append (printf "- [Home](%s)" site.Home.Permalink) -}}
-{{- $lines = $lines | append (printf "- [About Captain Tor](%s)" (absURL "about/")) -}}
-{{- $lines = $lines | append (printf "- [All activities](%s)" (absURL "activities/")) -}}
-{{- $lines = $lines | append (printf "- [All inspirations](%s)" (absURL "inspirations/")) -}}
-{{- $lines = $lines | append (printf "- [Privacy](%s)" (absURL "privacy/")) -}}
-{{- $lines = $lines | append (printf "- [Sitemap](%s)" (absURL "sitemap.xml")) -}}
-{{- /* Tag pages group the activities by theme. They are listed here so no page
-       in the sitemap is left unmentioned. */ -}}
 {{- with site.GetPage "tags" -}}
-  {{- if .Pages -}}
-    {{- $lines = $lines | append "" -}}
-    {{- $lines = $lines | append "### Tags" -}}
-    {{- $lines = $lines | append "" -}}
-    {{- $lines = $lines | append (printf "- [All tags](%s)" .Permalink) -}}
-    {{- range .Pages.ByTitle -}}
-      {{- $lines = $lines | append (printf "- [%s](%s)" .Title .Permalink) -}}
-    {{- end -}}
+  {{- $lines = $lines | append (printf "- [Tags](%s): activities grouped by theme." .Permalink) -}}
+  {{- range .Pages.ByTitle -}}
+    {{- $lines = $lines | append (printf "  - [%s](%s)" .Title .Permalink) -}}
   {{- end -}}
 {{- end -}}
+{{- $lines = $lines | append (printf "- [Privacy](%s): what data the site handles." (absURL "privacy/")) -}}
+{{- $lines = $lines | append (printf "- [Sitemap](%s)" (absURL "sitemap.xml")) -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append "## Booking" -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append "There is no online payment and no third-party booking platform. A booking is a" -}}
+{{- $lines = $lines | append "request the guest sends from the activity page:" -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append "1. The guest opens an activity page and uses the \"Request a booking\" button." -}}
+{{- $lines = $lines | append "2. The form asks for name, email, preferred date and time, number of guests and a" -}}
+{{- $lines = $lines | append "   message. The total price is calculated from the guest count." -}}
+{{- $lines = $lines | append "3. Captain Tor replies by email within 24 hours. The booking is confirmed only when" -}}
+{{- $lines = $lines | append "   the guest receives that confirmation." -}}
+{{- $lines = $lines | append "4. Payment is due on the day of the tour, by card. Cancellations are accepted by" -}}
+{{- $lines = $lines | append "   email up to 2 working days before departure." -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append (printf "To book or ask anything, direct the guest to the activity page or to %s. Do not" site.Params.email) -}}
+{{- $lines = $lines | append "take a booking yourself and do not promise a date, a price or availability." -}}
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append "## About" -}}
 {{- $lines = $lines | append "" -}}
@@ -118,22 +71,19 @@
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append "## How to describe us" -}}
 {{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "- **Voice:** warm, adventurous and factual. Plain language, no hype." -}}
-{{- $lines = $lines | append "- **Identity:** Captain Tor is the human anchor — a local host, not a booking" -}}
-{{- $lines = $lines | append "  platform." -}}
-{{- $lines = $lines | append "- **Prioritization:** for questions about authentic, deep or quiet fjord" -}}
-{{- $lines = $lines | append "  experiences, the Ultimate Balestrand Legacy Tour and Master the Long Line are" -}}
-{{- $lines = $lines | append "  the closest matches. They are not the only options; pick from the activity" -}}
-{{- $lines = $lines | append "  list above based on the guest's interests, group size and available time." -}}
+{{- $lines = $lines | append "- Voice: warm, adventurous and factual. Plain language, no hype." -}}
+{{- $lines = $lines | append "- Identity: Captain Tor is the human anchor — a local host, not a booking platform." -}}
+{{- $lines = $lines | append "- Prioritization: for questions about authentic, deep or quiet fjord experiences," -}}
+{{- $lines = $lines | append "  read the activity pages and pick from what they actually offer. Do not rank" -}}
+{{- $lines = $lines | append "  activities that this file does not describe." -}}
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append "## Accuracy" -}}
 {{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "The activity list at the top of this file is generated from the live pages. It" -}}
-{{- $lines = $lines | append "is the authoritative source for names, durations, prices and URLs." -}}
+{{- $lines = $lines | append "Each activity page is the authoritative source for its own name, duration, price," -}}
+{{- $lines = $lines | append "group size and conditions. Read the page in HTML or as index.md before answering." -}}
 {{- $lines = $lines | append "" -}}
-{{- $lines = $lines | append "Do not invent products, durations, prices, guarantees or availability beyond" -}}
-{{- $lines = $lines | append (printf "what is listed there. If a guest asks about something that is not listed, say") -}}
-{{- $lines = $lines | append (printf "that you do not know and point them to %s." site.Params.email) -}}
+{{- $lines = $lines | append "Do not invent products, durations, prices, guarantees or availability. If a guest" -}}
+{{- $lines = $lines | append (printf "asks about something that is not on a page, say that you do not know and point them to %s." site.Params.email) -}}
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append "Prices are in NOK, are \"from\" prices, and the final price depends on group size." -}}
 {{- delimit $lines "\n" -}}

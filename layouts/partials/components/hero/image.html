@@ -65,8 +65,8 @@
 {{ $panelClass := "relative bg-fjord md:bg-transparent" }}
 {{ $panelPad := "px-5 py-8" }}
 {{ $labelClass := "text-white" }}
-{{ $titleClass := "text-2xl md:text-4xl lg:text-5xl text-white md:drop-shadow-lg" }}
-{{ $descClass := "text-base md:text-xl text-white md:drop-shadow" }}
+{{ $titleClass := "text-3xl md:text-4xl lg:text-5xl text-white md:drop-shadow-lg" }}
+{{ $descClass := "text-lg md:text-xl text-white md:drop-shadow" }}
 {{ $vardeBoxClass := "bg-white/15 md:bg-white/90 md:backdrop-blur-sm md:shadow" }}
 {{ $vardeImgClass := "w-12 md:w-14" }}
 
@@ -83,27 +83,27 @@
   {{ $panelClass = "relative bg-white/70 backdrop-blur-sm md:bg-transparent md:backdrop-blur-none" }}
   {{ $panelPad = "px-5 py-5" }}
   {{ $labelClass = "text-gray-700 md:text-white" }}
-  {{ $titleClass = "text-2xl md:text-4xl lg:text-5xl text-gray-900 md:text-white md:drop-shadow-lg" }}
-  {{ $descClass = "text-base md:text-xl text-gray-700 md:text-white md:drop-shadow" }}
+  {{ $titleClass = "text-3xl md:text-4xl lg:text-5xl text-gray-900 md:text-white md:drop-shadow-lg" }}
+  {{ $descClass = "text-lg md:text-xl text-gray-700 md:text-white md:drop-shadow" }}
   {{ $vardeBoxClass = "bg-white md:bg-white/90 md:backdrop-blur-sm md:shadow" }}
 {{ end }}
 
 <div class="relative overflow-hidden md:flex md:flex-col md:justify-end md:min-h-[min(66.667vw,620px)] lg:min-h-[min(56.25vw,700px)] {{ if $alwaysOverlay }}flex flex-col justify-end min-h-[360px] sm:min-h-[440px]{{ end }}">
     <div class="{{ $imageBoxClass }}">
-        {{ partial "components/images/image.html" (dict "src" $src "alt" $alt "preset" "hero" "imgClass" $imgClass) }}
+        {{ partial "components/images/image.html" (dict "page" $page "src" $src "alt" $alt "preset" "hero" "imgClass" $imgClass) }}
     </div>
 
     <div class="{{ $panelClass }}">
         <div class="{{ $gradientClass }} bg-gradient-to-t {{ $gradient }}"></div>
         <div class="relative {{ $panelPad }} md:container md:py-14">
-            <div class="max-w-3xl">
+            <div class="max-w-3xl mx-auto">
 
                 {{ if $hasBadgeArea }}
                 <div class="flex items-center gap-3 flex-wrap mb-4">
                     {{ if $showVardeBadge }}
                     {{ with $page.Params.information.options.varde_experience_quality }}
                     <span class="inline-block {{ $vardeBoxClass }} rounded-lg px-3 py-1.5">
-                        <img class="{{ $vardeImgClass }} h-auto" alt="Varde Experience Quality Badge" src="/images/varde-experience-quality.png" loading="lazy" />
+                        <img class="{{ $vardeImgClass }} h-auto" alt="Varde Experience Quality Badge" src="/images/varde-experience-quality-240.png" width="240" height="71" loading="lazy" />
                     </span>
                     {{ end }}
                     {{ end }}
@@ -111,7 +111,7 @@
                     {{ range $page.Params.tags }}
                     {{ with site.GetPage (printf "/tags/%s" .) }}
                     <a href="{{ .RelPermalink }}"
-                       class="inline-block px-3 py-1.5 rounded-md text-white text-xs font-semibold tracking-wide hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                       class="inline-block px-3 py-1.5 rounded-md text-white text-sm font-semibold tracking-wide hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                        style="background-color: {{ .Params.color | default "#1d3640" }};">
                         {{ .Title }}
                     </a>
@@ -123,7 +123,7 @@
                 {{ end }}
 
                 {{ with $label }}
-                <p class="text-sm font-semibold {{ $labelClass }} uppercase tracking-widest mb-4">{{ . }}</p>
+                <p class="text-base font-medium {{ $labelClass }} mb-4">{{ . }}</p>
                 {{ end }}
 
                 <h1 class="mt-0 mb-4 md:mb-6 {{ $titleClass }} font-medium leading-[1.2] tracking-tight text-balance">

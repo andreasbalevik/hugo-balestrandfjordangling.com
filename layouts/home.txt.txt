@@ -5,8 +5,14 @@
   seksjonssider og taksonomisider. site.RegularPages alene utelater de to siste
   og underrapporterte omfanget. scripts/seo-check.mjs kontrollerer at tallet
   fortsatt stemmer med sitemap.
+
+  Markdown-listen nederst er den komplette oversikten over hvilke sider som
+  finnes som rå Markdown (/sti/index.md). Den genereres fra sidene selv, slik
+  at den ikke kan komme ut av sync med det som faktisk bygges.
 */}}
 {{- $sections := len site.Sections -}}
+{{- $logbookLive := partial "logbook-live.html" . -}}
+{{- if not $logbookLive -}}{{- $sections = sub $sections 1 -}}{{- end -}}
 {{- $tags := len (site.GetPage "tags").Pages -}}
 {{- $activities := len (where site.RegularPages "Section" "activities") -}}
 {{- $inspirations := len (where site.RegularPages "Section" "inspirations") -}}
@@ -21,4 +27,18 @@
   (printf "Language: %s" site.Language.Locale)
   (printf "Sitemap: %s" (absURL "sitemap.xml"))
 -}}
+{{- $markdown := slice -}}
+{{- range site.Pages -}}
+  {{- $page := . -}}
+  {{- with and (or $logbookLive (ne .Section "logbook")) (.OutputFormats.Get "MARKDOWN") -}}
+    {{- $markdown = $markdown | append (printf "%s\t%s" .Permalink $page.Title) -}}
+  {{- end -}}
+{{- end -}}
+{{- if $markdown -}}
+  {{- $lines = $lines | append "" -}}
+  {{- $lines = $lines | append (printf "Markdown: %d" (len $markdown)) -}}
+  {{- $lines = $lines | append "" -}}
+  {{- $lines = $lines | append "# Page\tTitle (page URL with index.md appended)" -}}
+  {{- $lines = $lines | append (delimit ($markdown | sort) "\n") -}}
+{{- end -}}
 {{- delimit $lines "\n" -}}

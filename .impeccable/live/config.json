@@ -1,6 +1,6 @@
 {
-  "files": ["public/**/*.html"],
-  "insertBefore": "</body>",
+  "files": ["layouts/_default/baseof.html"],
+  "insertBefore": "<!-- impeccable-live-anchor -->",
   "commentSyntax": "html",
   "cspChecked": true
 }

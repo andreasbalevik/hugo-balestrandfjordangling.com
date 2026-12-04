@@ -4,6 +4,23 @@ const IMAGE_WAIT_TIMEOUT_MS = 10000;
 
 module.exports = async (page, scenario) => {
   console.log('SCENARIO > ' + scenario.label);
+
+  // Fanger falske positive: et klikk-scenario der målet ikke finnes ville ellers
+  // gitt et bilde av feil tilstand, og det ville sett ut som en gyldig referanse.
+  if (scenario.clickSelector) {
+    const selector = scenario.clickSelector;
+    const found = await page.evaluate((sel) => {
+      const element = document.querySelector(sel);
+      if (!element) return false;
+      const rect = element.getBoundingClientRect();
+      const style = window.getComputedStyle(element);
+      return rect.width > 0 && rect.height > 0 && style.visibility !== 'hidden' && style.display !== 'none';
+    }, selector);
+    if (!found) {
+      throw new Error(`clickSelector "${selector}" finnes ikke eller er ikke synlig i "${scenario.label}"`);
+    }
+  }
+
   await require('./clickAndHoverHelper')(page, scenario);
 
   await page.evaluate(async (imageWaitTimeoutMs) => {

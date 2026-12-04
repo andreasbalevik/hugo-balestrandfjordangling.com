@@ -91,7 +91,7 @@ product_info:
   prices:
     - person_number: 1
       price: 4000
-    - person_number: 0
+    - person_number: 2
       price: 4000
     - person_number: 3
       price: 4000

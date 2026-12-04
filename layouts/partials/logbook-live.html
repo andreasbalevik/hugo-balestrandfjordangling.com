@@ -1,0 +1,7 @@
+{{/*
+  True once the logbook has a published story. Until then the section is hidden:
+  no menu entry, no sitemap or llms.txt entry, and the page itself is noindex.
+  Every template that would show the logbook asks this partial, so the first
+  story published in the CMS makes the whole section appear with no other edit.
+*/}}
+{{- return (gt (len (where site.RegularPages "Section" "logbook")) 0) -}}

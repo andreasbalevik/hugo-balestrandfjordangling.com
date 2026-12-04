@@ -4,26 +4,24 @@
 {{ $image_path := "images/katrine-web.jpg"}}
 {{ $image := resources.GetMatch $image_path | images.Filter $blur_filter | images.Filter (images.Contrast 30)}}
 {{ $backgroundImage := $image.Resize "x600 q50" }}
-{{ $backLabel := printf "%s to the homepage" (i18n "tilbake") }}
 
 <!-- 404 Error Page -->
 <section class="bg-hero" style="background-image: url('{{ $backgroundImage.Permalink }}');">
     <div class="py-12 md:py-16 flex items-center justify-center">
-        <article class="bg-white rounded-lg p-8 shadow max-w-md w-full text-center mx-4 border border-fjord-pale">
+        <article class="bg-white rounded-lg p-8 max-w-md w-full text-center mx-4 border border-fjord-pale">
             <h1 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-tight text-balance text-gray-900">404</h1>
             <h2 class="mt-0 mb-5 md:mb-6 text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight text-balance text-gray-900">Page not found</h2>
             <p class="text-gray-700 mb-6 text-pretty text-lg md:text-xl">
-                The page may have been moved or deleted. Perhaps you'd like to return to the homepage?
+                This page may have moved or been deleted. Return to the homepage to find our activities and contact details.
             </p>
             <a href="{{ site.Home.RelPermalink }}"
-                class="inline-flex items-center min-h-11 text-primary-dark hover:text-primary-darker font-medium transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                aria-label="{{ $backLabel }}">
+                class="inline-flex items-center min-h-11 text-primary-dark hover:text-primary-darker font-medium transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                 <svg class="w-6 h-6 mr-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
                     stroke="currentColor" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                         d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                 </svg>
-                {{ i18n "tilbake" }}
+                Return to homepage
             </a>
         </article>
     </div>

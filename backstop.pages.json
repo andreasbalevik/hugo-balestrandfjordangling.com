@@ -1,0 +1,191 @@
+{
+  "id": "balestrandfjordangling_pages",
+  "viewports": [
+    {
+      "label": "mobile-small",
+      "width": 320,
+      "height": 900
+    },
+    {
+      "label": "mobile",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "label": "tablet",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "onReadyScript": "puppet/onReady.js",
+  "scenarios": [
+    {
+      "label": "Home – Home",
+      "url": "http://127.0.0.1:1313/",
+      "referenceUrl": "https://balestrandfjordangling.com/",
+      "readyEvent": "",
+      "readySelector": "body",
+      "delay": 400,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "hoverSelector": "",
+      "clickSelector": "",
+      "postInteractionWait": 0,
+      "selectors": [
+        "document"
+      ],
+      "selectorExpansion": false,
+      "expect": 0,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": true,
+      "_order": 0,
+      "_group": "home",
+      "_path": "/"
+    },
+    {
+      "label": "Outside sitemap – Not found",
+      "url": "http://127.0.0.1:1313/404.html",
+      "referenceUrl": "https://balestrandfjordangling.com/404.html",
+      "readyEvent": "",
+      "readySelector": "body",
+      "delay": 400,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "hoverSelector": "",
+      "clickSelector": "",
+      "postInteractionWait": 0,
+      "selectors": [
+        "document"
+      ],
+      "selectorExpansion": false,
+      "expect": 0,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": true,
+      "_order": 1,
+      "_group": "extra",
+      "_path": "/404.html",
+      "_reason": "Hugo legger aldri 404.html i sitemap, men Netlify serverer den."
+    },
+    {
+      "label": "Outside sitemap – Booking request received",
+      "url": "http://127.0.0.1:1313/request_confirmation/",
+      "referenceUrl": "https://balestrandfjordangling.com/request_confirmation/",
+      "readyEvent": "",
+      "readySelector": "body",
+      "delay": 400,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "hoverSelector": "",
+      "clickSelector": "",
+      "postInteractionWait": 0,
+      "selectors": [
+        "document"
+      ],
+      "selectorExpansion": false,
+      "expect": 0,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": true,
+      "_order": 2,
+      "_group": "extra",
+      "_path": "/request_confirmation/",
+      "_reason": "Kvitteringsside, satt til noindex i frontmatter og derfor utelatt fra sitemap."
+    },
+    {
+      "label": "Interactive states – Booking dialog",
+      "url": "http://127.0.0.1:1313/activities/balestrand-classic-tour-fjord-angling-or-scenic-boat-experience-1720/",
+      "referenceUrl": "https://balestrandfjordangling.com/activities/balestrand-classic-tour-fjord-angling-or-scenic-boat-experience-1720/",
+      "readyEvent": "",
+      "readySelector": "body",
+      "delay": 400,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "hoverSelector": "",
+      "clickSelector": "[data-modal-target]",
+      "postInteractionWait": 600,
+      "selectors": [
+        "document"
+      ],
+      "selectorExpansion": false,
+      "expect": 0,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": true,
+      "_order": 3,
+      "_group": "interaction",
+      "_path": "/activities/balestrand-classic-tour-fjord-angling-or-scenic-boat-experience-1720/",
+      "_reason": "Booking-skjemaet rendres først når dialogen åpnes."
+    },
+    {
+      "label": "Interactive states – Mobile menu open",
+      "url": "http://127.0.0.1:1313/",
+      "referenceUrl": "https://balestrandfjordangling.com/",
+      "readyEvent": "",
+      "readySelector": "body",
+      "delay": 400,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "hoverSelector": "",
+      "clickSelector": "[data-collapse-toggle]",
+      "postInteractionWait": 400,
+      "selectors": [
+        "document"
+      ],
+      "selectorExpansion": false,
+      "expect": 0,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": true,
+      "_order": 4,
+      "_group": "interaction",
+      "_path": "/",
+      "_reason": "Mobilmenyen er skjult over 1024px og finnes bare som interaktiv tilstand.",
+      "_maxViewportWidth": 1023,
+      "viewports": [
+        {
+          "label": "mobile-small",
+          "width": 320,
+          "height": 900
+        },
+        {
+          "label": "mobile",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "label": "tablet",
+          "width": 768,
+          "height": 1024
+        }
+      ]
+    }
+  ],
+  "paths": {
+    "bitmaps_reference": "backstop_data/bitmaps_reference_pages",
+    "bitmaps_test": "backstop_data/bitmaps_test_pages",
+    "engine_scripts": "backstop_data/engine_scripts",
+    "html_report": "backstop_data/html_report_pages",
+    "ci_report": "backstop_data/ci_report_pages",
+    "json_report": "backstop_data/json_report_pages"
+  },
+  "report": [
+    "browser",
+    "json"
+  ],
+  "engine": "puppeteer",
+  "engineOptions": {
+    "args": [
+      "--no-sandbox",
+      "--disable-setuid-sandbox"
+    ],
+    "gotoParameters": {
+      "waitUntil": "networkidle0"
+    }
+  },
+  "asyncCaptureLimit": 4,
+  "asyncCompareLimit": 40,
+  "debug": false,
+  "debugWindow": false
+}

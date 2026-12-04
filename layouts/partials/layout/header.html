@@ -59,7 +59,9 @@
                     class="top-[70px] fixed inset-0 flex flex-col bg-white z-50 lg:relative lg:flex-row lg:p-0 lg:bg-inherit lg:z-auto lg:inset-auto lg:h-auto lg:w-auto lg:space-x-8 rtl:space-x-reverse">
                     <ul class="lg:flex lg:items-center gap-8 md:justify-end text-lg">
                     
+                        {{ $logbookLive := partial "logbook-live.html" . }}
                         {{ range site.Menus.main.Sort }}
+                        {{ if or $logbookLive (not .Page) (ne .Page.Section "logbook") }}
                         {{ $isActive := eq $section.RelPermalink .URL }}
                         <li class="hover:bg-primary/20 p-2 rounded">
                             <a href="{{.URL}}"
@@ -68,6 +70,7 @@
                                 {{ .Name }}
                             </a>
                         </li>
+                        {{ end }}
                         {{ end }}
 
                         {{ with .Translations }}

@@ -64,7 +64,7 @@ Parameters:
                 {{ else }}
                     <div class="w-full h-full flex items-center justify-center">
                         <div class="absolute inset-0 flex items-center justify-center">
-                            <i data-lucide="loader-2" class="w-12 h-12 text-gray-700 animate-spin"></i>
+                            <i data-lucide="loader-2" class="w-12 h-12 text-gray-700 animate-spin motion-reduce:animate-none"></i>
                         </div>
                         {{ $img := resources.GetMatch $image.src }}
                         {{ if $img }}
@@ -115,7 +115,7 @@ Parameters:
                     <div class="hidden duration-700 ease-in-out w-full h-full absolute inset-0" data-carousel-item>
                         <div class="w-full h-full flex items-center justify-center">
                             <div class="absolute inset-0 flex items-center justify-center">
-                                <i data-lucide="loader-2" class="w-16 h-16 text-white/50 animate-spin"></i>
+                                <i data-lucide="loader-2" class="w-16 h-16 text-white/50 animate-spin motion-reduce:animate-none"></i>
                             </div>
                             {{ $img := resources.GetMatch $image.src }}
                             {{ if $img }}

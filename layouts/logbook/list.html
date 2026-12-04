@@ -1,0 +1,51 @@
+{{ define "main" }}
+
+{{ $years := .RegularPages.GroupByDate "2006" "desc" }}
+
+<!-- Logbook intro: same pattern as the Inspirations landing page -->
+<section class="bg-white overflow-hidden">
+    <div id="logbook-intro" class="container">
+        <h1 class="mt-0 mb-5 md:mb-6 text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-tight text-balance text-fjord">
+            {{ .Title }}
+        </h1>
+        <div class="w-12 h-1 bg-primary rounded-full mb-5 md:mb-6"></div>
+        <div class="prose prose-lg md:prose-xl max-w-2xl prose-p:leading-relaxed">
+            {{ .Content }}
+        </div>
+        <!-- The year picker belongs to the header: it is navigation, not part of the feed. Hidden while a single year makes it pointless. -->
+        {{ if gt (len $years) 1 }}
+        <nav aria-label="Logbook years" class="mt-8 md:mt-10 flex flex-wrap gap-x-6 gap-y-2">
+            {{ range $years }}
+            <a href="#year-{{ .Key }}" class="inline-flex min-h-11 items-center font-semibold text-primary-dark hover:text-primary-darker underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{{ .Key }}</a>
+            {{ end }}
+        </nav>
+        {{ end }}
+    </div>
+</section>
+
+<section class="bg-fjord-light overflow-hidden">
+    <div id="logbook-entries" class="container">
+        {{ with $years }}
+        <div class="flex flex-col gap-12 md:gap-16">
+            {{ range . }}
+            <section id="year-{{ .Key }}" class="scroll-mt-[100px]" aria-labelledby="heading-{{ .Key }}">
+                <!-- The year is a grouping label over the feed, not a page section headline, so it runs a step below the Headline role. -->
+                <h2 id="heading-{{ .Key }}" class="mt-0 mb-6 md:mb-8 pb-3 border-b border-mist/40 text-xl md:text-2xl font-medium tracking-tight text-fjord">{{ .Key }}</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+                    {{ range .Pages }}{{ partial "cards/logbook" (dict "page" . "level" 3) }}{{ end }}
+                </div>
+            </section>
+            {{ end }}
+        </div>
+        {{ else }}
+        <div class="max-w-3xl">
+            <p class="mt-0 mb-6 text-lg leading-relaxed text-pretty text-gray-700">{{ .Params.empty_note | default "No stories written down yet. Captain Tor writes them, one day at a time." }}</p>
+            {{ with site.GetPage "about" }}
+            <a href="{{ .RelPermalink }}" class="inline-flex min-h-11 items-center font-semibold text-primary-dark underline hover:text-primary-darker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">More about Captain Tor</a>
+            {{ end }}
+        </div>
+        {{ end }}
+    </div>
+</section>
+
+{{ end }}

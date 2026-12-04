@@ -66,6 +66,11 @@ baseURL = 'https://balestrandfjordangling.com'
   url    = "/"
   weight = 10
 
+[[menus.footer]]
+  name   = "Activities by theme"
+  url    = "/tags/"
+  weight = 20
+
 [taxonomies]
   tag = 'tags'
 
@@ -86,8 +91,16 @@ baseURL = 'https://balestrandfjordangling.com'
   mediaType = "text/plain"
   isPlainText = true
 
+[outputFormats.MARKDOWN]
+  mediaType = "text/markdown"
+  isPlainText = true
+  baseName = "index"
+  isHTML = false
+
 [outputs]
   home = ["HTML", "JSON", "TXT"]
+  page = ["HTML", "MARKDOWN"]
+  section = ["HTML", "MARKDOWN"]
 
 [security.funcs]
   # os.Getenv is still used by layouts/robots.txt and
