@@ -56,17 +56,16 @@ baseURL = 'https://balestrandfjordangling.com'
     localBusiness = true
 
 # Theme design roles (themes/balevikit-tailwindcss-hugo-theme/DESIGN.md), set to
-# this site's own palette values as they rendered before the theme took over the
-# header and footer:
+# this site's own palette values:
 #   dominant  '#ffffff'  page and header surface; 21:1 against black text
 #   surface   '#f0f7fb'  the site's existing fjord-light tint
-#   secondary '#101828'  existing footer surface (Tailwind gray-900)
+#   secondary '#1d3640'  deep fjord tone for the footer
 #   accent    '#1e6b80'  site primary; 6.05:1 against white (theme floor 4.5:1)
 # font_body and font_heading are unset; the site's Inter stack is in custom.css.
 [Params.design]
   dominant = '#ffffff'
   surface = '#f0f7fb'
-  secondary = '#101828'
+  secondary = '#1d3640'
   accent = '#1e6b80'
 
 [Params.social]

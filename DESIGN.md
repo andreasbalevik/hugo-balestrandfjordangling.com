@@ -113,7 +113,7 @@ Ratios are measured against white (WCAG 2.1: 4.5:1 AA, 7:1 AAA for normal text).
 | `fjord-light` | `#f0f7fb` | 1.08:1 | Alternating section surface; secondary button hover fill. |
 | `fjord-pale` | `#deeef7` | 1.19:1 | 1px card borders. Not for form controls: see Accessibility. |
 
-**The Still Water Rule.** White and `fjord-light` are the standard surfaces; the dark `fjord` band is reserved for the personal quote.
+**The Still Water Rule.** White and `fjord-light` are the standard surfaces; the dark `fjord` surface is used for the footer and the personal quote.
 
 **The One Accent Rule.** Teal marks what is clickable or worth noticing. If everything is teal, nothing is.
 
