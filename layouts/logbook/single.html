@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 <!-- Hero: same component as Inspirations -->
-<section class="mt-[70px]">
+<section>
     {{ with index .Params.images 0 }}
     {{ partial "components/hero/image.html" (dict
         "page"        $

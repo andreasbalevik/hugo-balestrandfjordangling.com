@@ -18,13 +18,18 @@
   --color-mist:         #769ba4;
   --color-fjord-light:  #f0f7fb;
   --color-fjord-pale:   #deeef7;
+  /* The theme's default sans stack is the system font. This site self-hosts
+     Inter (below), so it names Inter first here; the theme derives both
+     --font-body and --font-heading from --font-sans. */
+  --font-sans:          "Inter", system-ui, -apple-system, sans-serif;
 }
 
 /* ─── Inter, self-hosted ──────────────────────────────────────────────────── */
 /* Two variable files (weights 100-900, Latin plus Latin-1 and Latin Extended-A,  */
 /* subset from Inter 4.1, SIL OFL: static/fonts/inter/LICENSE.txt), so the site   */
-/* contacts no font host. The theme asks for "Inter"; the italic file loads only  */
-/* on pages that use italic. To add a script, re-subset from the full font.       */
+/* contacts no font host. The --font-sans token above names Inter first; the      */
+/* italic file loads only on pages that use italic. To add a script, re-subset    */
+/* from the full font.                                                           */
 @font-face {
   font-family: "Inter";
   font-style: normal;

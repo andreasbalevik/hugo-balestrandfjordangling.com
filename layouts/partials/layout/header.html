@@ -1,97 +1,85 @@
 {{/*
-  Project override of the theme partial
-  (themes/balevikit-tailwindcss-hugo-theme/layouts/partials/layout/header.html).
+  Project override of the theme header
+  (themes/balevikit-tailwindcss-hugo-theme/layouts/partials/layout/header.html,
+  pinned revision 63c336013c77145e75fa263f44990c926b407fab). The theme owns the
+  header; this file is a copy of it with exactly two additions:
 
-  Changes:
-  1. The mobile toggle is emitted before the menu in the DOM, so a forward Tab
-     from the logo reaches the toggle and then the menu links; previously the
-     menu markup came first and the toggle trailed it.
-  2. The logo link carries a single accessible name. The theme set alt to the
-     site title on the image and repeated the same words in the visible
-     wordmark, so the name was announced twice; the image is now decorative
-     (alt="") and the link is named once through aria-label.
-  3. The logo link and the desktop nav links have a 44px minimum target
-     (min-h-11, plus min-w-11 on short nav words) without changing the resting
-     look; the theme used lg:p-0, which left the link hit box at text height.
-  4. The #navbar-sticky wrapper is taken out of the mobile header row
-     (fixed inset-0 top-[70px], lg:static). The theme left it in normal flow,
-     so opening the menu made justify-between distribute three items (logo,
-     toggle, overlay wrapper) and the toggle slid inwards from the right edge.
-     The wrapper is fixed on mobile only, so the desktop row is untouched.
+  1. The logbook gate. Until the first logbook story is published the section must
+     show no menu entry (see partials/logbook-live.html), but the theme header
+     renders site.Menus.main verbatim and offers no hook to filter it. The gate is
+     the same expression the previous site header used. Drop the {{ if }} wrapper
+     when the theme can filter menu entries, for example a params.hidden flag on a
+     menu entry or a menu-links partial.
+  2. data-backstop-freeze on <header>, which
+     backstop_data/engine_scripts/puppet/onReady.js uses to un-stick the header
+     before a screenshot. The previous override carried it on the fixed <nav>.
 
-  Everything else (fixed white header, active link tone from
-  assets/css/custom.css, data-collapse-toggle binding, language switch) is
-  unchanged.
+  Everything else is the theme markup at that revision: keep this file in sync
+  when the theme header changes.
 */}}
-<header class="mb-[70px] bg-white text-gray-900">
-    <nav data-backstop-freeze class="z-100 bg-white fixed w-full top-0 start-0 border-b border-slate-200">
-        <div class="h-[70px] container py-0! flex items-center justify-between">
+{{ $page := . }}
+{{ $header := site.Params.header | default dict }}
+{{ $actions := or (and $header.primary.label $header.primary.url) (and $header.secondary.label $header.secondary.url) }}
+{{ $navigation := or site.Menus.main $actions $page.Translations }}
+{{ $logbookLive := partial "logbook-live.html" . }}
+<header data-site-header data-backstop-freeze class="group/header relative z-100 border-b border-on-dominant/20 bg-dominant text-on-dominant data-[layout]:sticky data-[layout]:top-0">
+  <div data-header-row class="group/row container py-3! flex flex-wrap items-center justify-between gap-x-3 gap-y-3 group-data-[layout=inline]/header:flex-nowrap">
+    <a data-header-brand href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}" class="flex min-h-11 w-max max-w-full shrink-0 flex-wrap items-center gap-3 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current">
+      {{ $logo := false }}
+      {{ with site.Params.logo }}{{ $logo = resources.Get . }}{{ end }}
+      {{ with $logo }}
+        {{ $logo1x := .Resize "x64 webp" }}
+        {{ $logo2x := .Resize "x128 webp" }}
+        <img src="{{ $logo1x.RelPermalink }}" srcset="{{ $logo1x.RelPermalink }} 1x, {{ $logo2x.RelPermalink }} 2x" width="{{ $logo1x.Width }}" height="{{ $logo1x.Height }}" alt="" class="h-9! w-auto shrink-0 object-contain md:h-10!">
+      {{ end }}
+      {{ if or (not $logo) site.Params.logo_title }}
+        <span class="min-w-0 max-w-full wrap-anywhere text-base font-semibold tracking-wide md:text-xl">{{ site.Title }}</span>
+      {{ end }}
+    </a>
 
-
-            <a href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}" class="flex items-center gap-3 min-h-11 min-w-11 shrink">
-                {{ if site.Params.logo }}
-                    {{- $logo := resources.Get site.Params.logo -}}
-                    {{- if $logo -}}
-                    {{- $logo1x := $logo.Resize "x64 webp" -}}
-                    {{- $logo2x := $logo.Resize "x128 webp" -}}
-                    <img src="{{ $logo1x.RelPermalink }}"
-                         srcset="{{ $logo1x.RelPermalink }} 1x, {{ $logo2x.RelPermalink }} 2x"
-                         alt=""
-                         width="{{ $logo1x.Width }}"
-                         height="{{ $logo1x.Height }}"
-                         class="w-auto h-9 md:h-10 shrink-0 object-contain">
-                    {{- end }}
-                    {{ if site.Params.logo_title }}
-                    <span class="hidden sm:block text-base md:text-xl font-semibold tracking-wide truncate">{{ site.Title }}</span>
-                    {{ end }}
-                {{ else }}
-                    <span class="text-base md:text-xl font-semibold tracking-wide truncate">{{ site.Title }}</span>
+    {{ if $navigation }}
+    <nav id="navbar-sticky" aria-label="{{ i18n "navigation" }}" class="{{ if not (or site.Menus.main $actions) }}hidden group-data-[layout=compact]/header:block data-[measuring]:block {{ end }}min-w-0 w-full group-data-[layout=inline]/header:w-auto group-data-[layout=inline]/header:flex-1 group-data-[layout=compact]/header:absolute group-data-[layout=compact]/header:inset-x-0 group-data-[layout=compact]/header:top-full group-data-[layout=compact]/header:h-[calc(100dvh-100%)] group-data-[layout=compact]/header:overflow-y-auto group-data-[layout=compact]/header:border-b group-data-[layout=compact]/header:border-on-dominant/20 group-data-[layout=compact]/header:bg-dominant data-[measuring]:absolute data-[measuring]:invisible">
+      <div data-header-content class="group/nav flex flex-col gap-4 data-[layout=compact]:container data-[layout=compact]:py-4! data-[layout=inline]:w-full data-[layout=inline]:flex-row data-[layout=inline]:items-center data-[layout=inline]:justify-end data-[measuring]:w-max!">
+        {{ with site.Menus.main }}
+        <ul data-header-links class="flex flex-col gap-2 group-data-[layout=inline]/nav:flex-row group-data-[layout=inline]/nav:items-start {{ if $actions }}group-data-[layout=inline]/nav:flex-1 group-data-[layout=inline]/nav:justify-center{{ end }}">
+          {{ range .Sort }}
+            {{ if or $logbookLive (not .Page) (ne .Page.Section "logbook") }}
+            {{ $active := or ($page.IsMenuCurrent "main" .) (eq $page.RelPermalink .URL) }}
+            {{ $ancestor := $page.HasMenuCurrent "main" . }}
+            <li>
+              <a href="{{ .URL }}" class="flex min-h-11 min-w-11 items-center rounded-md px-3 py-2 text-lg tracking-wide wrap-anywhere underline-offset-4 hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-dominant group-data-[layout=inline]/nav:whitespace-nowrap {{ if or $active $ancestor }}font-semibold underline{{ end }}" {{ if $active }}aria-current="page"{{ end }}>{{ .Name }}</a>
+              {{ with .Children }}
+              <ul class="pl-4">
+                {{ range . }}
+                <li><a href="{{ .URL }}" class="flex min-h-11 items-center rounded-md px-3 py-2 wrap-anywhere underline-offset-4 hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-dominant group-data-[layout=inline]/nav:whitespace-nowrap" {{ if $page.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a></li>
                 {{ end }}
-            </a>
-
-            {{ $currentPage := . }}
-            {{ $section := site.GetPage $currentPage.Section }}
-
-            {{ if site.Menus.main }}
-
-            {{ partial "layout/mobile-menu-button.html" . }}
-
-            <div class="hidden fixed inset-0 top-[70px] lg:static lg:flex lg:w-auto" id="navbar-sticky">
-                <div
-                    class="top-[70px] fixed inset-0 flex flex-col bg-white z-50 lg:relative lg:flex-row lg:p-0 lg:bg-inherit lg:z-auto lg:inset-auto lg:h-auto lg:w-auto lg:space-x-8 rtl:space-x-reverse">
-                    <ul class="lg:flex lg:items-center gap-8 md:justify-end text-lg">
-                    
-                        {{ $logbookLive := partial "logbook-live.html" . }}
-                        {{ range site.Menus.main.Sort }}
-                        {{ if or $logbookLive (not .Page) (ne .Page.Section "logbook") }}
-                        {{ $isActive := eq $section.RelPermalink .URL }}
-                        <li class="hover:bg-primary/20 p-2 rounded">
-                            <a href="{{.URL}}"
-                                class="{{if $isActive}}text-primary font-medium{{else}}text-gray-900{{end}} flex items-center tracking-wide py-2 px-3 rounded min-h-11 lg:p-0 lg:min-w-11 lg:inline-flex lg:items-center lg:justify-center"
-                                {{if $isActive}}aria-current="page"{{end}}>
-                                {{ .Name }}
-                            </a>
-                        </li>
-                        {{ end }}
-                        {{ end }}
-
-                        {{ with .Translations }}
-                            <li class="ml-0 mt-6 lg:ml-6 lg:mt-0">{{ partial "layout/language.html" . }}</li>
-                        {{ end }}
-
-
-                    </ul>
-                </div>
-            </div>
-
-            {{ else }}
-                {{ with .Translations }}
-                    <div class="inline-flex">
-                        {{ partial "layout/language.html" . }}
-                    </div>
-                {{ end }}    
+              </ul>
+              {{ end }}
+            </li>
             {{ end }}
-
-        </div>
+          {{ end }}
+        </ul>
+        {{ end }}
+      </div>
     </nav>
+    {{ end }}
+
+    {{ if $actions }}
+    <div data-header-actions class="group/actions flex min-w-0 max-w-full items-center gap-3 data-[layout=inline]:max-w-none data-[layout=inline]:shrink-0 data-[layout=inline]:ml-auto data-[measuring]:w-max!">
+      {{ range slice "secondary" "primary" }}
+        {{ $kind := . }}
+        {{ with index $header . }}
+          {{ if and .label .url }}
+          <a href="{{ partial "layout/link.html" .url }}" class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border px-4 py-2 font-medium wrap-anywhere underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-dominant group-data-[layout=inline]/actions:whitespace-nowrap {{ if eq $kind "primary" }}border-accent bg-accent text-on-accent{{ else }}border-current hover:bg-primary/20{{ end }}">{{ .label }}</a>
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    </div>
+    {{ end }}
+
+    <div data-header-tools class="ml-auto group-has-[>[data-header-actions][data-layout=inline]]/row:ml-0 flex data-[measuring]:flex! shrink-0 items-center gap-3 {{ if not $page.Translations }}group-data-[layout=inline]/header:hidden{{ end }}">
+      {{ if $navigation }}{{ partial "layout/mobile-menu-button.html" . }}{{ end }}
+      {{ with $page.Translations }}{{ partial "layout/language.html" . }}{{ end }}
+    </div>
+  </div>
 </header>

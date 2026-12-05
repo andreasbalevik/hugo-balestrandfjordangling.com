@@ -20,7 +20,7 @@
 {{ $hasGallery := gt (len .Params.images) 1 }}
 
 <!-- Hero -->
-<section class="mt-[70px]">
+<section>
     {{ range first 1 .Params.images }}
     {{ partial "components/hero/image.html" (dict
         "page"             $

@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 <!-- Hero — stacked on mobile, cinematic overlay on desktop -->
-<section class="mt-[70px]">
+<section>
     {{ with index .Params.images 0 }}
     {{ partial "components/hero/image.html" (dict
         "page"        $

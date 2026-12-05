@@ -14,6 +14,8 @@
      wider when text is enlarged (WCAG 1.4.4, 1.4.10).
   5. Header, footer and the single main#main-content are unchanged. No extra
      skip link is added.
+  6. The theme's design layer (partial "design/css.html") is added after
+     utils/css.html so the params.design roles are applied.
 */}}
 <!DOCTYPE html>
 <html lang="{{ .Lang }}" class="motion-reduce:scroll-auto">
@@ -22,6 +24,7 @@
   {{ partial "seo/meta.html" . }}
 
   {{ partial "utils/css.html" . }}
+  {{ partial "design/css.html" . }}
   {{ partial "utils/js.html" . }}
   {{ partial "utils/lucide-icons.html" . }}
 

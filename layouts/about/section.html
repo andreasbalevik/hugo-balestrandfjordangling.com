@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 <!-- Cinematic hero — Captain Tor is not a product, he's a person -->
-<section class="mt-[70px]">
+<section>
     {{ with index .Params.images 0 }}
     {{ partial "components/hero/image.html" (dict
         "page"          $

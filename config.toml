@@ -55,6 +55,20 @@ baseURL = 'https://balestrandfjordangling.com'
   [Params.schema]
     localBusiness = true
 
+# Theme design roles (themes/balevikit-tailwindcss-hugo-theme/DESIGN.md), set to
+# this site's own palette values as they rendered before the theme took over the
+# header and footer:
+#   dominant  '#ffffff'  page and header surface; 21:1 against black text
+#   secondary '#101828'  footer surface (Tailwind gray-900); measured, not the
+#                        theme default '#1d3640' (that would recolour the footer)
+#   accent    '#1e6b80'  site primary; 6.05:1 against white (theme floor 4.5:1)
+# font_body and font_heading are deliberately unset: the theme accepts only
+# 'sans' or 'serif', which would drop the Inter stack in assets/css/custom.css.
+[Params.design]
+  dominant = '#ffffff'
+  secondary = '#101828'
+  accent = '#1e6b80'
+
 [Params.social]
   youtube     = "https://www.youtube.com/@balestrandfjordangling"
   instagram   = "https://www.instagram.com/balestrandfjordangling/"
@@ -74,11 +88,22 @@ baseURL = 'https://balestrandfjordangling.com'
 [taxonomies]
   tag = 'tags'
 
+# Tailwind scans the class names Hugo reports in hugo_stats.json, so the file is
+# mounted under assets where the stats cachebuster can see it.
+[module]
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'hugo_stats.json'
+    target = 'assets/notwatching/hugo_stats.json'
+    disableWatch = true
+
 [build]
   [build.buildStats]
     enable = true
   [[build.cachebusters]]
-    source = 'hugo_stats\.json'
+    source = 'assets/notwatching/hugo_stats\.json'
     target = 'css'
   [[build.cachebusters]]
     source = '(postcss|tailwind)\.config\.js'
