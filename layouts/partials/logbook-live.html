@@ -1,7 +1,6 @@
 {{/*
-  True once the logbook has a published story. Until then the section is hidden:
-  no menu entry, no sitemap or llms.txt entry, and the page itself is noindex.
-  Every template that would show the logbook asks this partial, so the first
-  story published in the CMS makes the whole section appear with no other edit.
+  True once the logbook has a published story. Until then it has no sitemap or
+  llms.txt entry, and the page itself is noindex. The header always shows Logbook.
+  The sitemap, home text output and SEO meta partial use this publication check.
 */}}
 {{- return (gt (len (where site.RegularPages "Section" "logbook")) 0) -}}

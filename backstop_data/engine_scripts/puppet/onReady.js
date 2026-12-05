@@ -64,14 +64,10 @@ module.exports = async (page, scenario) => {
       )
     );
 
-    document.querySelectorAll('[data-backstop-freeze]').forEach((element) => {
-      const rect = element.getBoundingClientRect();
-      element.style.position = 'absolute';
-      element.style.top = `${rect.top + window.scrollY}px`;
-      element.style.left = `${rect.left + window.scrollX}px`;
-      element.style.width = `${rect.width}px`;
-      element.style.right = 'auto';
-      element.style.bottom = 'auto';
+    document.querySelectorAll('[data-site-header]').forEach((element) => {
+      // Keep the header's space and the compact menu's positioning ancestor.
+      element.style.setProperty('position', 'relative', 'important');
+      element.style.setProperty('top', 'auto', 'important');
     });
 
     root.style.scrollBehavior = previousScrollBehavior;

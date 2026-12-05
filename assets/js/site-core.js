@@ -1,9 +1,4 @@
-/*
-  Dropdown behaviour for the tag and activity list filters.
-
-  The header menu behaviour moved to js/header-components.js, which carries the
-  theme's own setupMobileMenu().
-*/
+/* Dropdown behaviour for the tag and activity list filters. */
 function setupDropdowns() {
   document.querySelectorAll("[data-dropdown-toggle]").forEach(function (button) {
     button.addEventListener("click", function (e) {

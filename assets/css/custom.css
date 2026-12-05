@@ -47,13 +47,11 @@
 }
 
 /* ─── Prose links ─────────────────────────────────────────────────────────── */
-/* The theme's .prose block removes the underline and adds it on hover, and     */
-/* points links at --color-primary (6.05:1 on white). Link colour is           */
-/* --color-primary-dark (7.73:1) here, so links clear AAA, and the underline    */
-/* stays at rest: link colour sits below 3:1 against body text (gray-800), so   */
-/* colour alone does not separate a link from its paragraph (WCAG 1.4.1).      */
-/* Hover darkens further through hover:prose-a:text-primary-darker.            */
-.prose {
+/* The theme design layer points prose links at the accent. This site uses   */
+/* --color-primary-dark: 7.73:1 on white and 7.15:1 on fjord-light. The body    */
+/* selector takes precedence over that layer without affecting prose-invert. */
+/* Links stay underlined at rest; hover utilities darken the colour further. */
+body .prose:not(.prose-invert) {
   --tw-prose-links: var(--color-primary-dark);
 }
 

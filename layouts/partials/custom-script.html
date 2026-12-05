@@ -1,7 +1,6 @@
 {{/*
-  Intentionally empty project override.
-
-  This file must stay empty so the theme's custom-script.html cannot reintroduce
-  an unconditional GA4/GTM loader. The site loads no analytics or other
-  third-party tracking scripts at all.
+  Project override: load only site-owned dropdown and native-dialog scripts,
+  without the theme's analytics or other third-party tracking scripts.
 */}}
+{{- partial "utils/js-asset.html" (dict "src" "js/site-core.js") }}
+{{- partial "utils/js-asset.html" (dict "src" "js/activity-components.js") }}

@@ -180,7 +180,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   const carousels = new Map();
-  document.querySelectorAll("[data-carousel]").forEach(function (el) {
+  document.querySelectorAll("[data-bfa-carousel]").forEach(function (el) {
     const instance = new CarouselComponent(el);
     if (el.id) carousels.set(el.id, instance);
   });
@@ -194,36 +194,36 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  document.querySelectorAll("[data-open-modal]").forEach(function (btn) {
+  document.querySelectorAll("[data-bfa-open-modal]").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
       e.stopPropagation();
-      const modal = getDialog(btn.dataset.openModal);
+      const modal = getDialog(btn.dataset.bfaOpenModal);
       if (!modal) return;
 
-      const fsId = modal.dataset.carouselFullscreenModal;
-      const mainId = btn.closest("[data-carousel]")?.id;
+      const fsId = modal.dataset.bfaCarouselFullscreenModal;
+      const mainId = btn.closest("[data-bfa-carousel]")?.id;
       if (fsId && mainId && carousels.has(fsId) && carousels.has(mainId)) {
         carousels.get(fsId).currentIndex = carousels.get(mainId).currentIndex;
         carousels.get(fsId).updateDisplay();
       }
 
-      openDialog(modal, { trigger: btn, focus: "[data-close-modal]" });
+      openDialog(modal, { trigger: btn, focus: "[data-bfa-close-modal]" });
     });
   });
 
-  document.querySelectorAll("[data-close-modal]").forEach(function (el) {
+  document.querySelectorAll("[data-bfa-close-modal]").forEach(function (el) {
     el.addEventListener("click", function (e) {
       if (el.tagName === "BUTTON" || e.target === el) {
-        closeDialog(getDialog(el.dataset.closeModal));
+        closeDialog(getDialog(el.dataset.bfaCloseModal));
       }
     });
   });
 
   document.addEventListener("keydown", function (e) {
-    document.querySelectorAll("[data-carousel-fullscreen-modal]").forEach(function (modal) {
+    document.querySelectorAll("[data-bfa-carousel-fullscreen-modal]").forEach(function (modal) {
       if (!isDialogOpen(modal)) return;
 
-      const fsId = modal.dataset.carouselFullscreenModal;
+      const fsId = modal.dataset.bfaCarouselFullscreenModal;
       const fs = carousels.get(fsId);
       if (!fs) return;
 

@@ -48,7 +48,7 @@ Parameters:
   {{ $containerClass = index $containerClasses $preset | default "w-full aspect-video max-h-[650px]" }}
 {{ end }}
 
-<div id="{{ $id }}" class="relative w-full" data-carousel="static">
+<div id="{{ $id }}" class="relative w-full" data-bfa-carousel>
 
     <!-- Images Container -->
     <div class="relative bg-gray-100 {{ $containerClass }}">
@@ -85,7 +85,7 @@ Parameters:
 
         <!-- Fullscreen Button -->
         <button type="button"
-            data-open-modal="{{ $modalId }}"
+            data-bfa-open-modal="{{ $modalId }}"
             class="absolute top-4 right-4 z-40 inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/90 hover:bg-white transition-colors duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline"
             aria-label="View fullscreen">
             <i data-lucide="maximize" class="w-5 h-5 text-gray-800" aria-hidden="true"></i>
@@ -99,17 +99,17 @@ Parameters:
 <dialog id="{{ $modalId }}"
     class="m-0 h-full max-h-none w-full max-w-none border-0 bg-black/95 p-0 backdrop:bg-black/95 open:block"
     aria-label="Fullscreen image viewer"
-    data-carousel-fullscreen-modal="{{ $fullscreenId }}">
+    data-bfa-carousel-fullscreen-modal="{{ $fullscreenId }}">
 
     <button type="button"
-        data-close-modal="{{ $modalId }}"
+        data-bfa-close-modal="{{ $modalId }}"
         class="absolute top-4 right-4 z-[9999] inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 transition-colors duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white focus-visible:outline"
         aria-label="Close fullscreen">
         <i data-lucide="x" class="w-6 h-6 text-white" aria-hidden="true"></i>
     </button>
 
     <div class="w-full h-full flex items-center justify-center p-4 md:p-8" onclick="event.stopPropagation()">
-        <div id="{{ $fullscreenId }}" class="relative w-full max-w-7xl h-[90vh]" data-carousel="static" data-carousel-sync="{{ $id }}">
+        <div id="{{ $fullscreenId }}" class="relative w-full max-w-7xl h-[90vh]" data-bfa-carousel data-carousel-sync="{{ $id }}">
             <div class="relative w-full h-full overflow-hidden">
                 {{ range $index, $image := $images }}
                     <div class="hidden duration-700 ease-in-out w-full h-full absolute inset-0" data-carousel-item>
