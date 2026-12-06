@@ -1,6 +1,46 @@
 ---
-title: "Balestrand Classic Tour: Fjord Angling & Scenic Boat Experience"
+title: "Premium Classic Tour: Fjord Angling & Scenic Boat Experience"
 quality: Go Viking & Springfulness
+description: 'Reward yourself with an exclusive adventure. A unique "slow
+  travel" escape into authentic nature, designed for soul wellness & presence. '
+images:
+  - src: images/img_3234.jpeg
+    alt: Fantastic Sognefjord and girlfriends on a sporty mountain hike and fishing
+      in Esefjorden, Balestrand
+  - src: images/img_0593.jpeg
+    alt: The fjord chicken challenge in Esefjord and Sognefjord. Blonde woman in a
+      red jacket, smiling among high mountains and sunshine and wind in her hair
+  - src: images/image1.jpeg
+    alt: A 23-kilo halibut in Esefjorden, family on a fishing trip in the Sognefjord
+      and high mountains. Fantastic.
+tags:
+  - business-and-pleasure
+information:
+  options:
+    global_practical: true
+    global_bike_practical: false
+    global_included: true
+    varde_experience_quality: true
+product_info:
+  duration:
+    hours: 2
+    minutes: 0
+  persons: "7"
+  prices:
+    - person_number: 1
+      price: 4000
+    - person_number: 2
+      price: 4000
+    - person_number: 3
+      price: 6000
+    - person_number: 4
+      price: 8000
+    - person_number: 5
+      price: 10000
+    - person_number: 6
+      price: 12000
+    - person_number: 7
+      price: 14000
 keywords:
   - Sustainable Tourism
   - Ecotourism Norway
@@ -69,43 +109,6 @@ keywords:
   - Varde Quality Experience
   - Adventure Tourism Norway
   - Workout Holiday Norway.
-description: 'Reward yourself with an exclusive adventure. A unique "slow
-  travel" escape into authentic nature, designed for soul wellness & presence. '
-images:
-  - src: images/img_3234.jpeg
-    alt: "Fantastic Sognefjord and girlfriends on a sporty mountain hike and fishing in Esefjorden, Balestrand"
-  - src: images/img_0593.jpeg
-    alt: The fjord chicken challenge in Esefjord and Sognefjord. Blonde woman in a red jacket, smiling among high mountains and sunshine and wind in her hair
-  - src: images/image1.jpeg
-    alt: A 23-kilo halibut in Esefjorden, family on a fishing trip in the Sognefjord and high mountains. Fantastic.
-tags:
-  - business-and-pleasure
-information:
-  options:
-    global_practical: true
-    global_bike_practical: false
-    global_included: true
-    varde_experience_quality: true
-product_info:
-  duration:
-    hours: 2
-    minutes: 0
-  persons: "7"
-  prices:
-    - person_number: 1
-      price: 4000
-    - person_number: 2
-      price: 4000
-    - person_number: 3
-      price: 6000
-    - person_number: 4
-      price: 8000
-    - person_number: 5
-      price: 10000
-    - person_number: 6
-      price: 12000
-    - person_number: 7
-      price: 14000
 cms: true
 ---
 ## **Explore the Sognefjord: A Premium Guide**
