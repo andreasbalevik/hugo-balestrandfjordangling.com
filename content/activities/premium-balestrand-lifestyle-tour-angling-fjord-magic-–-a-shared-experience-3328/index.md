@@ -4,9 +4,11 @@ quality: PREMIUM
 description: A unique "slow travel" escape into authentic nature, designed for
   soul wellness & presence. A simple, sustainable luxury you truly deserve.
 images:
-  - src: images/frihet-følelser-og-sognefjorden-med-kaptein-tor.jpg
-    alt: Captain Tor in Sognefjord - freedom and feelings while fishing in the
-      Norwegian fjords
+  - src: images/her-finner-du-jeanette-som-fisker-hvitting-i-esefjorden-enkel-å-fange-smaker-som-kylling-når-sprøstekt-og-servert-på-frøloff.jpeg
+    alt: Jeanette wears a knowing smile, dressed in a red and green jacket amidst
+      towering, colorful mountains and a blue sky—she has caught a whiting in
+      Esefjorden; it is easy to catch, tastes like chicken when pan-fried until
+      crispy, and is served on a seeded loaf.
 tags:
   - business-and-pleasure
 information:
