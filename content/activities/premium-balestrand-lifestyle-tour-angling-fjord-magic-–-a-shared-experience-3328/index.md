@@ -1,7 +1,40 @@
 ---
-title: "Balestrand Lifestyle Tour: Angling & Fjord Magic – A Shared Experience"
-seoTitle: "Premium Sognefjord Lifestyle Tour: Angling & Slow Travel"
+title: "Premium Lifestyle Tour: Angling & Fjord Magic – A Shared Experience"
 quality: PREMIUM
+description: A unique "slow travel" escape into authentic nature, designed for
+  soul wellness & presence. A simple, sustainable luxury you truly deserve.
+images:
+  - src: images/frihet-følelser-og-sognefjorden-med-kaptein-tor.jpg
+    alt: Captain Tor in Sognefjord - freedom and feelings while fishing in the
+      Norwegian fjords
+tags:
+  - business-and-pleasure
+information:
+  options:
+    global_practical: true
+    global_bike_practical: false
+    global_included: true
+    varde_experience_quality: true
+product_info:
+  duration:
+    hours: 4
+    minutes: 0
+  persons: "7"
+  prices:
+    - person_number: 1
+      price: 6000
+    - person_number: 2
+      price: 6000
+    - person_number: 3
+      price: 9000
+    - person_number: 4
+      price: 12000
+    - person_number: 5
+      price: 15000
+    - person_number: 6
+      price: 18000
+    - person_number: 7
+      price: 21000
 keywords:
   - premium balestrand tour
   - luxury sognefjord experience
@@ -57,41 +90,8 @@ keywords:
   - norway unique experiences
   - norway culture travel
   - norway nature retreat
-description: A unique "slow travel" escape into authentic nature, designed for
-  soul wellness & presence. A simple, sustainable luxury you truly deserve.
-images:
-  - src: images/frihet-følelser-og-sognefjorden-med-kaptein-tor.jpg
-    alt: Captain Tor in Sognefjord - freedom and feelings while fishing in the
-      Norwegian fjords
-tags:
-  - business-and-pleasure
-information:
-  options:
-    global_practical: true
-    global_bike_practical: false
-    global_included: true
-    varde_experience_quality: true
-product_info:
-  duration:
-    hours: 4
-    minutes: 0
-  persons: "7"
-  prices:
-    - person_number: 1
-      price: 6000
-    - person_number: 2
-      price: 6000
-    - person_number: 3
-      price: 9000
-    - person_number: 4
-      price: 12000
-    - person_number: 5
-      price: 15000
-    - person_number: 6
-      price: 18000
-    - person_number: 7
-      price: 21000
 cms: true
+seoTitle: "Premium Sognefjord Lifestyle Tour: Angling & Slow Travel"
 ---
 ## **Explore the Sognefjord: A Premium Guide**
 
