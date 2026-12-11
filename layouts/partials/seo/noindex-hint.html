@@ -1,0 +1,3 @@
+{{/* An empty live logbook is a thin page, so keep it out of the index until
+     the first entry is published. */}}
+{{ return and (eq .Section "logbook") (not (partial "logbook-live.html" .)) }}
