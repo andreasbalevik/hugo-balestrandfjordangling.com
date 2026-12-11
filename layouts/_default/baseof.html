@@ -18,9 +18,10 @@
      utils/css.html so the params.design roles are applied.
 */}}
 <!DOCTYPE html>
-<html lang="{{ .Lang }}" class="motion-reduce:scroll-auto">
+<html lang="{{ .Lang }}" class="no-js motion-reduce:scroll-auto">
 
 <head>
+  {{ partial "utils/navigation-fallback.html" . }}
   {{ partial "seo/meta.html" . }}
 
   {{ partial "utils/css.html" . }}

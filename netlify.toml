@@ -7,3 +7,15 @@
   HUGO_ENV = "production"
   HUGO_ENABLEGITINFO = "true"
 
+[context.deploy-preview]
+  command = "git config core.quotepath false && git config core.precomposeunicode true && hugo build --gc --minify --baseURL \"${DEPLOY_PRIME_URL}\""
+
+[context.deploy-preview.environment]
+  HUGO_ENVIRONMENT = "preview"
+
+[context.branch-deploy]
+  command = "git config core.quotepath false && git config core.precomposeunicode true && hugo build --gc --minify --baseURL \"${DEPLOY_PRIME_URL}\""
+
+[context.branch-deploy.environment]
+  HUGO_ENVIRONMENT = "preview"
+
