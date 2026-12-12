@@ -151,6 +151,6 @@ A: This is a mindful movement experience. A little “flower power,” cheerful 
 
 ### Q: Why is this considered an exclusive, premium activity?
 
-A: Traveling is not just about practical use, but rather an expression of individuality and the pursuit of curated experiences. A fjord adventure with us is a piece of iconic iconography—it’s boutique travel at its best.
+A: Traveling is not just about practical use, but rather an expression of individuality and the pursuit of curated experiences. A fjord adventure with us is a piece of iconography—it’s boutique travel at its best.
 
 > “Ready for your authentic bucket-list adventure? This exclusive escape is curated for the discerning traveler. Contact your Luxury Action travel agent or book your private immersion today.”

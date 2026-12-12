@@ -131,7 +131,7 @@ The fishing trip to the smallholdings in the beautiful **\#fjærlandsfjorden**�
 
 ### **What makes the natural scenery in the fjords so special?**
 
-**Pristine Fjords: *"It's no one else in here! Only us.."***
+**Pristine Fjords: *"There's no one else in here! Only us.."***
 
 The **\#fjærlandsfjord**, often green colored by glacial meltwater, is a pristine wilderness. It boasts diverse animal and bird life, including eagles, porpoises, and occasionally even killer whales looking for seals. This feeling of solitude and exclusivity is a core part of our **eco-tourism** promise.
 

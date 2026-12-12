@@ -102,7 +102,7 @@ cms: true
 ---
 ## **Introduction: Discover the Authentic Balestrand Experience**
 
-### This tour different from typical tourist activities
+### This tour is different from typical tourist activities
 
 This is a truly authentic scenic fishing experience designed to offer unique and memorable fjord moments that set it apart from mass tourism. It’s perfect for those who want more than just a regular vacation; it combines the activity of angling with the pure ambiance of the Sognefjord, designed to offer a refreshing escape. Fishing, storytelling, culture and a scenic trip all in one package. Our custom made boat: **"Miss Fjords" takes you away into the hidden gems of the fjord that might transform your mindsett.**
 

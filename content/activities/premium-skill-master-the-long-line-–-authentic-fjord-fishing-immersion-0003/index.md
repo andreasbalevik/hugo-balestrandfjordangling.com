@@ -123,7 +123,7 @@ The starting price includes 2 persons in a private boat, and the tour is availab
 
 ### **NOTE: This is the itinerary for this fishing immersion:**
 
-**1) It's a 2 days content:** You need to stay overnight in Balestrand.  [Explore =>Balestrand fjord Apartments](https://www.fjordapartments.no/en/)
+**1) It's a two-day experience:** You need to stay overnight in Balestrand.  [Explore =>Balestrand fjord Apartments](https://www.fjordapartments.no/en/)
 
 **2) Baiting the Hooks 06:00 pm:**  Your journey into the real life of a local fisherman begins the evening before with bait preparation at 6:00 pm. 
 
@@ -131,7 +131,7 @@ The starting price includes 2 persons in a private boat, and the tour is availab
 
 ### **Is this a passive sightseeing tour?**
 
-No. This this is not a passive tour; it’s an authentic challenge. As an acting crew member, you are pushed to make decisions, master yourself, and connect with the raw elements of the pristine Sognefjord.
+No. This is not a passive tour; it’s an authentic challenge. As an acting crew member, you are pushed to make decisions, master yourself, and connect with the raw elements of the pristine Sognefjord.
 
 ### **The true Norseman feeling I expect from the "thrill of the catch"?**
 
@@ -203,7 +203,7 @@ Ready to see what awaits you in the deep Sognefjord? Get inspired by our authent
 
 ## ***A VIKING JOURNEY IN THE FJORDS WITH CAPTAIN TOR***
 
-### This is why the fjord experience so special and historically relevant:
+### This is why the fjord experience is so special and historically relevant:
 
 A: The fjord was the “road” in the old days. Rowing boats were used because steep mountains of granite made it difficult to build roads on land. Fjord means *“To travel”* from olden times. The Vikings set out by boat from Balestrand into unknown fjords in search of adventure and new discoveries.
 

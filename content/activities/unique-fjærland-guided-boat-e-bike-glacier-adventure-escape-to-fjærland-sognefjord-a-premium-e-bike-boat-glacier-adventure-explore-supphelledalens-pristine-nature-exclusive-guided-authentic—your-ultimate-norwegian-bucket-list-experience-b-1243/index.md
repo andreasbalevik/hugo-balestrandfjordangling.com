@@ -109,9 +109,9 @@ cms: true
 
 Ditch the crowds. Go Viking on Captain Tor's private Fjaerland glacier e-bike & boat tour. The authentic, rugged Norwegian bucket list adventure for discerning travelers. Experience raw Norway. Escape to Fjærland, Sognefjord: A premium e-bike & boat glacier adventure that allows you to explore Supphelledalen's pristine nature!
 
-**This is an exclusive, guided, authentic**—Your ultimate Norwegian bucket-list experience.
+**This is an exclusive, guided, authentic experience**—Your ultimate Norwegian bucket-list experience.
 
-### **This unique boat and e-bike combination trip designed for:**
+### **This unique boat and e-bike combination trip is designed for:**
 
 Seasoned travelers who are used to traveling and who collect unique travel experiences. This is a private, rustic open boat adventure route (we provide boots and immersion suits) for you who want to experience stunning, pristine places along the Sognefjord with the legendary Captain Tor—a world-class experience for guests who are always on the go.
 

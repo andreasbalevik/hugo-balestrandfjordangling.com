@@ -106,7 +106,7 @@ Captain Tor’s fjord solutions work time and time again. You are looking for an
 
 > ***Chilled by the fjord, warmed by the soul. A Sognefjord signature.***
 
-### The unique about the fishing here in the Esefjord
+### What is unique about the fishing here in the Esefjord
 
 This fishing trip in the beautiful, legendary Esefjord is surrounded by high, picturesque mountains. This specific fjord arm is known for easy and fun fishing, perfect for all skill levels. As Captain Tor says:
 
@@ -116,13 +116,13 @@ This fishing trip in the beautiful, legendary Esefjord is surrounded by high, 
 
 ### How can I cook my catch and what ingredients do I need?
 
-Imagine this happened to you: Catch some fish with Captain Tor and make your own dinner when you get home. We suggest butter-fried Sand Whiting served on a piece of seed-loaf with a homemade salad and a bottle of local made fruit drink: *“Sprudlande Margaret*” from Balholm.
+Imagine this happened to you: Catch some fish with Captain Tor and make your own dinner when you get home. We suggest butter-fried Sand Whiting served on a piece of seed-loaf with a homemade salad and a bottle of locally made fruit drink: *“Sprudlande Margaret*” from Balholm.
 
-* It tastes rhubarb and evokes nostalgic summer memories.
+* It tastes of rhubarb and evokes nostalgic summer memories.
 * If you light some candles and put on some bossa nova music in the background, you have a real dining experience you do together.
 * Easily buy all necessary ingredients (seed loaf, salad, local drinks) in the grocery store next to the Balestrand Adventure house.
 
-### Here is easy cooking ideas for a quick meal:
+### Here are easy cooking ideas for a quick meal:
 
 How about a bag of fish soup, and add pieces of your fresh fish? It doesn’t get easier than that!
 
@@ -160,7 +160,7 @@ Feel free to share this unique opportunity here in Balestrand with friends, and 
 
 **Don’t miss out! Secure your spot on this year’s most memorable family adventure today.**
 
-### I am Exited! Do you have any video inspiration from the tour?
+### I am excited! Do you have any video inspiration from the tour?
 
 Yes, absolutely! To really get a feel for the atmosphere, we’ve put together some short Instagram Reels. Take a look and let yourself be inspired by the magic of the Sognefjord:
 
@@ -170,7 +170,7 @@ Yes, absolutely! To really get a feel for the atmosphere, we’ve put together s
 
 ## Looking for a place to stay in Balestrand?
 
-[Balestrand Fjord Apartments: ](https://www.fjordapartments.no/en/) New, high standard apartments in the hearth of Balestrand. Balconies with an amazing fjord view. Fully furnished, well equipped kitchen and bathroom. Perfect for a small family or if you are looking for a flexible stay. Next door to Captain Tor's Adventure House and 2 Min walk from the [Norled Fast Ferry ](https://www.norled.no/en/fjordcruise/sognefjord-bergen-flam/)
+[Balestrand Fjord Apartments: ](https://www.fjordapartments.no/en/) New, high standard apartments in the heart of Balestrand. Balconies with an amazing fjord view. Fully furnished, well equipped kitchen and bathroom. Perfect for a small family or if you are looking for a flexible stay. Next door to Captain Tor's Adventure House and 2 Min walk from the [Norled Fast Ferry ](https://www.norled.no/en/fjordcruise/sognefjord-bergen-flam/)
 
 ## **A VIKING JOURNEY IN THE FJORDS WITH CAPTAIN TOR**
 

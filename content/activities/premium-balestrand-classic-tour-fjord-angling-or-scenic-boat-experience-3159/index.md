@@ -135,7 +135,7 @@ Enjoy easy and fun **\#fjordfishing** in the beautiful, legendary **\#esefjor
 
 There is something between these high mountains that nourishes the heart and spirit. Clean water, fresh air, historic homesteads—here you find peace, inspiration, and space for wonder.
 
-### I am Exited! Do you have any video inspiration from the tour?
+### I am excited! Do you have any video inspiration from the tour?
 
 Yes, absolutely! To really get a feel for the atmosphere, we’ve put together some short Instagram Reels. Take a look and let yourself be inspired by the magic of the Sognefjord:
 

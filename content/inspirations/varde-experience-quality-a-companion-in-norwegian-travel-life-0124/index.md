@@ -56,7 +56,7 @@ Discover authentic, Varde-Certified Sognefjord experiences with Captain Tor. We 
 
 ## **The Varde Experience: Why Quality is Standard with Captain Tor**
 
-Introduction: There is nothing special about producing quality. That is simply what Captain Tor does. The original fjord experience with the boat “Miss Fjords” offers a fine balance of fishing instincts, childhood memories, storytelling, and authentic adventure. That is precisely what we deliver. This is exactly what our guests are looking for. This is exactly what our guests want!
+Introduction: There is nothing special about producing quality. That is simply what Captain Tor does. The original fjord experience with the boat “Miss Fjords” offers a fine balance of fishing instincts, childhood memories, storytelling, and authentic adventure. That is precisely what we deliver. This is exactly what our guests are looking for.
 
 ### How Varde Experience Quality Works – From Test to Effect
 

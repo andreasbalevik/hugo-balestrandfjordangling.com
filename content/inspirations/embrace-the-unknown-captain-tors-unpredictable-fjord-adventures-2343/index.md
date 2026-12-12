@@ -42,11 +42,11 @@ Well, not necessarily. When we say the fjords are unpredictable, we don’t mean
 
 ### Imagine you are going on a road trip.
 
-You have a map, and set a route, and a clear destination. But wouldn’t it be more exiting if you took a detour, explored a scenic route, or stumbled upon a hidden gem? That’s what it’s like to be around our boat. This is the detour, the scenic route and the hidden gem.
+You have a map, and set a route, and a clear destination. But wouldn’t it be more exciting if you took a detour, explored a scenic route, or stumbled upon a hidden gem? That’s what it’s like to be around our boat. This is the detour, the scenic route and the hidden gem.
 
 ### *Miss Fjords* takes you to paths of the Sognefjord less traveled, *pristine parts*
 
-and Tor invites you to come along for the ride. Together we are not afraid to take risks, step out of the comfort sone, go out of the beaten path, to embrace the unknown. We keep you guessing, keep you on the toes, keep you wondering, keep you intrigued.
+and Tor invites you to come along for the ride. Together we are not afraid to take risks, step out of the comfort zone, go off the beaten path, to embrace the unknown. We keep you guessing, keep you on your toes, keep you wondering, keep you intrigued.
 
 ### You never know what’s next to explore,
 
@@ -54,7 +54,7 @@ what’s behind the next corner, what we’ll do next, where we’ll go next. An
 
 ### But remember, this unpredictability isn’t arbitrary or whimsical.
 
-It’s grounded in Tor’s deep sense of self, he’s inner compass, he’s unique perspective on life. He’s not unpredictable for the sake of being unpredictable. Tor’s fjord experiences is unpredictable because he’s being true to himself. He’s marching to the beat of he’s of his own drum, dancing to the rhythm of his own song and driving the boat *"Miss Fjords"* to where the next secret gem might be.
+It’s grounded in Tor’s deep sense of self, his inner compass, his unique perspective on life. He’s not unpredictable for the sake of being unpredictable. Tor’s fjord experiences are unpredictable because he’s being true to himself. He’s marching to the beat of his own drum, dancing to the rhythm of his own song and driving the boat *"Miss Fjords"* to where the next secret gem might be.
 
 ### And that is what makes our trips so captivating, so intriguing, so irresistible.
 

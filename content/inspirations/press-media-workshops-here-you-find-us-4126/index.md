@@ -21,7 +21,7 @@ We attract progressive, quality-seeking guests from all over the world. Ready to
 
 **Super Yacht J﻿ade 959 cruising along the Norwegian fjords;** Full documentary [Watch the Jade 959 documentary on YouTube](https://www.youtube.com/watch?v=rdXurN5M_qw)
 
- **Wonderlust.no ;** Winter Workshop & Visit Sognefjord CLOSE ON SNOW AVALANGE IN FJÄRLANDSFJORD, INSTAGRAM [See the winter workshop on Instagram](https://www.instagram.com/p/CyT_RntKYNr/)
+ **Wonderlust.no ;** Winter Workshop & Visit Sognefjord CLOSE ON SNOW AVALANCHE IN FJÄRLANDSFJORD, INSTAGRAM [See the winter workshop on Instagram](https://www.instagram.com/p/CyT_RntKYNr/)
 
 **S﻿OGN NÆRING: T﻿HE TASTE OF SOGNEFJORD;** RESTART, *EXPERIENCE WINTER IN FJÆRLAND* , Visit Sognefjord and Fjærland Fjordstovehotell [Read the Restart article at Sogn Næring](https://www.sognnaring.no/aktuelt-alle/restart-reiseliv-1)
 
@@ -39,7 +39,7 @@ We attract progressive, quality-seeking guests from all over the world. Ready to
 
 **C﻿iderhuse**t; #chefinresidencebalestrand [See the Instagram post](https://www.instagram.com/p/CcMEOR4o0D2/)
 
-**C﻿iderhuset,** Fishing trip in Balestrand, Norway Tasty cod recipe: Finding time video; [Link HERE](<Fishing trip in Balestrand, Norway Tasty cod recipe>)
+**Ciderhuset**, Finding time video: [Watch the Balestrand fishing trip and cod recipe on YouTube](https://www.youtube.com/watch?v=yS5cXOduCoI)
 
 **W﻿HITNEY OTAWKA, Travels in Norway Part 2,;**Turkish food & Fjord, [Read the Travels in Norway Part 2 article](https://whitneyotawka.substack.com/p/travels-in-norway-part-two)
 

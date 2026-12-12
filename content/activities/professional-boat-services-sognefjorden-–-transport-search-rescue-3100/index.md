@@ -63,12 +63,12 @@ product_info:
       price: 2500
 cms: true
 ---
-## Profesjonelle Båt tjenester i Sognefjorden
+## Profesjonelle båttjenester i Sognefjorden
 
 **Introduksjon:**
-Trenger du profesjonelle båt tjenester i Sognefjorden? Vi tilbyr skreddersydde løsninger for transport, beredskaps oppdrag (standby Vak Tjeneste), film- og foto assistanse, søkeoperasjoner (typisk Røde-Kors), sleping og redning med båt. Vår ekspertise sikrer effektiv og pålitelig assistanse når du trenger det mest.
+Trenger du profesjonelle båttjenester i Sognefjorden? Vi tilbyr skreddersydde løsninger for transport, beredskapsoppdrag (standby Vak Tjeneste), film- og fotoassistanse, søkeoperasjoner (typisk Røde-Kors), sleping og redning med båt. Vår ekspertise sikrer effektiv og pålitelig assistanse når du trenger det mest.
 
-### Priser og Fartøy informasjon?
+### Priser og fartøyinformasjon
 
 ### Spørsmål: Hvordan beregnes kostnadene for oppdrag?
 
@@ -78,7 +78,7 @@ Prisen er per time, NOK 1250 eks. mva. Denne prisen gjelder fra avgang Balestran
 
 Et typisk oppdrag koster fra ca. NOK 2500 til NOK 25 000 eks. mva. (minimum 2 timer).
 
-Avhengig av oppdragets art, kan konsultasjon (nok 1500 p/t + mva), utarbeiding av vakt instrukser, ekspertise og spesifikke verktøy (tau, anker osv.) komme med en ekstra kostnad på forespørsel, typisk assistanse med vannledninger, vaktbåt oppdrag osv.
+Avhengig av oppdragets art, kan konsultasjon (nok 1500 p/t + mva), utarbeiding av vaktinstrukser, ekspertise og spesifikke verktøy (tau, anker osv.) komme med en ekstra kostnad på forespørsel, typisk assistanse med vannledninger, vaktbåtoppdrag osv.
 
 ### Spørsmål: Hvilke betalingsmetoder godtas?
 
@@ -92,7 +92,7 @@ Vi tilbyr fleksible betalingsløsninger. Du betaler enkelt med kort på vår bæ
 
 Vi bruker fartøyet «Miss Fjords», en åpen spesialbygd Øien 710 F. Båten har en pålitelig Honda BF 100 hk motor og er godkjent for 8 passasjerer (pax) pluss 900 kg last. Utrustet m AIS, VHF, Flomlys etc.
 
-Vi opererer hovedsakelig i den midtre delen av Sognefjorden, inkludert områdene: Fjærlandsfjorden, Finnafjorden, Sylvarnes, Lidal, Ortnevik, Måren, Ortnevik, Lånefjord, Arnafjord, Kvamsøy, samt Flåm, Nærøyfjorden, Lærdalsfjorden og andre steder innover Sognefjorden etter avtale.
+Vi opererer hovedsakelig i den midtre delen av Sognefjorden, inkludert områdene: Fjærlandsfjorden, Finnafjorden, Sylvarnes, Lidal, Ortnevik, Måren, Lånefjord, Arnafjord, Kvamsøy, samt Flåm, Nærøyfjorden, Lærdalsfjorden og andre steder innover Sognefjorden etter avtale.
 
 ### Spørsmål: Har dere demo video med fartøyet i arbeid?
 

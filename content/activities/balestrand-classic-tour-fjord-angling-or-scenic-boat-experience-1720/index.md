@@ -168,9 +168,9 @@ Yes, absolutely! To really get a feel for the atmosphere, we’ve put together s
 
 ### Can I cook my own catch?
 
-Yes! Imagine catching your own fish and making your own dinner at ***home.*** Butter-fried Sand Whiting served on a piece of seed-loaf with a homemade salad and a bottle of local made fruit drink: *"Sprudlande Margaret"* from Balholm (Our local apple juice factory in Balestrand)
+Yes! Imagine catching your own fish and making your own dinner at ***home.*** Butter-fried Sand Whiting served on a piece of seed-loaf with a homemade salad and a bottle of locally made fruit drink: *"Sprudlande Margaret"* from Balholm (Our local apple juice factory in Balestrand)
 
- It tastes rhubarb and evokes nostalgic summer memories.
+ It tastes of rhubarb and evokes nostalgic summer memories.
 
 ### Where can I buy ingredients?
 

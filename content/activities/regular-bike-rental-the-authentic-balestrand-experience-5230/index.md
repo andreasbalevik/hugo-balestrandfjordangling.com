@@ -83,7 +83,7 @@ cms: true
 ---
 ## **Quick Facts & Pricing:**
 
-### **NOTE: ONLY Drop-In rental is possible in the periode May - September at (09:00)10:00-15:00.**
+### **NOTE: ONLY Drop-In rental is possible in the period May - September at (09:00)10:00-15:00.**
 
 #### Recommended Tours & Distances (Incl. Return)- There's a lot of beautiful nature, but a busy road. Go to pictures to see route on map.
 

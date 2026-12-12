@@ -143,7 +143,7 @@ Imagine this: Deafening silence, surrounded by pure white snow. Below you see a 
 
 ### Can I see video inspiration for this exclusive hike?
 
- Off course! Get a visual taste of the adventure here:
+ Of course! Get a visual taste of the adventure here:
 
 * **Instagram Teaser 1:** [Watch the teaser on Instagram](https://www.instagram.com/p/CwDWVRCqpkQ/)
 * **Instagram Teaser 2:** [Watch the teaser on Instagram](https://www.instagram.com/p/C2PDTE1KQvP/)

@@ -68,9 +68,9 @@ This film is a quick dive into the why behind our trips. You'll see what a meani
 
 > **We Went Fishing in Norway’s Longest Fjord – WOW! [(Episode 1)](https://www.youtube.com/watch?v=AgKuXXlxM4o)**
 
-### This is this authentic, not just a curated tourist video!
+### This is authentic, not just a curated tourist video!
 
-This is 100% authentic Norwegian experience. We pride ourselves on integrity and transparency. The video showcases real guests, the true local culture, and the kind of slow travel experience you can expect with zero hidden filters.
+This is a 100% authentic Norwegian experience. We pride ourselves on integrity and transparency. The video showcases real guests, the true local culture, and the kind of slow travel experience you can expect with zero hidden filters.
 
 ### The hype about March–June:
 

@@ -55,7 +55,7 @@ cms: true
 
 **My story begins in Balaviki, right next to the historic St. Olaf’s Church.** This "English Church," built in 1894, has been the backdrop of my life since I took my first steps.
 
-**The Song of the Seithe:** I grew up listening to storries my great-grandfather fish for giant Seithe in the deep currents. He didn't just fish; he sang to the fjord, a melody of respect that I still feel when I drop the line today.
+**The Song of the Seithe:** I grew up listening to stories about my great-grandfather fishing for giant Seithe in the deep currents. He didn't just fish; he sang to the fjord, a melody of respect that I still feel when I drop the line today.
 
 **A Medal of Service:** My great-grandmother was awarded the King’s Medal of Merit for her pioneering work in the local laundry industry. She taught us the value of hard work, service, and taking care of the community.
 
@@ -74,9 +74,3 @@ cms: true
 **A Recognized Cultural Carrier:** Captain Tor is now widely acknowledged as a legendary figure in the region—a recognized Cultural Carrier and a certified STCW & NCE Fjord Guide. This isn't just about fishing; it’s about passing on the ***"song of the fjord"*** with the same passion my great-grandfather had.
 
 **Protecting the Future:** By teaching the next generation to respect the "Hyper-nature" of the Sognefjord, we are building a future legacy that honors our ancestors while protecting our children’s inheritance. Step into the story. Experience the Sognefjord through the eyes of a pioneer and a lifelong educator.
-
-### Building a Future Legacy: The Torchbearer
-
-**Through the Balestrand Fishing School**, we ensure that the song of the fjord continues. By teaching the next generation to respect the **"Hyper-nature"** of the Sognefjord, we are building a future legacy that honors our ancestors while protecting our children’s inheritance.
-
-> Step into the story. Experience the Sognefjord through the eyes of a pioneer

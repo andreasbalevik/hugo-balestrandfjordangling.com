@@ -121,7 +121,7 @@ Captain Tor greets guests personally at Fjærland Marina [(nearby the Joker Stor
 
 ### A unique experience design
 
-This is an experience designed for those who value unique, authentic travel experiences and desire a little something extra. Families, fiends travel together, couples  or a romantic surprise into the unknown
+This is an experience designed for those who value unique, authentic travel experiences and desire a little something extra. For families, friends traveling together, couples, or a romantic surprise into the unknown.
 
 ### This more than a standard excursion
 
@@ -135,7 +135,7 @@ Captain Tor provides a seamless fjord adventure solution. You are likely seeking
 
 From the boat you will witness unique homesteads such as Lidal and Teigen. Time for wonder and reflection as we travel beyond the Fjærlandsfjorden. Captain Tor tells the stories and local sagas of these isolated farms while you participate in the authentic tradition of checking fishing nets near Balestrand.
 
-### The unique about the fishing in the Esefjord:
+### What is unique about the fishing in the Esefjord:
 
 A fishing trip in the beautiful, legendary Esefjord is surrounded by high, picturesque mountains. This specific fjord arm is known for easy and fun fishing, perfect for all skill levels. As Captain Tor says:
 
@@ -145,9 +145,9 @@ A fishing trip in the beautiful, legendary Esefjord is surrounded by high, pic
 
 ### Can I cook my catch and what ingredients do I need:
 
-Imagine this happened to you: Catch some fish with Captain Tor and make your own dinner when you get home. We suggest butter-fried Sand Whiting served on a piece of seed-loaf with a homemade salad and a bottle of local made fruit drink: “Sprudlande Margaret” from Balholm.
+Imagine this happened to you: Catch some fish with Captain Tor and make your own dinner when you get home. We suggest butter-fried Sand Whiting served on a piece of seed-loaf with a homemade salad and a bottle of locally made fruit drink: “Sprudlande Margaret” from Balholm.
 
-* It tastes rhubarb and evokes nostalgic summer memories.
+* It tastes of rhubarb and evokes nostalgic summer memories.
 * If you light some candles and put on some bossa nova music in the background, you have a real dining experience you do together.
 * Easily buy all necessary ingredients (seed loaf, salad, local drinks) in the grocery store next to the Balestrand Adventure house.
 
@@ -186,7 +186,7 @@ Imagine if we got a shark in the net, what would you do then? Dog Fish (a local,
 
 Picture yourself on a trip with us. This is more than just an excursion; it’s a chance to **disconnect from screens and connect with nature**—and each other.
 
-Feel free to share this unique opportunity Fjærland with friends, and be the first in your circle to experience the authentic fjord lifestyle.
+Feel free to share this unique opportunity in Fjærland with friends, and be the first in your circle to experience the authentic fjord lifestyle.
 
 **Don’t miss out! Secure your spot on this year’s most memorable family adventure today.**
 
@@ -194,7 +194,7 @@ Feel free to share this unique opportunity Fjærland with friends, and be the fi
 
 We operate in the inner fjord area (Mundal - Lidal). It’s chilly this time of year as the fjord awakens. Pack good wool underwear, a hat, and quality mittens. The water is usually calm. When the sun hits, the atmosphere is incredible! Remember sunglasses :)
 
-> Learn more about [what to wear on my Fjord Fishing Adventures her](https://balestrandfjordangling.com/inspirations/what-to-wear-0306/)
+> Learn more about [what to wear on my Fjord Fishing Adventures here](https://balestrandfjordangling.com/inspirations/what-to-wear-0306/)
 
 ### Do you have any video inspiration from the tour?
 
@@ -228,9 +228,9 @@ Our boat, "Miss Fjords," is the Sognefjord’s contemporary answer to both the r
 
 ## **ENHANCE YOUR STAY: Discover More in Fjærland**
 
-### Where can we have a lunch in Fjærland?
+### Where can we have lunch in Fjærland?
 
-At **[The Norwegian Glacier Museum](https://en.bremuseum.no/om-oss)** is an interactive museum for the whole family or [Brevasshytta ](https://fjaerlandhotel.com/brevasshytta)The restaurant under the Bøyabreen Glacier
+**[The Norwegian Glacier Museum](https://en.bremuseum.no/om-oss)** is an interactive museum for the whole family. For lunch, visit [Brevasshytta](https://fjaerlandhotel.com/brevasshytta), the restaurant under the Bøyabreen Glacier.
 
 ### Are there other activities available in Fjærland?
 

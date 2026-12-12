@@ -144,13 +144,13 @@ To really get a feel for the atmosphere, we’ve put together some short inspira
 
 ### ENHANCE YOUR STAY: Discover More in Fjærland
 
-### Q: Where can i stay overnight in Fjærland?
+### Q: Where can I stay overnight in Fjærland?
 
-[Fjærland Fjordstove Hotel & Restaurant](<Fjærland Fjordstove Hotel & Restaurant is a quaint and friendly place>) is a quaint and friendly place
+[Fjærland Fjordstove Hotel & Restaurant](https://fjaerlandhotel.com/home/) is a quaint and friendly place.
 
-### Q: Where can we have a lunch in Fjærland?
+### Q: Where can we have lunch in Fjærland?
 
-A: At [The Norwegian Glacier Museum](https://www.bremuseum.no/) is an interactive museum for the whole family or [Brevasshytta The restaurant](https://fjaerlandhotel.com/brevasshytta) under the Bøyabreen Glacier
+A: [The Norwegian Glacier Museum](https://www.bremuseum.no/) is an interactive museum for the whole family. For lunch, visit [Brevasshytta](https://fjaerlandhotel.com/brevasshytta), the restaurant under the Bøyabreen Glacier.
 
 ### Q: Are there other activities available in Fjærland?
 

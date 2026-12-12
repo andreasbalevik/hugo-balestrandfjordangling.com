@@ -60,7 +60,7 @@ keywords:
   - Meaningful Vacations
   - Top Rated Norway Hike
   - Award Winning Norway Experience.
-description: "Magnificent view over the Sognefjord, old robust pine trees. Smal
+description: "Magnificent view over the Sognefjord, old robust pine trees. Small
   waterfalls. "
 images:
   - src: images/tfixa-humbnail_img_3119-1-.jpg
@@ -104,7 +104,7 @@ cms: true
 ---
 ## Introduction: A Sporty Stroll & Authentic Connection
 
-Magnificent view over the Sognefjord, old robust pine trees. Smal waterfalls. A soft wind and feel your own heartbeat as your lungs are filled with fresh mountain air. Wanna try?
+Magnificent view over the Sognefjord, old robust pine trees. Small waterfalls. Feel a soft wind and your own heartbeat as your lungs are filled with fresh mountain air. Wanna try?
 
 ### Who is this exclusive morning hike designed for?
 

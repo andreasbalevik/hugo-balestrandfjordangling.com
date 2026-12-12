@@ -107,7 +107,7 @@ This unique experience designed forthose used to traveling and collecting unique
 
 It’s both! This is a world-class fjord experience or a unique #authentictransfer trip, exploring stunning small places along the Sognefjord.
 
-**(NOTE:** I can also take you from Flåm to the final stop: **[Sogndal Marina](https://en.sognefjord.no/fjord-villages/sogndal/), [Walaker Hotel](https://www.walaker.com/) or to [Fjærland Fjordstove Hotel.](https://fjaerlandhotel.com/)** Separate prices for this, please state on the destination message form when you contact me: Fjærland nok 3000 ekstra, Walaker nok 5000 extra)
+**(NOTE:** I can also take you from Flåm to the final stop: **[Sogndal Marina](https://en.sognefjord.no/fjord-villages/sogndal/), [Walaker Hotel](https://www.walaker.com/) or to [Fjærland Fjordstove Hotel.](https://fjaerlandhotel.com/)** Separate prices for this, please state on the destination message form when you contact me: Fjærland nok 3000 extra, Walaker nok 5000 extra)
 
 ## **Choose a Private Fjord Tour: Exclusivity & Adventure**
 
@@ -123,7 +123,7 @@ Take a taxi or bus to Gudvangen (you arrange transit via [(BUS LINK HERE)](https
 
 ### Which fjords do we explore during the transfer?
 
-**Exploring the Iconic Aurlandsfjord & outerpart of Nærøyfjord**
+**Exploring the Iconic Aurlandsfjord & outer part of Nærøyfjord**
 
 Our route is a **world-class journey** through Norway's most iconic waterways. We connect the **Aurlandsfjord** (home of Flåm) with outer part of the spectacular **\#Nærøyfjord**, before cruising the main Sognefjord channel to Balestrand. This **scenic boat route** is an unparalleled way to experience the transition from narrow, dramatic fjords to the wide, majestic Sognefjord.
 

@@ -87,7 +87,7 @@ Instead of just looking at the fjord from land, step aboard with Captain Tor. Ou
 Try your hand at deep-sea fishing while hearing 4th-generation local stories you won’t find in any cruise brochure.
 Scenic Upgrades: See the historic architecture, cascading waterfalls, and steep mountains directly from the water.
 
-Check out our available trips and book your slot on our Activities Page.
+[Browse tours and rentals](/activities/) to find a trip that fits your visit.
 
 ### 🚲 Explore on Two Wheels: Bike Rental
 
@@ -121,4 +121,4 @@ A: Highly recommended. Because our boats have limited capacity to ensure a high-
 
 ### 🚀 Ready to upgrade your shore excursion?
 
-Don't settle for the standard crowded tour bus. Head over to our Activities Page to find a fjord adventure with Captain Tor that matches your schedule, and secure your Norled tickets today!
+Don't settle for the standard crowded tour bus. [Browse tours and rentals](/activities/) to find a fjord adventure with Captain Tor that matches your schedule, and secure your Norled tickets today!

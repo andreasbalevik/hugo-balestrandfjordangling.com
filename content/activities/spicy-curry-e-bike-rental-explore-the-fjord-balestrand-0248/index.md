@@ -56,7 +56,7 @@ keywords:
   - Family travel gear rental Norway
   - Balestrand bike rental reviews family
   - Sognefjord summer activities for families.
-description: A fun simple and exiting way to travel on an adventure of discovery
+description: A fun simple and exciting way to travel on an adventure of discovery
   together as a family in Balestrand - Let's find a dragon villa house?
 images:
   - src: images/img_20220907_182344_6.jpg

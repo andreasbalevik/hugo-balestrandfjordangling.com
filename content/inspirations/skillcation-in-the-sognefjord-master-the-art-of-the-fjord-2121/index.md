@@ -75,7 +75,7 @@ related_activities:
   - the-fjord-awakens-exclusive-viking-fishing-expedition-in-the-sognefjord-4622/index
 cms: true
 ---
-**By 2026, vacations are no longer just about switching off**—they are about coming back smarter. Welcome to the era of the **"Skillcation."**At Balestrand Fjord Angling, we believe the best souvenir isn't something you buy; it’s a skill you keep forever. While others simply watch the mountains go by, our guests step onto the deck of *Miss Fjords* to become participants in an ancient coastal culture. **What will you master on your Fjord Skillcation?**
+**By 2026, vacations are no longer just about switching off**—they are about coming back smarter. Welcome to the era of the **"Skillcation."** At Balestrand Fjord Angling, we believe the best souvenir isn't something you buy; it’s a skill you keep forever. While others simply watch the mountains go by, our guests step onto the deck of *Miss Fjords* to become participants in an ancient coastal culture. **What will you master on your Fjord Skillcation?**
 
 1. **Master the Long Line:**
 

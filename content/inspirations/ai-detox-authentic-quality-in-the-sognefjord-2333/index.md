@@ -80,7 +80,7 @@ The value is a rare opportunity for a digital detox and personal mastery. It is 
 As documented in our internal (and now public) dialogues with our AI assistant, we maintain that human quality and authenticity trump digital noise. We proudly share our methodology, recognized by partners like Visit Sognefjord and TripAdvisor.
 
 We are data-driven in our approach to business optimization, but human-centric in our delivery.
-Ready for a Real-World Engagement? (CTA)
+Ready for a Real-World Engagement?
 
 #### 3 hours with Captain Tor, and your head is recalibrated (detoxed).
 

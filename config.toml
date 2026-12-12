@@ -63,7 +63,7 @@ baseURL = 'https://balestrandfjordangling.com'
 #   surface   '#f0f7fb'  the site's existing fjord-light tint
 #   secondary '#1d3640'  deep fjord tone for the footer
 #   accent    '#1e6b80'  site primary; 6.05:1 against white (theme floor 4.5:1)
-# font_body and font_heading are unset; the site's Inter stack is in custom.css.
+# Font families and typography are inherited from the shared theme.
 [Params.design]
   dominant = '#ffffff'
   surface = '#f0f7fb'

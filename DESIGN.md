@@ -16,35 +16,28 @@ colors:
   fjord-light: "#f0f7fb"
   fjord-pale: "#deeef7"
 typography:
+  # All roles inherit the shared theme's family, weight and modular scale.
   display:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    class: "text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-tight text-balance"
-    fontWeight: 500
+    class: "text-display-lg-mobile lg:text-display-lg text-balance"
   headline:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    class: "text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight text-balance"
-    fontWeight: 500
+    class: "text-headline-lg-mobile lg:text-headline-lg text-balance"
   title:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    class: "text-xl md:text-2xl font-medium text-balance"
-    fontWeight: 500
+    class: "text-xl text-balance"
   subhead:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    class: "text-lg md:text-xl font-medium text-balance"
-    fontWeight: 500
+    class: "text-title-lg text-balance"
   lead:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    class: "text-lg md:text-xl leading-relaxed max-w-2xl"
-    proseClass: "prose prose-lg md:prose-xl max-w-2xl prose-p:leading-relaxed"
-    fontWeight: 400
+    class: "text-xl max-w-2xl"
+    proseClass: "prose text-xl max-w-2xl"
+  section-lead:
+    class: "text-lg max-w-2xl"
   body:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    class: "text-base md:text-lg leading-relaxed"
-    fontWeight: 400
+    class: "text-base"
+  metadata:
+    class: "text-xs"
+  control:
+    class: "text-sm font-semibold"
   label:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
     class: "text-sm font-semibold uppercase tracking-widest"
-    fontWeight: 600
 rounded:
   md: "6px (rounded-md)"
   lg: "8px (rounded-lg)"
@@ -84,7 +77,7 @@ components:
 
 # Design System: Balestrand Fjord Angling
 
-The binding record for visual and interactive decisions; product truth lives in [PRODUCT.md](PRODUCT.md). Tokens are defined once in `assets/css/custom.css` (`@theme`); the theme (`themes/…`, a submodule) is **never edited from this repo** — change it through project overrides. Every value is read from the code or measured in a browser.
+The binding record for visual and interactive decisions; product truth lives in [PRODUCT.md](PRODUCT.md). Brand colours are defined once in `assets/css/custom.css` (`@theme`); typography comes from the shared theme's `assets/css/styles.css`. The theme (`themes/…`, a submodule) is **never edited from this repo**. Shared typography changes belong in the theme repository, not local overrides.
 
 ## Direction
 
@@ -121,7 +114,9 @@ Text on a token surface must reach 7:1 where the palette allows: `primary` is de
 
 ## Typography, layout and shapes
 
-**Font:** Inter, self-hosted as two Latin variable files (`@font-face` in `assets/css/custom.css`; a script outside Latin needs a new subset), falling back to `system-ui, -apple-system, sans-serif`. Never introduce a new font to create character; it comes from the words and photos. Body is `16px`/`1.625`, headings weight `500`. Roles come from the YAML `typography` block: Display (page `h1`), Headline (section `h2`), Title (cards, `text-xl md:text-2xl`, turning `primary-dark` on hover), Lead (the intro paragraph under a page `h1`, one step above Body — `max-w-2xl`, and `proseClass` when the intro is markdown), Body (prose and UI), Label (short uppercase functional labels). Every heading uses exactly one role, never a per-page size: `h1` is Display, a section `h2` is Headline — markdown `h2` inside `.prose` included, so it carries the `lg:text-4xl` step — and `h3` and the grouping/maintenance `h2` (footer, logbook year) use the Title step, while `h4` uses the Subhead step (`text-lg md:text-xl`). The activity price figure is the Headline step with `font-semibold`. Body on a tinted band is solid `text-gray-800`, never `text-gray-900/80`, so it also clears 7:1; prices are formatted by `components/format/price.html`, never inline.
+**Font:** Inter is self-hosted by the shared theme. Body and headings inherit weight 400; body text scales from 18px to 19.2px at a 16px browser default, with unitless line-height 1.6. The theme owns the rem-based 1.125 modular scale, HTML heading defaults, balanced headings, pretty paragraphs and prose styles. Do not duplicate font faces, role tokens or default sizes, weights and line heights locally.
+
+Page and hero introductions use `text-xl`; section introductions use `text-lg`; body uses `text-base` or inherits; metadata uses `text-xs`; controls use `text-sm`. Page and section headings rely on native `h1`/`h2` defaults, including inside `.prose`. Compact card titles deliberately use the shared `text-xl` utility, and grouping headings use `text-title-lg`. Prices retain their responsive shared utilities and `font-semibold`; short control labels may also retain explicit emphasis. Body on a tinted band stays solid `text-gray-800`. Prices are formatted by `components/format/price.html`, never inline.
 
 Content is simple text and image surfaces inside the standard `.container` (max 1280px, block padding 4rem → 7rem at `2xl`, side gutters 1.25rem → 2rem), alternating white and `fjord-light`; cards are used only where they help scanning (grids `md:grid-cols-2` / `lg:grid-cols-3`), and an uneven last row is fine — never pad with decor for symmetry. The header comes from the shared theme: it is about 69px tall and sits in normal document flow, so page content starts directly below it without any extra top offset.
 
@@ -158,18 +153,15 @@ WCAG 2.1 AA is the floor (Norwegian regulation); AAA is the target wherever the 
 
 Found by measuring the rendered site. Each is a candidate for the next cleanup pass, not a sanctioned pattern.
 
-- **Two pages still render a `30px` section `h2`.** `layouts/_default/page.html` (`/privacy/`) and `layouts/request_confirmation/section.html` (`/request_confirmation/`) never add the `lg` step to their prose `h2`, so they show `30px` on desktop where the Headline role gives every other page `36px`. Fix: `prose-h2:lg:text-4xl` in both.
-- **Five different `.prose` ramps.** `prose-lg md:prose-xl` (inspiration/logbook lists, `activities/list.html`), `md:prose-lg lg:prose-xl` (`about/section.html`, `prose-content.html`), `md:prose-lg` (`_default/page.html`, activity `#about`), `prose-lg` (`request_confirmation/section.html`), `prose-sm` (`components/faq.html`, dormant). The em-base differs, so unpinned prose elements (`blockquote`, table, `code`, list markers) scale differently per page.
-- **Same element, two sizes.** The `bg-category` pill is `text-xs` in `tags/list.html` and `text-sm` in `activity/highlight-related.html`.
 - **Three sticky scroll offsets.** `scroll-mt-[90px]` (activity sections), `scroll-mt-[100px]` (logbook year), `prose-headings:scroll-mt-24` (96px).
 - **Section-heading and grid rhythm.** Resolved: every divider heading is `mb-12 md:mb-16` (64px) and every heading without a divider is `mb-8 md:mb-10` (40px), every card grid is `gap-8 md:gap-10`, every page `h1` is capped at the `max-w-3xl` reading column, and `section-heading` defaults to left so no heading floats off its content's left edge. Outside the card-grid and section-heading roles, left as they are: `gap-6` form rows in `booking.html`, `gap-12` in the footer, `gap-14` between the featured story's photo and its text.
 - **Dead `justify-items-center`.** `home.html`, `activities/list.html`, `activities/single.html` and `capt-tor-recommended.html` pass it on grids whose children are `w-full`, so it never applies.
-- **`h2` carries two roles.** A section title is Headline (`24/30/36`) and a card/grouping title is Title (`20/24`), so the same tag has two sizes on `/activities/`, `/tags/`, the footer and the logbook. Tagging list cards `h3` would collapse this, but those pages have no section `h2`, so it would skip a level.
+- **`h2` carries two legitimate roles.** Section titles use the theme's responsive heading defaults; card and grouping titles use compact shared utilities. Keep heading levels semantic rather than changing the tag to obtain a font size.
 
 ## Change boundaries
 
 - **Theme** — never edit `themes/`; change theme behavior through project overrides at the same path under `layouts/`, each with a Hugo comment. Deeper changes belong in the theme repository.
-- **Tokens** — the brand tokens and the `--tw-prose-links` tone live only in `assets/css/custom.css`; re-measure the ratios here after any change.
+- **Tokens** — the brand tokens and the `--tw-prose-links` tone live only in `assets/css/custom.css`; re-measure the ratios here after any change. Font families and typography tokens stay in the shared theme; use its utilities and HTML defaults.
 - **Tags** — `title`, `color`, and `aliases` in `content/tags/*/_index.md` are file-managed (the CMS tag collections do not expose them); keep every `color` at ≥ 7:1 with white, and check the chip, band, and heading after editing a tag page.
 - **Empty overrides** — `layouts/partials/dns-prefetch.html` removes the theme's unconditional third-party preconnect so the page makes no unnecessary third-party contact, and `layouts/partials/seo/preload.html` does not re-introduce a raw LCP preload the page never displayed; both must stay empty.
 - **Dormant FAQ** — `components/faq.html` is finished but no activity sets `faqItems`, so `#faq` never renders today; the missing piece is content. The FAQ questions that *are* visible live as markdown `h3` in the activity body, so they follow the prose overrides, not the component.

@@ -1,9 +1,9 @@
 ---
 title: Sognefjord Fishing Trips & Scenic Tours
-description: Go local with Captain Tor. Private Excursions. See Glaciers,
-  Waterfalls from boat. Real Storytelling & Authentic Norwegian Fjord
-  Experience. Book Direct.
-action_button: Start your adventure
+description: Go local with Captain Tor on a private excursion. See glaciers and
+  waterfalls from the boat, with local storytelling and an authentic Norwegian
+  fjord experience. Book direct.
+action_button: Browse tours and rentals
 images:
   - src: images/frihet-følelser-og-sognefjorden-med-kaptein-tor.jpg
     alt: A person in a green jacket raises their arms aboard a boat on the Sognefjord

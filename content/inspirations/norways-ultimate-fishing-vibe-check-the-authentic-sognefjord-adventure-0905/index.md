@@ -54,7 +54,7 @@ keywords:
   - mindful travel norway
 description: I live in Norway, in the never–summer land of Balestrand in the
   middle of the Sognefjord. It's far away from the crowded cities and tourist
-  resorts of Europe..
+  resorts of Europe.
 images:
   - src: images/kaptain-tor-and-miss-fjords-on-mission-among-high-mountains-in-sognefjord.jpg
     alt: Captain Tor at the helm of his boat in the Sognefjord, on a private
@@ -66,7 +66,7 @@ cms: true
 ---
 ## *In my fjords, when spring finally comes to save me from a perpetual winter,*
 
-*my world comes alive again, and I remember why I am here. I am a son of a long line of fjord fishermen and pioneers in Balevik bay who make a living from what the Sognefjord has to offer. And when I get the first bookings from tourist guest in the spring, I love to see them rediscover this Sognefjord world and be filled with wonder and presence.*
+*my world comes alive again, and I remember why I am here. I am a son of a long line of fjord fishermen and pioneers in Balevik bay who make a living from what the Sognefjord has to offer. And when I get the first bookings from tourist guests in the spring, I love to see them rediscover this Sognefjord world and be filled with wonder and presence.*
 
 ### *I can see them as an expression of my own restless spirit.*
 

@@ -25,7 +25,7 @@ description: Ecotourism provides an alternative to mass tourism by creating
   economic value from intact nature, which motivates conservation
 images:
   - src: images/img_20200828_114750_5.jpg
-    alt: Drinking clean water form the source in Sognefjord, from boat with Captain
+    alt: Drinking clean water from the source in Sognefjord, from boat with Captain
       Tor
 related_activities:
   - premium-balestrand-lifestyle-tour-angling-fjord-magic-–-a-shared-experience-3328/index
