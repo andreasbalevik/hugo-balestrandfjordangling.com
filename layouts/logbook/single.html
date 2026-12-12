@@ -3,7 +3,7 @@
 <!-- Hero: same component as Inspirations -->
 <section>
     {{ with index .Params.images 0 }}
-    {{ partial "components/hero/image.html" (dict
+    {{ partial "components/hero.html" (dict
         "page"        $
         "src"         .src
         "alt"         .alt

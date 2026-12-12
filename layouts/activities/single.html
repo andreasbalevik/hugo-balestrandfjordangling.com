@@ -22,7 +22,7 @@
 <!-- Hero -->
 <section>
     {{ range first 1 .Params.images }}
-    {{ partial "components/hero/image.html" (dict
+    {{ partial "components/hero.html" (dict
         "page"             $
         "src"              .src
         "alt"              .alt
