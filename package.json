@@ -4,6 +4,9 @@
   "description": "Website using Hugo",
   "main": "index.js",
   "scripts": {
+    "install": "cd themes/balevikit-tailwindcss-hugo-theme && npm install",
+    "dev": "hugo server --disableFastRender -D",
+    "build": "hugo --gc --minify",
     "seo:check": "node scripts/seo-check.mjs public",
     "test": "node --test 'scripts/**/*.test.mjs'",
     "visual:generate": "node scripts/backstop/generate.mjs",

@@ -14,8 +14,9 @@
     {{ partial "activity/booking" . }}
 
   Dependencies:
-    - Shared dialog helpers in assets/js/activity-components.js
-      ([data-modal-target] opens, [data-modal-toggle] closes)
+    - Theme dialog handling in assets/js/theme.js
+      ([data-open-modal] opens, [data-close-modal] closes; the booking
+      backdrop wrapper is handled in assets/js/activity-components.js)
     - Draft price script at the bottom of this partial
 */}}
 <!-- Booking Button -->
@@ -36,9 +37,9 @@
                 </h3>
                 <button type="button"
                     class="inline-flex justify-center items-center transition-colors duration-300 w-11 h-11 rounded-lg hover:bg-gray-200 hover:text-gray-900 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus-visible:outline"
-                    data-modal-toggle="crud-modal"
+                    data-close-modal="crud-modal"
                     aria-label="Close booking request form">
-                    <i data-lucide="x" class="w-4 h-4 text-gray-700" aria-hidden="true"></i>
+                    {{ partial "components/icon.html" (dict "name" "x-mark" "class" "size-4 shrink-0 text-gray-700") }}
                 </button>
             </header>
 
@@ -67,7 +68,7 @@
                                 <div class="space-y-2">
                                     {{ with .Params.product_info.duration }}
                                     <div class="flex items-center text-base">
-                                        <i data-lucide="clock" class="w-5 h-5 mr-2 text-primary-dark" aria-hidden="true"></i>
+                                        {{ partial "components/icon.html" (dict "name" "clock" "class" "size-5 shrink-0 mr-2 text-primary-dark") }}
                                         <span><strong>Duration:</strong> {{ .hours }}h{{ with .minutes }} {{ . }}m{{ end }}</span>
                                     </div>
                                     {{ end }}
@@ -99,7 +100,7 @@
                         <label for="date" class="block mb-4 text-base font-semibold text-gray-900">Preferred date *</label>
                         <div class="relative">
                             <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
-                                <i data-lucide="calendar" class="w-4 h-4 text-gray-700" aria-hidden="true"></i>
+                                {{ partial "components/icon.html" (dict "name" "calendar-days" "class" "size-4 shrink-0 text-gray-700") }}
                             </div>
                             <input id="date" name="date" type="date" autocomplete="off" min="{{ now.Format "2006-01-02" }}"
                                 class="bg-gray-50 border border-gray-500 text-gray-900 text-base rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary focus:border-primary block w-full ps-10 p-4 transition-colors duration-300"
@@ -180,14 +181,7 @@
 <script>
     document.addEventListener("DOMContentLoaded", function () {
         const peopleSelect = document.querySelector('select[name="people"]');
-        const dateInput = document.querySelector('#date');
         const priceVisible = document.querySelector('#price-visible');
-
-        if (dateInput) {
-            const today = new Date();
-            today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
-            dateInput.min = today.toISOString().slice(0, 10);
-        }
         const priceStatus = document.querySelector('#price-status');
 
         if (peopleSelect && priceVisible) {

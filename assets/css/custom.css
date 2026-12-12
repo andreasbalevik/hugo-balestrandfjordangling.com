@@ -3,7 +3,6 @@
 /* never in custom.css. Use custom.css only for brand tokens, complex styles,  */
 /* or utilities that Tailwind doesn't provide.                                 */
 @theme {
-  --color-primary:      #1e6b80;
   --color-primary-dark: #175a6c;
   /* Hover shades for filled buttons. Hovering must not lighten a filled
      button: white on --color-primary is 6.05:1 and on --color-success 7.27:1,
@@ -18,32 +17,6 @@
   --color-mist:         #769ba4;
   --color-fjord-light:  #f0f7fb;
   --color-fjord-pale:   #deeef7;
-  /* The theme's default sans stack is the system font. This site self-hosts
-     Inter (below), so it names Inter first here; the theme derives both
-     --font-body and --font-heading from --font-sans. */
-  --font-sans:          "Inter", system-ui, -apple-system, sans-serif;
-}
-
-/* ─── Inter, self-hosted ──────────────────────────────────────────────────── */
-/* Two variable files (weights 100-900, Latin plus Latin-1 and Latin Extended-A,  */
-/* subset from Inter 4.1, SIL OFL: static/fonts/inter/LICENSE.txt), so the site   */
-/* contacts no font host. The --font-sans token above names Inter first; the      */
-/* italic file loads only on pages that use italic. To add a script, re-subset    */
-/* from the full font.                                                           */
-@font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/fonts/inter/InterVariable-latin.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Inter";
-  font-style: italic;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/fonts/inter/InterVariable-Italic-latin.woff2") format("woff2");
 }
 
 /* ─── Prose links ─────────────────────────────────────────────────────────── */

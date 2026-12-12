@@ -2,19 +2,13 @@
   Project override of the theme partial
   (themes/balevikit-tailwindcss-hugo-theme/layouts/partials/seo/preload.html).
 
-  Intentionally empty.
-
-  The theme preloads the raw, unprocessed LCP image resource with
-  fetchpriority="high". A previous project override tried to preload the
-  processed "hero" derivatives instead, but the browser never actually picked
-  the preloaded candidate: the <picture> in the page body uses its own
-  breakpoints (480px mobile / 768px / 1920px), while the preload advertised
-  640w/768w/1920w, so the hero was downloaded twice.
-
-  Resource discovery is now owned by the page itself: the hero/home <img>
-  carries loading="eager" and fetchpriority="high" (see
-  components/images/image.html and layouts/_default/home.html), which the
-  browser's preload scanner finds from the HTML without a separate hint. This
-  override stays in place so the theme's raw-original preload cannot come back.
-  Font preloading is unaffected (layouts/partials/custom-script-head.html).
+  Keeps the theme font preload (the theme's self-hosted Inter), but drops its
+  LCP image preload: the theme preloads the raw, unprocessed source file,
+  while the hero <img> on the page loads processed derivatives with
+  fetchpriority="high", so the photo would be downloaded twice. The hero
+  resource hint comes from the <img> itself.
 */}}
+{{ $design := site.Params.design | default dict }}
+{{ if or (ne ($design.font_body | default "sans") "serif") (ne ($design.font_heading | default "sans") "serif") }}
+  <link rel="preload" href="{{ "fonts/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ end }}

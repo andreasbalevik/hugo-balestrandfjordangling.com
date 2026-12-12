@@ -6,7 +6,7 @@
 {{ $useGlobalIncluded := .Params.information.options.global_included | default false }}
 {{ $hasIncluded := or (gt (len $localIncluded) 0) (and $useGlobalIncluded (gt (len $globalIncluded) 0)) }}
 {{ $hasPracticalInfo := or $hasPractical $hasIncluded }}
-{{ $hasFAQ := and .Params.faqItems (gt (len .Params.faqItems) 0) }}
+{{ $hasFAQ := and .Params.faq (gt (len .Params.faq) 0) }}
 {{ $prices := .Params.product_info.prices | default (slice) }}
 {{ $validPrices := where $prices "person_number" "gt" 0 }}
 {{ $experienceType := "Private guided experience" }}
@@ -138,7 +138,7 @@
         <div class="container">
             <div class="max-w-3xl mx-auto">
                 {{ partial "components/section-heading" (dict "title" "Frequently Asked Questions" "alignment" "left" "class" "mb-8 md:mb-10" "showDivider" false) }}
-                {{ partial "components/faq.html" (dict "items" .Params.faqItems) }}
+                {{ partial "components/faq.html" (dict "items" .Params.faq) }}
             </div>
         </div>
     </section>
@@ -225,7 +225,7 @@
             {{ partial "components/section-heading" (dict "title" "Related Inspirations" "titleClass" "text-fjord" "class" "mb-12 md:mb-16" "showDivider" true) }}
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10 justify-items-center">
                 {{ range first 3 $relatedInspirations }}
-                {{ partial "cards/activity" (dict "page" . "level" 3) }}
+                {{ partial "cards/inspiration" (dict "page" . "level" 3) }}
                 {{ end }}
             </div>
         </div>

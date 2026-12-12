@@ -129,8 +129,7 @@ baseURL = 'https://balestrandfjordangling.com'
   section = ["HTML", "MARKDOWN"]
 
 [security.funcs]
-  # os.Getenv is still used by layouts/robots.txt and
-  # layouts/partials/seo/meta.html to read Netlify's CONTEXT, so non-production
+  # os.Getenv is still used by layouts/robots.txt to read Netlify's CONTEXT, so non-production
   # (deploy preview / branch) builds advertise no sitemap and are forced to
   # noindex. Hugo restricts which env vars templates may read; CONTEXT is the
   # only addition to the defaults.
