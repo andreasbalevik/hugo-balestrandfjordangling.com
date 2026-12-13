@@ -19,7 +19,7 @@ Follow project conventions and these repo-specific rules. [`DESIGN.md`](../DESIG
 ## Local development
 
 - Initialize the theme submodule if empty and run `npm install` before Hugo.
-- Verify UI changes with `hugo server -D`, an HTTP 200 check, and a browser pass.
+- For UI changes, verify with `hugo server -D` and an HTTP 200 check. The user checks the UI in a browser; use browser tools only when requested.
 - Never edit files in `themes/`; change the theme in its own repository.
 
 ## Overrides, partials and SEO
