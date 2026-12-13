@@ -63,14 +63,7 @@
 {{ with site.Params.phone }}{{ $business = merge $business (dict "telephone" .) }}{{ end }}
 {{ with site.Params.email }}{{ $business = merge $business (dict "email" .) }}{{ end }}
 {{ with site.Params.address }}
-  {{ $address := dict
-    "@type" "PostalAddress"
-    "streetAddress" .
-    "addressLocality" (site.Params.addressLocality | default "")
-    "addressRegion" (site.Params.addressRegion | default "")
-    "postalCode" (site.Params.postalCode | default "")
-    "addressCountry" (site.Params.addressCountry | default "NO")
-  }}
+  {{ $address := partial "seo/json-ld/_address.html" . }}
   {{ $business = merge $business (dict "address" $address) }}
 {{ end }}
 {{ if and site.Params.latitude site.Params.longitude }}

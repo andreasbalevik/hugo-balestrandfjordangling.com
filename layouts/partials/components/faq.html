@@ -10,7 +10,7 @@
 
 {{ $items := .items }}
 {{ if $items }}
-<div class="space-y-4 md:space-y-6">
+<section aria-label="{{ i18n "faq" | default "FAQ" }}" class="space-y-4 md:space-y-6">
   {{ range $index, $item := $items }}
     <details class="group cursor-pointer" data-faq-item="{{ $index }}">
       <!-- Question (summary) -->
@@ -32,5 +32,5 @@
       {{ end }}
     </details>
   {{ end }}
-</div>
+</section>
 {{ end }}

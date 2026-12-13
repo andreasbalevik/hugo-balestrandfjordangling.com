@@ -1,0 +1,6 @@
+- id: updated
+  translation: "Updated"
+- id: published
+  translation: "Published"
+- id: date-format
+  translation: "Jan 2, 2006"

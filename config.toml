@@ -28,6 +28,8 @@ baseURL = 'https://balestrandfjordangling.com'
   phone = "+47 900 81 939"
   # Number takes SMS, not calls.
   phone_sms = true
+  streetAddress = "Holmen 3"
+  ogImageAlt = "A person in a green jacket raises their arms aboard a boat on the Sognefjord"
   address = "Holmen 3, 6899 Balestrand, Norway"
   contrast = 2
 
