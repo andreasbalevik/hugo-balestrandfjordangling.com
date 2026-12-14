@@ -1,0 +1,18 @@
+{{/* Content for the logbook-intro section. */}}
+{{ $years := .RegularPages.GroupByDate "2006" "desc" }}
+
+<h1 class="mt-0 mb-5 md:mb-6 max-w-3xl text-balance text-fjord">
+    {{ .Title }}
+</h1>
+<div class="w-12 h-1 bg-primary rounded-full mb-5 md:mb-6"></div>
+<div class="prose text-lg max-w-2xl">
+    {{ .Content }}
+</div>
+<!-- The year picker belongs to the header: it is navigation, not part of the feed. Hidden while a single year makes it pointless. -->
+{{ if gt (len $years) 1 }}
+<nav aria-label="Logbook years" class="mt-8 md:mt-10 flex flex-wrap gap-x-6 gap-y-2">
+    {{ range $years }}
+    <a href="#year-{{ .Key }}" class="text-sm inline-flex min-h-11 items-center font-semibold text-primary-dark hover:text-primary-darker underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{{ .Key }}</a>
+    {{ end }}
+</nav>
+{{ end }}

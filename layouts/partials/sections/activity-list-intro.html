@@ -1,0 +1,9 @@
+{{/* Introductory content for the activities listing section. */}}
+<h1 class="mt-0 mb-5 md:mb-6 max-w-3xl text-balance text-gray-900">{{ .Title }}</h1>
+<div class="w-12 h-1 bg-primary rounded-full mb-5 md:mb-6"></div>
+<div class="prose text-lg max-w-2xl mb-12 md:mb-16">
+    {{ .Content }}
+</div>
+
+<!-- Tag Buttons -->
+{{ partial "components/tag-buttons" . }}

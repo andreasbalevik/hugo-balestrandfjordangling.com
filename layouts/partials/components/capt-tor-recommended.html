@@ -3,7 +3,7 @@
 
     {{ with .Params.recommended }}
 
-        {{ partial "components/section-heading" (dict "title" .title "alignment" "left" "class" "mb-12 md:mb-16" "showDivider" true) }}
+        {{ partial "components/section-heading" (dict "title" .title "alignment" "left" "showDivider" true) }}
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10 justify-items-center">
             {{ range .activities }}
             {{ $page := replace . "/index" "" }}

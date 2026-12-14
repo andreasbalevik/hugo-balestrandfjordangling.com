@@ -1,0 +1,15 @@
+{{/* About page byline and article content. */}}
+<div class="max-w-3xl mx-auto">
+    <!-- Byline -->
+    {{ partial "components/byline" (dict "page" . "label" "Last updated") }}
+
+    <div class="prose max-w-none
+        prose-headings:text-gray-900 prose-headings:scroll-mt-24
+        prose-h2:mt-12 prose-h2:mb-6
+        hover:prose-a:text-primary-darker prose-a:transition-colors
+        prose-img:rounded-lg prose-img:shadow
+        prose-strong:text-gray-900 prose-strong:font-semibold
+        prose-blockquote:border-l-mist prose-blockquote:text-gray-700 prose-blockquote:italic">
+        {{ partial "components/prose-content.html" .}}
+    </div>
+</div>

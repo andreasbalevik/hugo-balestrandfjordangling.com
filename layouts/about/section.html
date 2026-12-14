@@ -13,24 +13,8 @@
 </section>
 
 <!-- Prose — uncontained, bare white, just reading -->
-<section class="bg-white">
-    <div class="container">
-        <div class="max-w-3xl mx-auto">
-            <!-- Byline -->
-            {{ partial "components/byline" (dict "page" . "label" "Last updated") }}
-
-            <div class="prose max-w-none
-                prose-headings:text-gray-900 prose-headings:scroll-mt-24
-                prose-h2:mt-12 prose-h2:mb-6
-                hover:prose-a:text-primary-darker prose-a:transition-colors
-                prose-img:rounded-lg prose-img:shadow
-                prose-strong:text-gray-900 prose-strong:font-semibold
-                prose-blockquote:border-l-mist prose-blockquote:text-gray-700 prose-blockquote:italic">
-                {{ partial "components/prose-content.html" .}}
-            </div>
-        </div>
-    </div>
-</section>
+{{ $content := partial "sections/about-prose.html" . }}
+{{ partial "components/section.html" (dict "class" "bg-white" "content" $content) }}
 
 <!-- Testimonial — the moment a real voice stops the reader -->
 {{ with .Params.testimonial }}
@@ -38,10 +22,7 @@
 {{ end }}
 
 <!-- Recommended activities -->
-<section class="bg-fjord-light bg-linear-to-b from-transparent to-white/30">
-    <div class="container">
-        {{ partial "components/capt-tor-recommended" . }}
-    </div>
-</section>
+{{ $recommended := partial "components/capt-tor-recommended" . }}
+{{ partial "components/section.html" (dict "class" "bg-fjord-light bg-linear-to-b from-transparent to-white/30" "content" $recommended) }}
 
 {{ end }}

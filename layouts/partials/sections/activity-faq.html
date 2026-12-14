@@ -1,0 +1,5 @@
+{{/* FAQ content for an activity. */}}
+<div class="max-w-3xl mx-auto">
+    {{ partial "components/section-heading" (dict "title" "Frequently Asked Questions" "alignment" "left" "class" "mb-8 md:mb-10" "showDivider" false) }}
+    {{ partial "components/faq.html" (dict "items" .Params.faq) }}
+</div>

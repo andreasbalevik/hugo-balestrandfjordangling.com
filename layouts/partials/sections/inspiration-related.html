@@ -1,0 +1,11 @@
+{{/* Content for the inspiration-related section. */}}
+{{ partial "components/section-heading" (dict "title" "Related Activities" "titleClass" "text-fjord" "showDivider" true) }}
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
+    {{ range $related := . }}
+        {{ $page := replace $related "/index" "" }}
+        {{ with site.GetPage $page }}
+            {{ partial "activity/highlight-related.html" (dict "page" .) }}
+        {{ end }}
+    {{ end }}
+</div>
