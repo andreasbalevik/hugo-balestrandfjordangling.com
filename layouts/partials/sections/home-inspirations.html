@@ -1,0 +1,23 @@
+{{/* Home page inspiration cards and link to all inspirations. */}}
+{{ with .page.Params.inspirations }}
+  {{ partial "components/section-heading" (dict "title" .title "description" .description "titleClass" "text-fjord" "descriptionClass" "text-lg text-pretty text-gray-800" "showDivider" true) }}
+{{ end }}
+
+{{ with .page.Params.inspirations }}
+<div class="mb-12 md:mb-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 justify-items-center">
+        {{ range .inspirations }}
+            {{ $page := replace . "/index" "" }}
+            {{ with site.GetPage $page }}
+                {{ partial "cards/inspiration" (dict "page" . "level" 3) }}
+            {{ end }}
+        {{ end }}
+    </div>
+</div>
+{{ end }}
+
+<div class="flex justify-center mt-12">
+    {{ with .inspirationsPage }}
+    {{ partial "components/buttons/button" (dict "href" .RelPermalink "text" "View all inspirations" "variant" "primary" "ariaLabel" "View all inspirations for your fjord adventure") }}
+    {{ end }}
+</div>

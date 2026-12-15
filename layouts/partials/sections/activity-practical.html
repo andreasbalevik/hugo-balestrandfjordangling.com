@@ -1,0 +1,11 @@
+{{/* Practical information and booking action for an activity. */}}
+<div class="max-w-3xl mx-auto">
+    {{ partial "components/section-heading" (dict "title" "Practical Information" "alignment" "left" "class" "mb-8 md:mb-10" "showDivider" false) }}
+    <article class="prose prose-headings:text-gray-900 prose-h3:mt-8 prose-h3:first:mt-0 prose-h3:mb-6 prose-ul:my-4 max-w-none">
+        {{ partial "activity/practical" . }}
+    </article>
+    <div class="mt-10 pt-8 border-t border-fjord-pale flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <p class="m-0 text-base text-gray-700">Ready to request your preferred date?</p>
+        {{ partial "components/buttons/booking" (dict "text" "Request a booking" "title" .Title) }}
+    </div>
+</div>

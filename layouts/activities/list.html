@@ -2,46 +2,11 @@
 
 <!-- Activities Landing Page Hero with Tag Buttons -->
 {{ if .Content }}
-<section class="bg-white">
-    <div class="container">
-        <h1 class="mt-0 mb-5 md:mb-6 max-w-3xl text-balance text-gray-900">{{ .Title }}</h1>
-        <div class="w-12 h-1 bg-primary rounded-full mb-5 md:mb-6"></div>
-        <div class="prose text-lg max-w-2xl mb-12 md:mb-16">
-            {{ .Content }}
-        </div>
-
-        <!-- Tag Buttons -->
-        {{ partial "components/tag-buttons" . }}
-    </div>
-</section>
+{{ $content := partial "sections/activity-list-intro.html" . }}
+{{ partial "components/section.html" (dict "class" "bg-white" "content" $content) }}
 {{ end }}
 
-<section class="bg-fjord-light bg-linear-to-b from-transparent to-white/30">
-<div class="container">
-    <div class="flex items-center gap-3 mb-8">
-        <div class="relative">
-            <button id="dropdownDefaultButton" data-dropdown-toggle="dropdown"
-                class="inline-flex items-center gap-2 rounded-lg min-h-11 px-4 py-2 border border-fjord-pale bg-white text-sm font-semibold hover:bg-fjord-light transition-colors duration-300 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                type="button"
-                aria-label="Filter activities by category: All activities"
-                aria-controls="dropdown"
-                aria-expanded="false">
-                <span>All activities</span>
-                <svg class="w-4 h-4 text-gray-700" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/>
-                </svg>
-            </button>
-
-            {{ partial "components/tag-dropdown-menu" (dict "activePermalink" .RelPermalink) }}
-        </div>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10 justify-items-center">
-        {{ range .Pages.ByLastmod.Reverse }}
-            {{ .Render "li" }}
-        {{ end }}
-    </div>
-</div>
-</section>
+{{ $content := partial "sections/activity-list-grid.html" . }}
+{{ partial "components/section.html" (dict "class" "bg-fjord-light bg-linear-to-b from-transparent to-white/30" "content" $content) }}
 
 {{ end }}

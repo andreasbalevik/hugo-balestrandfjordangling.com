@@ -8,19 +8,19 @@
 
 {{ $alignment := .alignment | default "left" }}
 {{ $isCentered := eq $alignment "center" }}
-{{ $headerClass := .class | default "" }}
+{{ $showDivider := .showDivider | default false }}
+{{ $headerClass := .class | default (cond $showDivider "mb-5 md:mb-6" "") }}
 {{ $headerAlignmentClass := .headerAlignmentClass | default (cond $isCentered "text-center" "text-left") }}
 {{ $eyebrowClass := .eyebrowClass | default "text-primary" }}
 {{ $titleClass := .titleClass | default "text-gray-900" }}
-{{ $descriptionClass := .descriptionClass | default "text-body-lg text-pretty text-gray-800" }}
+{{ $descriptionClass := .descriptionClass | default "text-lg text-pretty text-gray-800" }}
 {{ $dividerClass := .dividerClass | default (cond $isCentered "mx-auto" "") }}
 {{ $showEyebrow := .showEyebrow | default false }}
-{{ $showDivider := .showDivider | default false }}
 
 <header class="{{ $headerAlignmentClass }} {{ $headerClass }}">
   {{ if $showEyebrow }}
     {{ with .eyebrow }}
-      <p class="text-label-sm font-semibold uppercase tracking-widest mb-4 {{ $eyebrowClass }}">{{ . }}</p>
+      <p class="text-sm font-semibold uppercase tracking-widest mb-4 {{ $eyebrowClass }}">{{ . }}</p>
     {{ end }}
   {{ end }}
 
@@ -33,6 +33,6 @@
   {{ end }}
 
   {{ with .description }}
-    <p class="mt-4 md:mt-5 {{ if $isCentered }}max-w-2xl mx-auto{{ else }}max-w-2xl{{ end }} {{ $descriptionClass }}">{{ . }}</p>
+    <p class="{{ if $showDivider }}mt-5 md:mt-6{{ else }}mt-4 md:mt-5{{ end }} {{ if $isCentered }}max-w-2xl mx-auto{{ else }}max-w-2xl{{ end }} {{ $descriptionClass }}">{{ . }}</p>
   {{ end }}
 </header>

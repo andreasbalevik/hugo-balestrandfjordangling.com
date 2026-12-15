@@ -1,0 +1,11 @@
+{{/* Home page reasons to choose this experience. */}}
+{{ partial "components/section-heading" (dict "eyebrow" "Why choose us" "eyebrowClass" "text-primary-dark" "title" .title "showEyebrow" true "showDivider" true) }}
+
+<ul class="m-0 grid list-none grid-cols-1 gap-x-8 gap-y-10 p-0 md:grid-cols-2 lg:grid-cols-3">
+    {{ range .items }}
+    <li class="min-w-0">
+        <h3 class="mt-0 mb-3 text-balance break-words text-gray-900">{{ .title }}</h3>
+        <p class="mb-0 text-base text-pretty text-gray-800">{{ .description }}</p>
+    </li>
+    {{ end }}
+</ul>

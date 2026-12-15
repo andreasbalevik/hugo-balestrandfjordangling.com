@@ -1,0 +1,7 @@
+{{/* Photo gallery content for an activity. */}}
+<div class="max-w-4xl mx-auto">
+    {{ partial "components/section-heading" (dict "title" "Photo Gallery" "titleClass" "text-fjord" "class" "mb-8 md:mb-10" "showDivider" false) }}
+    {{ with .Params.images }}
+        {{ partial "components/images/carousel" (dict "images" .) }}
+    {{ end }}
+</div>

@@ -86,7 +86,7 @@ header a[aria-current="page"] {
    content breathes on every page. The theme's .container utility is merged, so
    its max-width and centering stay. */
 @utility container {
-  padding-block: 4rem;
+  padding-block: 3.5rem;
   padding-inline: 1.25rem;
 
   @media (min-width: 768px) {
@@ -94,11 +94,11 @@ header a[aria-current="page"] {
   }
 
   @media (min-width: 1024px) {
-    padding-block: 6rem;
+    padding-block: 5.5rem;
   }
 
   @media (min-width: 1536px) {
-    padding-block: 7rem;
+    padding-block: 6.5rem;
     padding-inline: 0;
   }
 }

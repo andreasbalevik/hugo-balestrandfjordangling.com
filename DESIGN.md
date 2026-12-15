@@ -16,18 +16,18 @@ colors:
   fjord-light: "#f0f7fb"
   fjord-pale: "#deeef7"
 typography:
-  # All roles inherit the shared theme's family, weight and modular scale.
+  # Roles use the shared theme's font and standard Tailwind scale.
   display:
-    class: "text-display-lg-mobile lg:text-display-lg text-balance"
+    class: "text-4xl font-semibold text-balance"
   headline:
-    class: "text-headline-lg-mobile lg:text-headline-lg text-balance"
+    class: "text-3xl font-semibold text-balance"
   title:
-    class: "text-xl text-balance"
+    class: "text-2xl font-semibold text-balance"
   subhead:
-    class: "text-title-lg text-balance"
+    class: "text-xl font-semibold text-balance"
   lead:
-    class: "text-xl max-w-2xl"
-    proseClass: "prose text-xl max-w-2xl"
+    class: "text-lg max-w-2xl"
+    proseClass: "prose text-lg max-w-2xl"
   section-lead:
     class: "text-lg max-w-2xl"
   body:
@@ -114,15 +114,15 @@ Text on a token surface must reach 7:1 where the palette allows: `primary` is de
 
 ## Typography, layout and shapes
 
-**Font:** Inter is self-hosted by the shared theme. Body and headings inherit weight 400; body text scales from 18px to 19.2px at a 16px browser default, with unitless line-height 1.6. The theme owns the rem-based 1.125 modular scale, HTML heading defaults, balanced headings, pretty paragraphs and prose styles. Do not duplicate font faces, role tokens or default sizes, weights and line heights locally.
+**Font:** Inter is self-hosted by the shared theme. The root font size is 112.5% (18px at a 16px browser default). Body uses `text-base` and weight 400; headings use weight 600. The theme owns the standard Tailwind scale, HTML heading defaults, balanced headings, pretty paragraphs and prose styles. Do not duplicate font faces, role tokens or default sizes, weights and line heights locally.
 
-Page and hero introductions use `text-xl`; section introductions use `text-lg`; body uses `text-base` or inherits; metadata uses `text-xs`; controls use `text-sm`. Page and section headings rely on native `h1`/`h2` defaults, including inside `.prose`. Compact card titles deliberately use the shared `text-xl` utility, and grouping headings use `text-title-lg`. Prices retain their responsive shared utilities and `font-semibold`; short control labels may also retain explicit emphasis. Body on a tinted band stays solid `text-gray-800`. Prices are formatted by `components/format/price.html`, never inline.
+Shared-theme hero introductions use `text-lg md:text-xl`; the home hero and other page and section introductions use `text-lg`. Body uses `text-base` or inherits; metadata uses `text-xs`; controls use `text-sm`. Headings use the theme defaults: `h1` is `text-4xl`, `h2` is `text-3xl`, and `h3` is `text-2xl`, including inside `.prose`. Prices retain their responsive shared utilities and `font-semibold`; short control labels may also retain explicit emphasis. Body on a tinted band stays solid `text-gray-800`. Prices are formatted by `components/format/price.html`, never inline.
 
-Content is simple text and image surfaces inside the standard `.container` (max 1280px, block padding 4rem → 7rem at `2xl`, side gutters 1.25rem → 2rem), alternating white and `fjord-light`; cards are used only where they help scanning (grids `md:grid-cols-2` / `lg:grid-cols-3`), and an uneven last row is fine — never pad with decor for symmetry. The header comes from the shared theme: it is about 69px tall and sits in normal document flow, so page content starts directly below it without any extra top offset.
+Content is simple text and image surfaces inside the standard `.container` (max 1280px, side gutters 1.25rem → 2rem), alternating white and `fjord-light`; cards are used only where they help scanning (grids `md:grid-cols-2` / `lg:grid-cols-3`), and an uneven last row is fine — never pad with decor for symmetry. Shared sections use the theme's `components/section.html`, normally with `md` spacing; compact calls to action can use `sm`. Its spacing replaces the container's block padding rather than adding to it. Custom sections and the shared frame retain the local container padding of 3.5rem → 5.5rem at `lg` → 6.5rem at `2xl`. The header comes from the shared theme: it is about 69px tall and sits in normal document flow, so page content starts directly below it without any extra top offset.
 
 **Block widths.** Three widths, all centered on the page axis; every block uses one of them. The reading column is `max-w-3xl` (768px): prose, the intro lead, every page `h1` (left-aligned, so the cap changes the wrap measure only, never the left edge), FAQ, practical info, the in-page nav, the logbook's empty state. A framed card that wraps that column is `max-w-4xl` (896px), keeping 64px of frame on each side (the privacy card, the activity decision panel). Everything that scans as a set — card grids, browse bands — spans the full container (1216px). The photo carousel also sits at `max-w-4xl` because its fixed 600px height is measured for a 3:2 photo; widen the box and the photos letterbox.
 
-**Rhythm.** One value per role: a section heading carries `mb-12 md:mb-16` (64px to its content) when it shows the divider and `mb-8 md:mb-10` (40px) when it does not; a card grid is `gap-8 md:gap-10` (32 → 40px gutter). `section-heading` is left-aligned by default so a heading always shares its content's left edge; pass `alignment "center"` only for a genuinely centered block.
+**Rhythm.** Section headings with a divider use `mb-5 md:mb-6` after the divider or its description; headings without a divider use `mb-8 md:mb-10`. A card grid is `gap-8 md:gap-10`. `section-heading` is left-aligned by default so a heading always shares its content's left edge; pass `alignment "center"` only for a genuinely centered block.
 
 **The One Heading Rule.** One clear heading per section. An eyebrow and a divider are exceptions, never a fixed recipe (the front-page "Why choose us" eyebrow is the one sanctioned use). Corners: `rounded-lg` (8px) on cards, buttons, inputs, dialogs; `rounded-md` (6px) on hero badges; `rounded-xl` (12px) on modal dialogs; `rounded-full` for pills. A 1px `fjord-pale` border defines cards; form controls use `border-gray-500` instead.
 
@@ -154,9 +154,9 @@ WCAG 2.1 AA is the floor (Norwegian regulation); AAA is the target wherever the 
 Found by measuring the rendered site. Each is a candidate for the next cleanup pass, not a sanctioned pattern.
 
 - **Three sticky scroll offsets.** `scroll-mt-[90px]` (activity sections), `scroll-mt-[100px]` (logbook year), `prose-headings:scroll-mt-24` (96px).
-- **Section-heading and grid rhythm.** Resolved: every divider heading is `mb-12 md:mb-16` (64px) and every heading without a divider is `mb-8 md:mb-10` (40px), every card grid is `gap-8 md:gap-10`, every page `h1` is capped at the `max-w-3xl` reading column, and `section-heading` defaults to left so no heading floats off its content's left edge. Outside the card-grid and section-heading roles, left as they are: `gap-6` form rows in `booking.html`, `gap-12` in the footer, `gap-14` between the featured story's photo and its text.
+- **Section-heading and grid rhythm.** Divider headings use `mb-5 md:mb-6` and headings without a divider use `mb-8 md:mb-10`; card grids use `gap-8 md:gap-10`. Every page `h1` is capped at the `max-w-3xl` reading column, and `section-heading` defaults to left so no heading floats off its content's left edge. Outside the card-grid and section-heading roles, left as they are: `gap-6` form rows in `booking.html`, `gap-12` in the footer, `gap-14` between the featured story's photo and its text.
 - **Dead `justify-items-center`.** `home.html`, `activities/list.html`, `activities/single.html` and `capt-tor-recommended.html` pass it on grids whose children are `w-full`, so it never applies.
-- **`h2` carries two legitimate roles.** Section titles use the theme's responsive heading defaults; card and grouping titles use compact shared utilities. Keep heading levels semantic rather than changing the tag to obtain a font size.
+- **Heading levels are semantic.** Section, card and grouping headings use the theme's defaults for their level rather than changing the tag to obtain a font size.
 
 ## Change boundaries
 

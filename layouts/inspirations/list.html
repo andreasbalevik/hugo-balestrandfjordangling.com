@@ -22,158 +22,20 @@
 
 <!-- Featured story -->
 {{ with $featuredStories }}
-<section class="bg-white overflow-hidden">
-    <div class="container">
-        {{ partial "components/section-heading" (dict
-            "title" "Highlighted inspiration"
-            "alignment" "left"
-            "class" "mb-12 md:mb-16"
-            "showDivider" true
-        ) }}
-        {{ range . }}
-        {{ $story := . }}
-        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-10 lg:gap-14 items-center">
-            <a href="{{ .RelPermalink }}"
-               aria-label="{{ .Title }}"
-               class="block lg:col-span-7 overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                {{ range first 1 .Params.images }}
-                    {{ partial "components/images/image.html" (dict
-                        "src" .src
-                        "alt" ""
-                        "preset" "card"
-                        "imgClass" "w-full h-full aspect-[4/3] md:aspect-[16/10] object-cover"
-                        "loading" "eager"
-                        "fetchpriority" "high"
-                    ) }}
-                {{ end }}
-            </a>
-            <div class="lg:col-span-5">
-                <h2 class="mt-0 mb-5 md:mb-6 text-balance break-words text-fjord">
-                    {{ .Title }}
-                </h2>
-
-                {{ with .Params.description }}
-                <p class="mt-0 mb-8 text-lg text-pretty text-gray-700">
-                    {{ . }}
-                </p>
-                {{ end }}
-
-                {{ partial "components/buttons/button" (dict
-                    "href" .RelPermalink
-                    "text" "Read story"
-                    "variant" "primary"
-                    "ariaLabel" (printf "Read story: %s" .Title)
-                ) }}
-            </div>
-        </article>
-        {{ end }}
-    </div>
-</section>
+{{ $sectionContent := partial "sections/inspirations-featured.html" . }}
+{{ partial "components/section.html" (dict "background" "dominant" "class" "overflow-hidden" "content" $sectionContent) }}
 {{ end }}
 
 <!-- Editorial story stream -->
 {{ with $exploreStories }}
-<section class="bg-fjord-light bg-linear-to-b from-transparent to-white/30 overflow-hidden">
-    <div class="container">
-        {{ partial "components/section-heading" (dict
-            "title" "Inspiration from the fjord"
-            "alignment" "left"
-            "class" "mb-12 md:mb-16"
-            "showDivider" true
-        ) }}
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
-            {{ range $story := . }}
-            <article class="h-full overflow-hidden rounded-lg border border-fjord-pale bg-white">
-                <a href="{{ $story.RelPermalink }}"
-                   class="group flex h-full flex-col focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                    <div class="overflow-hidden">
-                        {{ range first 1 $story.Params.images }}
-                            {{ partial "components/images/image.html" (dict
-                                "src" .src
-                                "alt" ""
-                                "preset" "card"
-                                "imgClass" "w-full aspect-[16/10] object-cover"
-                            ) }}
-                        {{ end }}
-                    </div>
-
-                    <div class="flex flex-1 flex-col p-6 md:p-8">
-                        <h3 class="mt-0 mb-3 text-xl text-balance break-words text-fjord group-hover:text-primary-dark transition-colors duration-300">
-                            {{ $story.Title }}
-                        </h3>
-                        {{ with $story.Params.description }}
-                        <p class="mt-0 line-clamp-3 text-base text-gray-700 text-pretty">
-                            {{ . }}
-                        </p>
-                        {{ end }}
-                        <span class="self-end mt-auto inline-flex items-center gap-1 pt-5 text-sm font-semibold text-gray-700 group-hover:text-primary-dark transition-colors duration-300">
-                            Read story
-                            <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
-                                 aria-hidden="true"
-                                 xmlns="http://www.w3.org/2000/svg"
-                                 fill="none"
-                                 viewBox="0 0 24 24">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/>
-                            </svg>
-                        </span>
-                    </div>
-                </a>
-            </article>
-            {{ end }}
-        </div>
-    </div>
-</section>
+{{ $sectionContent := partial "sections/inspirations-feed.html" . }}
+{{ partial "components/section.html" (dict "background" "surface" "class" "bg-linear-to-b from-transparent to-white/30 overflow-hidden" "content" $sectionContent) }}
 {{ end }}
 
 <!-- Compact story index -->
 {{ with $archiveStories }}
-<section class="bg-white overflow-hidden">
-    <div class="container">
-        {{ partial "components/section-heading" (dict
-            "title" "More to discover"
-            "alignment" "left"
-            "class" "mb-12 md:mb-16"
-            "showDivider" true
-        ) }}
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
-            {{ range $story := . }}
-            <article class="h-full overflow-hidden rounded-lg border border-fjord-pale bg-white">
-                <a href="{{ $story.RelPermalink }}"
-                   class="group flex h-full flex-col focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                    <div class="overflow-hidden">
-                        {{ range first 1 $story.Params.images }}
-                            {{ partial "components/images/image.html" (dict
-                                "src" .src
-                                "alt" ""
-                                "preset" "card"
-                                "imgClass" "w-full aspect-[3/2] object-cover"
-                            ) }}
-                        {{ end }}
-                    </div>
-
-                    <div class="flex flex-1 flex-col p-6 md:p-8">
-                        <h3 class="mt-0 mb-5 text-xl text-balance break-words text-fjord group-hover:text-primary-dark transition-colors duration-300">
-                            {{ $story.Title }}
-                        </h3>
-                        <span class="self-end mt-auto inline-flex items-center gap-1 text-sm font-semibold text-gray-700 group-hover:text-primary-dark transition-colors duration-300">
-                            Read story
-                            <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
-                                 aria-hidden="true"
-                                 xmlns="http://www.w3.org/2000/svg"
-                                 fill="none"
-                                 viewBox="0 0 24 24">
-                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/>
-                            </svg>
-                        </span>
-                    </div>
-                </a>
-            </article>
-            {{ end }}
-        </div>
-    </div>
-</section>
+{{ $sectionContent := partial "sections/inspirations-archive.html" . }}
+{{ partial "components/section.html" (dict "background" "dominant" "class" "overflow-hidden" "content" $sectionContent) }}
 {{ end }}
 
 {{ end }}

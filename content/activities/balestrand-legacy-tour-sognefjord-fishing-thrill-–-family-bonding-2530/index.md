@@ -1,6 +1,52 @@
 ---
 title: "Balestrand Legacy Tour: Sognefjord Fishing Thrill – Family Bonding"
 quality: LEGACY
+description: "Sognefjord fishing adventure: learn angling, trolling, and
+  netting. A scenic trip for family bonding. Experience Viking pride and the
+  thrill of the fjords."
+images:
+  - src: images/mother-and-daughter-and-funny-fish-on-viking-fishing-adventure-in-sognefjord-with-captain-tor.jpeg
+    alt: Mother and daughter and funny fish, on viking fishing adventure in
+      sognefjord with captain Tor
+  - src: images/esxae4wi.jpeg
+    alt: On the boat in front of the white hotel on the Balestrand shore the skipper
+      lifts a green fish box while a boy in an orange life vest holds up a small
+      flatfish and a girl reaches into a box of kelp.
+  - src: images/ref1q_h0.jpeg
+    alt: A boy in an orange life vest looks at the camera while the skipper gives a
+      thumbs up at the wheel, the Norwegian flag flying and the village of
+      Balestrand on the shore behind.
+  - src: images/solveig-lyr-redigert.jpg
+    alt: A smiling woman in sunglasses holds up the pollack she has caught, the
+      green fjord shore behind her.
+tags:
+  - family-and-friends
+information:
+  options:
+    global_practical: true
+    global_bike_practical: false
+    global_included: true
+    varde_experience_quality: true
+product_info:
+  duration:
+    hours: 3
+    minutes: 0
+  persons: "7"
+  prices:
+    - person_number: 1
+      price: 5000
+    - person_number: 2
+      price: 5000
+    - person_number: 3
+      price: 5000
+    - person_number: 4
+      price: 5000
+    - person_number: 5
+      price: 6000
+    - person_number: 6
+      price: 7000
+    - person_number: 7
+      price: 8000
 keywords:
   - Family Adventure Norway
   - Sognefjord Fishing Trip
@@ -30,59 +76,13 @@ keywords:
   - Family memories Norway
   - Shared Moments
   - Exclusive Norway Experience
-description: "Sognefjord fishing adventure: learn angling, trolling, and
-  netting. A scenic trip for family bonding. Experience Viking pride and the
-  thrill of the fjords."
-images:
-  - src: images/mother-and-daughter-and-funny-fish-on-viking-fishing-adventure-in-sognefjord-with-captain-tor.jpeg
-    alt: Mother and daughter and funny fish, on viking fishing adventure in
-      sognefjord with captain Tor
-  - src: images/esxae4wi.jpeg
-    alt: "On the boat in front of the white hotel on the Balestrand shore the
-      skipper lifts a green fish box while a boy in an orange life vest holds up
-      a small flatfish and a girl reaches into a box of kelp."
-  - src: images/ref1q_h0.jpeg
-    alt: "A boy in an orange life vest looks at the camera while the skipper gives a
-      thumbs up at the wheel, the Norwegian flag flying and the village of
-      Balestrand on the shore behind."
-  - src: images/solveig-lyr-redigert.jpg
-    alt: "A smiling woman in sunglasses holds up the pollack she has caught, the
-      green fjord shore behind her."
-tags:
-  - family-and-friends
-information:
-  options:
-    global_practical: true
-    global_bike_practical: false
-    global_included: true
-    varde_experience_quality: true
-product_info:
-  duration:
-    hours: 3
-    minutes: 0
-  persons: "7"
-  prices:
-    - person_number: 1
-      price: 5000
-    - person_number: 2
-      price: 5000
-    - person_number: 3
-      price: 5000
-    - person_number: 4
-      price: 5000
-    - person_number: 5
-      price: 6000
-    - person_number: 6
-      price: 7000
-    - person_number: 7
-      price: 8000
 cms: true
 ---
 ## **This is the Perfect Gift: Trade Screen Time for Sognefjord ‘Adventure Time’**
 
 ### A unique, highly sought-after experience for kids, spouses, or friends.
 
-It is time to trade screen time for authentic **‘adventure time.’** Join us for a hands-on experience where we combine traditional rod fishing and trolling with the exciting, unique challenge of checking our pre-set fishing nets.This is the perfect surprise gift that offers simple, high-quality immersion in nature you crave—a chance to truly breathe and disconnect from daily life.
+It is time to trade screen time for authentic **‘adventure time.’** Out on the fjord, it’s no longer the kids teaching the adults about apps - **it’s generations learning timeless skills together.** Join us for a hands-on experience where we combine traditional rod fishing and trolling with the exciting, unique challenge of checking our pre-set fishing nets. This is the perfect surprise gift that offers simple, high-quality immersion in nature you crave - a chance to truly breathe and disconnect from daily life.
 
 ### **Your Rare Expedition Possibility & A Meaningful Investment**
 

@@ -1,7 +1,7 @@
 {{/* Compact related-activity list for logbook stories. */}}
 {{ with .Params.related_activities }}
 <aside class="max-w-3xl mx-auto">
-    <h2 class="mt-0 mb-4 text-title-lg text-fjord">Related activities</h2>
+    <h2 class="mt-0 mb-4 text-fjord">Related activities</h2>
     <ul class="border-t border-fjord-pale">
         {{ range $related := . }}
             {{ $path := replace $related "/index" "" }}
