@@ -18,7 +18,7 @@ I have a small habit at the bottom of my booking emails. Right beneath my name, 
 
 Most people simply reply with a quick "thanks" or confirm their arrival time.
 Earlier this week, something completely different happened. A guest confirmed her family’s upcoming **Balestrand Legacy Tour**, and at the very bottom of her reply, she left a quote of her own for me. It was John Muir’s famous words: ***"Between every two pine trees there is a door leading to a new way of life."***
-I sat at my desk with my morning coffee and smiled. You cannot script a connection like that..
+So I sat at my desk with my morning coffee and smiled.. You cannot script a connection like that..
 
 ## Same Wavelength Before Setting Sail
 
