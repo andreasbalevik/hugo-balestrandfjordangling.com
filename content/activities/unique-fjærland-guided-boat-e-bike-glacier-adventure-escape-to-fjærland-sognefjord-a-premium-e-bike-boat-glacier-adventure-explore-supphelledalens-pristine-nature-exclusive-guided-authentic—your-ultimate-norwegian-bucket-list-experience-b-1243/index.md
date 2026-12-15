@@ -1,6 +1,36 @@
 ---
 title: "Unique Fjærland: Guided Boat & E-Bike Glacier Adventure "
 quality: Go Viking & Springfulness
+description: "Escape to Fjærland, Sognefjord: A premium e-bike & boat glacier
+  adventure. Explore Supphelledalen's pristine nature. "
+images:
+  - src: images/img_20220814_172455_6.jpg
+    alt: Excavator in Fjærland, Supphelledalen and a glacier, bike ride
+tags:
+  - bike-and-hike
+  - business-and-pleasure
+information:
+  options:
+    global_practical: true
+    global_bike_practical: false
+    global_included: true
+    varde_experience_quality: false
+product_info:
+  duration:
+    minutes: 30
+    hours: 5
+  persons: "5"
+  prices:
+    - person_number: 1
+      price: 8000
+    - person_number: 2
+      price: 8000
+    - person_number: 3
+      price: 9000
+    - person_number: 4
+      price: 10000
+    - person_number: 5
+      price: 11000
 keywords:
   - Fjærland Glacier Adventure
   - Supphelledalen Glacier Hike
@@ -73,36 +103,6 @@ keywords:
   - Award Winning Fjærland Experience
   - Fly & Drive Norway Fjærland
   - Private Excursion Fjærland.
-description: "Escape to Fjærland, Sognefjord: A premium e-bike & boat glacier
-  adventure. Explore Supphelledalen's pristine nature. "
-images:
-  - src: images/img_20220814_172455_6.jpg
-    alt: Excavator in Fjærland, Supphelledalen and a glacier, bike ride
-tags:
-  - bike-and-hike
-  - business-and-pleasure
-information:
-  options:
-    global_practical: true
-    global_bike_practical: false
-    global_included: true
-    varde_experience_quality: false
-product_info:
-  duration:
-    minutes: 15
-    hours: 5
-  persons: "5"
-  prices:
-    - person_number: 1
-      price: 7000
-    - person_number: 2
-      price: 7000
-    - person_number: 3
-      price: 8000
-    - person_number: 4
-      price: 9000
-    - person_number: 5
-      price: 10000
 cms: true
 ---
 ## **Introduction: Your Ultimate Fjærland Glacier Adventure**
