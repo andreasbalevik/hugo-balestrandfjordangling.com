@@ -22,9 +22,15 @@ So I sat at my desk with my morning coffee, it's snowing outside and smiled:  Yo
 
 ## Same Wavelength Before Setting Sail
 
-When a guest answers a quote with a quote, you instantly know you are on the exact same wavelength before they have even stepped aboard **Miss Fjords.** She isn't just booking a three-hour boat trip in the Sognefjord to tick a box on a busy itinerary. She is looking to walk through that door, leave the noise behind, and step into a different rhythm of life. That is the true passion of **Miss Fjords**. Strong, safe, effortlessly classy when it is time to celebrate, and wonderfully gentle with kids, she is built to carry every generation into the heart of the fjord. Like my great grand mother!
+When a guest answers a quote with a quote, you instantly know you are on the exact same wavelength before they have even stepped aboard Miss Fjords. She isn't just booking a three-hour boat trip in the Sognefjord to tick a box on a busy itinerary. She is looking to walk through that door, leave the noise behind, and step into a different rhythm of life.
 
-Here in Balestrand, snow-laden pine trees frame the view like an open doorway down to towering granite mountains and the deep blue Sognefjord. Whether you are standing in fresh powder on the mountainside or gliding quietly across the water below, the invitation is the exact same.
+That is the true passion of Miss Fjords. Strong, safe, effortlessly classy when it is time to celebrate, and wonderfully gentle with kids, she is built to carry every generation into the heart of the fjord. 
+
+**Just like my great-grandmother**, a remarkable woman who raised thirteen children and received the King’s Medal of Merit for her lifelong dedication. 
+
+**And just as my great-grandfather** was a fisherman, poet, and fjord boatman ferrying travelers across these waters, Captain Tor and Miss Fjords proudly carry that family legacy forward today..
+
+Today its snowing outside. Here in Balestrand, snow-laden pine trees frame up in the mountains where i go on snowshoe trips, the view like an open doorway down to towering granite mountains and the deep blue Sognefjord. Whether you are standing in fresh powder on the mountainside or gliding quietly across the water below, the invitation is the exact same.
 
 ## Trading Screens for Salty Fingertips
 
