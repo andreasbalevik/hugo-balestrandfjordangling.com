@@ -18,7 +18,6 @@ I have a small habit at the bottom of my booking emails. Right beneath my name, 
 
 ***"Never doubt that a small group of thoughtful, committed citizens can change the world. Indeed, it's the only thing that ever has."*** This is the heart of how we envision sustainable tourism here in Balestrand, and as a proud part of the Visit Sognefjord destination. Our welcome also comes with a responsibility. Not everyone is the same size, yet everyone is equally important. Together we are strong, shaping the future we wish to see around us, each in our own unique and colorful way.
 
-
 Most people simply reply with a quick "thanks" or confirm their arrival time. That's ok.
 Earlier this week, something completely different happened. A guest confirmed her family’s upcoming **Balestrand Legacy Tour**, and at the very bottom of her reply, she left a quote of her own for me. It was John Muir’s famous words:
 
@@ -35,7 +34,7 @@ That is the true passion of Miss Fjords. Strong, safe, effortlessly classy when 
 
 **And just as my great-grandfather** was a fisherman, poet, and fjord boatman ferrying travelers across these waters, Captain Tor and Miss Fjords proudly carry that family legacy forward today..
 
-Today its snowing outside. Here in Balestrand, snow-laden pine trees frame up in the mountains where i go on snowshoe trips, the view like an open doorway down to towering granite mountains and the deep blue Sognefjord. Whether you are standing in fresh powder on the mountainside or gliding quietly across the water below, the invitation is the exact same.
+Here in Balestrand, snow-laden pine trees frame up in the mountains where i go on snowshoe trips, the view like an open doorway down the deep blue vinter Sognefjord. Whether you are standing in fresh powder on the mountainside or gliding quietly across the water below in a car ferry across, the invitation is the exact same.
 
 ## Trading Screens for Salty Fingertips
 
