@@ -16,9 +16,10 @@ cms: true
 ---
 I have a small habit at the bottom of my booking emails. Right beneath my name, I always leave a quote by the anthropologist Margaret Mead: 
 
-***"Never doubt that a small group of thoughtful, committed citizens can change the world. Indeed, it's the only thing that ever has."*** 
+***"Never doubt that a small group of thoughtful, committed citizens can change the world. Indeed, it's the only thing that ever has."*** This is the heart of how we envision sustainable tourism here in Balestrand, and as a proud part of the Visit Sognefjord destination. Our welcome also comes with a responsibility. Not everyone is the same size, yet everyone is equally important. Together we are strong, shaping the future we wish to see around us, each in our own unique and colorful way.
 
-Most people simply reply with a quick "thanks" or confirm their arrival time.
+
+Most people simply reply with a quick "thanks" or confirm their arrival time. That's ok.
 Earlier this week, something completely different happened. A guest confirmed her family’s upcoming **Balestrand Legacy Tour**, and at the very bottom of her reply, she left a quote of her own for me. It was John Muir’s famous words:
 
  ***"Between every two pine trees there is a door leading to a new way of life."***
