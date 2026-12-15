@@ -32,7 +32,7 @@ That is the true passion of Miss Fjords. Strong, safe, effortlessly classy when 
 
 **Just like my great-grandmother**, a remarkable woman who raised thirteen children and received the King’s Medal of Merit for her lifelong dedication. 
 
-**And just as my great-grandfather** was a fisherman, poet, and fjord boatman ferrying travelers across these waters, Captain Tor and Miss Fjords proudly carry that family legacy forward today..
+**And just as my great-grandfather** was a fisherman, poet, and fjord boatman ferrying travelers across these waters, Captain Tor and Miss Fjords proudly carry that family legacy forward today.
 
 Here in Balestrand, snow-laden pine trees frame up in the mountains where i go on snowshoe trips, the view like an open doorway down the deep blue vinter Sognefjord. Whether you are standing in fresh powder on the mountainside or gliding quietly across the water below in a car ferry across, the invitation is the exact same.
 
@@ -46,4 +46,4 @@ There is a subtle magic that happens when you trade glowing screens for salty fi
 
 And honestly, as a 4th-generation local captain, guiding guests who already arrive with their hearts wide open is the best part of my job. If you bring that kind of curiosity and energy onto my boat, who knows what treasures we will pull up from the deep, or what stories we will share along the way? 
 
-The door to the fjord is always open. All you have to do is step through..😉⚓
+The door to the fjord is always open. All you have to do is step through. 😉⚓
