@@ -47,6 +47,6 @@ Out on the Esefjord, the tables finally turn. Suddenly, we are side by side, pul
 
 ## An Open Door to the Fjord
 
-And honestly, as a 4th-generation local captain, guiding guests who already arrive with their hearts wide open is the best part of my job. If you bring that kind of curiosity and energy onto my boat, who knows what treasures we will pull up from the deep, or what stories we will share along the way? 
+And honestly, as a 4th-generation local captain, guiding guests who already arrive with their **hearts wide open is the best part of my job.** If you bring that kind of curiosity and energy onto my boat, who knows what treasures we will pull up from the deep, or what stories we will share along the way? 
 
 The door to the fjord is always open. All you have to do is step through. 😉⚓
