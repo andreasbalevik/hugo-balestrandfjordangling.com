@@ -20,7 +20,7 @@ information:
 product_info:
   duration:
     hours: 4
-    minutes: 0
+    minutes: 30
   persons: "7"
   prices:
     - person_number: 1
@@ -109,19 +109,19 @@ Ladies and gentlemen: The best way to inspire is with your own story. This is an
 
 Learning from a boat is the ultimate sightseeing upgrade! On this **exclusive excursion**, you’ll view Balestrand's famous red dragon villas from the seaside. Enjoy entertaining, authentic storytelling from Captain Tor as you learn about the people who built them. It's an essential cultural tour and a key part of our **Norwegian heritage experience**.
 
-### **What is the engagement level like on this tour?**
+### What is the engagement level like on this tour?
 
 **Get Access to Authentic Inspiration and Presence**
 
 Captain Tor, a Balestrand native, ensures an educational, pleasant, and **proactive boating experience**. We move through four different fjord arms, discovering new things at every turn. Expect authentic, real storytelling that truly uplifts the spirit. This is **experiential travel** at its best.
 
-### **What can we expect from the fjord fishing experience?**
+### What can we expect from the fjord fishing experience?
 
 **Fun Fjord Angling: *"Hey I've got a fish!"***
 
 Enjoy easy and fun **\#fjordfishing** in the beautiful, legendary **\#esefjord**, surrounded by high, picturesque mountains. Captain Tor shares childhood stories of catching "Sand Whiting"—fun to fish, easy to hook, and great for lunch. They call them “Fjord Chicken”—what a cool name! This is a genuine, hands-on **angling adventure**.
 
-### **What if the weather changes? Are there different fishing methods?**
+### What if the weather changes? Are there different fishing methods?
 
 **When Skies Clear: *"Hope shines through"***
 
@@ -129,15 +129,33 @@ We are close to the fjord, nature and in an open boat and in a sheltered part of
 
 The fishing trip to the smallholdings in the beautiful **\#fjærlandsfjorden** is excellent for traditional **trolling** along the cliffs for Pollock, mackerel, salmon, or trout. This is authentic local fishing culture and the perfect way to relax within the stunning fjord landscape. We facilitate your comfort regardless of the elements.
 
-### **What makes the natural scenery in the fjords so special?**
+## What can we catch with the fishing net?
+
+Pulling up the fishing nets, which are set out by us the night before, stimulates practical skills and is always an exciting moment! We can catch a wide variety of marine life.
+
+With over 25 years of experience at the local **nature school**, where I’ve guided 30,000 students in exploring the Sognefjord, I guarantee an educational and exciting experience for the whole family. It is incredible how rich the life in the fjord is - we even found up to 50 different species in just one week! Join us and discover your own treasures. 
+
+**Here are some of the most common finds in the net:** crabs of various sizes, hermit crabs, starfish, different types of flatfish, and members of the cod family. Occasionally, we might catch halibut, wolffish, or monkfish. John Dory also turns up from time to time.
+
+**It is ALWAYS exciting** to see what treasures we find in the net. But an empty net is not a failure; it is a lesson in patience and endurance. A Viking’s spirit is forged not in comfort, but in the face of the elements.
+
+### What about sharks? Will we see a shark?
+
+Possible. Imagine if we got a shark in the net, what would you do then? Dog Fish (a local, harmless shark species) come up from the depths and sometimes we catch them. The skin feels like sandpaper when you pat them.
+
+> The Fjord Awakens The Norse Soul: A Moment Of Quiet Pride
+
+### What makes the natural scenery in the fjords so special?
 
 **Pristine Fjords: *"There's no one else in here! Only us.."***
 
-The **\#fjærlandsfjord**, often green colored by glacial meltwater, is a pristine wilderness. It boasts diverse animal and bird life, including eagles, porpoises, and occasionally even killer whales looking for seals. This feeling of solitude and exclusivity is a core part of our **eco-tourism** promise.
+### The **\#fjærlandsfjord**,
 
-### **Why is this experience so restorative? -**
+often green colored by glacial meltwater, is a pristine wilderness. It boasts diverse animal and bird life, including eagles, porpoises, and occasionally even killer whales looking for seals. This feeling of solitude and exclusivity is a core part of our **eco-tourism** promise.
 
-**Simplicity Creates Emotions: *"This is so nice.."***
+### Why is this experience so restorative?
+
+> **Simplicity Creates Emotions: *"This is so nice.."***
 
 The energy in the **\#fjærlandsfjorden** is special—more original, more powerful. There is something between these high mountains that nourishes the heart and spirit. Clean water, fresh air, historic homesteads—here you find peace, inspiration, and space for wonder. It’s a guaranteed **wellness escape**. We explore Lidal, Romøyri and Teigen from boat. **Miss Fjords has moments and twists for everyone on board, curious about more?**
 
@@ -155,6 +173,6 @@ Teaser YouTube Episode: [Watch the episode on YouTube](https://www.youtube.com/w
 
 Teaser YouTube TV-Episode 6, People of The North: [Watch the TV episode on YouTube](https://www.youtube.com/watch?v=pjoMLKwGsEg)
 
-### ***Experience the Fjord Phenomenon: A Moment Exclusively for Your Soul***
+### *Experience the Fjord Phenomenon: A Moment Exclusively for Your Soul*
 
 This is the **authentic immersion** your **soul** has been seeking. A **premium journey** designed for the discerning traveler ready to shift their perspective. Captain Tor offers a **rare opportunity** to connect with the very heart of the Sognefjord, transcending the ordinary 3D world. Don't let this moment pass you by; claim your status as a true spiritual explorer. This is not just a trip; it’s *your* **exclusive Norwegian story**, a high-frequency experience in 5D nature. **Reserve your chapter now.**
