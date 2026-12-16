@@ -1,7 +1,5 @@
 # Product
 
-<!-- impeccable:product-schema 1 -->
-
 ## Platform
 
 web
@@ -22,7 +20,7 @@ Exclusive private tours with a 4th-generation local captain, not mass tourism or
 
 - Hugo static site (theme as git submodule, never edited in place), Tailwind v4, Netlify.
 - Edited through Decap CMS (Netlify Identity / git-gateway); pages are CMS-managed, so templates must tolerate editor copy of varying length. CMS copy is English even where i18n keys are Norwegian.
-- Email and phone/SMS (+47 900 81 939, SMS only); BackstopJS is manual-only and the impeccable design hook runs on UI edits.
+- Email and phone/SMS (+47 900 81 939, SMS only); BackstopJS is manual-only.
 
 ## Capabilities and Constraints
 

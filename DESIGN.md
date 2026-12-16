@@ -166,8 +166,6 @@ Found by measuring the rendered site. Each is a candidate for the next cleanup p
 - **Empty overrides** — `layouts/partials/dns-prefetch.html` removes the theme's unconditional third-party preconnect so the page makes no unnecessary third-party contact, and `layouts/partials/seo/preload.html` does not re-introduce a raw LCP preload the page never displayed; both must stay empty.
 - **Dormant FAQ** — `components/faq.html` is finished but no activity sets `faqItems`, so `#faq` never renders today; the missing piece is content. The FAQ questions that *are* visible live as markdown `h3` in the activity body, so they follow the prose overrides, not the component.
 - **Logbook visibility** — the theme header always shows Logbook as a normal menu entry, including before the first story. Indexing remains publication-gated pending a separate decision: no `sitemap.xml` or `llms.txt` entry and the page itself is `noindex` until its first story is published. `layouts/partials/logbook-live.html` is the check used by the sitemap, home text output and SEO meta partial. Publishing the first story in the CMS enables those entries with no further edit. A story may link up to two `related_activities`; `activity/related-compact.html` renders them as a text-only list below the prose, never as promotional cards.
-- **Sidecar** — `.impeccable/design.json` is the machine layer the live panel renders. Regenerate it in the same pass as this file; when it drifts, the panel shows values the site no longer uses (lightening button hovers, a shadow on cards, `20px` card padding).
-
 ## Verification
 
 ```bash
