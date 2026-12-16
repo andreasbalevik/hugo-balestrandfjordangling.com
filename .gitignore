@@ -16,3 +16,5 @@ backstop_data/*
 .DS_Store
 .localized
 Thumbs.db
+# Local Netlify folder
+.netlify
