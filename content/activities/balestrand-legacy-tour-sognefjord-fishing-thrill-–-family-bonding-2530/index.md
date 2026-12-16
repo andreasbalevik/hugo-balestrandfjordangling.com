@@ -122,7 +122,7 @@ Balestrand fjord angling & family expedition has the same basic program as our p
 
 ### What can we catch with the fishing net?
 
-Pulling up the fishing nets, which are set out by us the night before, stimulates practical skills and is always an exciting moment! We can catch a wide variety of marine life.
+Pulling up the fishing nets, which are set out by us the night before, stimulates practical skills and is always an exciting moment! **We can catch a wide variety of marine life:** crabs of various sizes, hermit crabs, starfish, different types of flatfish, and members of the cod family. Occasionally, we might catch halibut, wolffish, or monkfish. John Dory also turns up from time to time.
 
 **With over 25 years of experience at the local nature school, where I’ve guided 30,000 students in exploring the Sognefjord, I guarantee an educational and exciting experience for the whole family.** It is incredible how rich the life in the fjord is - we even found up to 50 different species in just one week! Join us and discover your own treasures. Here are some of the most common finds in the net:
 
